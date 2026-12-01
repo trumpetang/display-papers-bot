@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T13:19:15Z",
+  "digest": {
+    "overview": "今日条目集中在三星显示与QD-OLED相关的产业链动态：QD-OLED面板首次进入EIZO专业色彩管理显示器产品线，同时三星显示与韩国设备商签订检测与工艺设备供应合同。此外，韩国显示行业协会公布的人才培养数据显示，现场实务培训规模已明显超出年度目标。",
+    "papers": [],
+    "news": [
+      {
+        "id": "url:a055edbe961d9ea9",
+        "kind": "news",
+        "title_zh": "三星显示向日本EIZO专业显示器供应QD-OLED",
+        "summary_zh": "三星显示将向日本EIZO的ColorEdge专业显示器产品线供应QD-OLED面板，首款自发光的ColorEdge产品CG3200X采用31.5英寸QD-OLED，面板自7月起量产，成品于本月初在日本上市。ColorEdge是用于照片与视频制作、色彩校正的专业显示器系列，EIZO曾于2021年凭借自动校准等技术获得美国电影艺术与科学学院颁发的科学技术奖。",
+        "why": "QD-OLED首次进入专业色彩管理显示器这一高附加值细分市场，有助于三星显示拓展除电视和游戏显示器之外的专业应用客户。",
+        "tags": [
+          "QD-OLED",
+          "专业显示器",
+          "三星显示",
+          "EIZO"
+        ]
+      },
+      {
+        "id": "url:702f9ff82b63b761",
+        "kind": "news",
+        "title_zh": "三星显示向EIZO供应QD-OLED面板，用于其首款OLED ColorEdge专业显示器",
+        "summary_zh": "三星显示宣布向日本EIZO供应31.5英寸4K QD-OLED面板，用于ColorEdge CG3200X，这是EIZO色彩管理显示器产品线中首款自发光产品，面板自7月起量产，产品于12月1日在日本开售。该显示器具备4K分辨率、1000尼特峰值亮度（全屏白色300尼特）和1,500,000:1对比度，采用三星显示2026年3月推出的低反射高耐久薄膜QuantumBlack，反射光较此前薄膜减少约20%，EIZO还自行开发了ABL控制以缓解OLED显示器常见的整体亮度骤降问题。",
+        "why": "低反射薄膜与定制ABL控制等配套方案随面板一同进入专业显示器市场，显示面板厂与整机厂在专业显示领域的协同正在加深。",
+        "tags": [
+          "QD-OLED",
+          "4K",
+          "专业显示器",
+          "低反射薄膜"
+        ]
+      },
+      {
+        "id": "url:ce3c4dbecb282d54",
+        "kind": "news",
+        "title_zh": "Youngwoo DSP与三星显示签订44亿韩元设备供应合同",
+        "summary_zh": "Youngwoo DSP于30日公告，与三星显示签订规模为43.6亿韩元的显示设备供应合同，合同金额相当于其去年销售额的5.42%。所供设备为显示检测与工艺相关设备，该公司凭借在OLED检测设备领域积累的技术和量产经验向三星显示等主要客户供货，并正将光学检测、图像处理、精密控制技术拓展至机器人、智能输送系统等业务。",
+        "why": "OLED检测与工艺设备订单落地，反映三星显示在面板产线上的持续设备投入，也显示韩国本土检测设备商正向外延业务扩展。",
+        "tags": [
+          "OLED检测设备",
+          "三星显示",
+          "设备合同",
+          "韩国供应链"
+        ]
+      },
+      {
+        "id": "url:c2e2cbb7f597d8ca",
+        "kind": "news",
+        "title_zh": "韩国显示协会扩大硕士博士至现场人员的全链条人才培养",
+        "summary_zh": "韩国显示产业协会正将人才培养体系从硕博士级研究人力扩展至产业现场实务人力，30日在首尔乐天酒店世界举行“2026显示创新人才培养战略会议”并分享年度成果，三星显示、LG显示、New Power Plasma、东进世美肯、AP Systems等企业及大学、研究机构约200名相关人士参会。面向产业现场需求的显示学院今年培训1314人，达到原定目标800人的164%，其中包括预备就业者465人和在职者849人。",
+        "why": "显示产业人才培养规模超出目标，有助于缓解韩国面板与设备产业链的实务人力缺口，支撑后续产线与技术研发投入。",
+        "tags": [
+          "人才培养",
+          "韩国显示产业",
+          "产业协会",
+          "产学研"
+        ]
+      }
+    ],
+    "trends": [
+      "QD-OLED正从电视和游戏显示器向专业色彩管理显示器等细分高附加值应用扩展",
+      "三星显示与材料、设备及整机厂商的产业链协同持续加深，涉及低反射薄膜、ABL控制和检测设备",
+      "韩国显示产业在人才培养与设备供应等配套环节同步加大投入"
+    ]
+  },
+  "items": [
+    {
+      "id": "url:a055edbe961d9ea9",
+      "kind": "news",
+      "title": "삼성D, 日 에이조 전문가용 모니터에 QD-OLED 공급",
+      "abstract": "삼성디스플레이가 일본 에이조(EIZO)의 전문가용 모니터에 퀀텀닷 유기발광다이오드(QD-OLED) 패널을 공급한다.삼성디스플레이는 1일 에이조의 컬러엣지 라인업 최초 자발광 제품인 'CG3200X'에 31.5인치 QD-OLED를 공급한다고 밝혔다. 패널은 지난 7월부터 양산하고 있다. 완제품은 이달 초 일본에서 출시된다.컬러엣지는 사진과 영상 제작, 색보정 등에 사용하는 전문가용 모니터 제품군이다. 에이조는 2021년 컬러엣지의 자동 캘리브레이션 기술 등으로 미국 영화예술과학아카데미로부터 과학기술상을 받은 바 있다.CG3200X는",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66102",
+      "source": "The Elec",
+      "published": "2026-12-01T09:45:29Z",
+      "authors": [],
+      "score": 8
+    },
+    {
+      "id": "url:702f9ff82b63b761",
+      "kind": "news",
+      "title": "Samsung Display to supply QD-OLED panels to EIZO for its first OLED ColorEdge professional monitor",
+      "abstract": "Samsung Display announced that it will supply 31.5\" 4K QD-OLED panels to Japan's EIZO, for the ColorEdge CG3200X - the first self-emissive monitor in EIZO's ColorEdge line of color-management monitors, which are used for photo and video editing and color grading. SDC says it began mass producing the panels in July, and the CG3200X goes on sale in Japan today (December 1). The CG3200X offers 4K resolution, a peak brightness of 1,000 nits (300 nits for full-screen white) and a contrast ratio of 1,500,000:1. The panel uses QuantumBlack, the low-reflection, high-durability film that SDC introduced in March 2026, which reflects about 20% less light than the company's previous film. EIZO developed its own ABL (Automatic Brightness Limiter) control for the monitor, to avoid the sudden drops in overall brightness that ABL usually causes on OLED monitors. Users can choose between Highlight Dimming, which dims only the bright areas of the image, and Uniform Dimming, which dims the whole screen evenly, and an indicator on the front of the monitor lights up when ABL is active.",
+      "url": "https://www.oled-info.com/samsung-display-supply-qd-oled-panels-eizo-its-first-oled-coloredge",
+      "source": "OLED-Info",
+      "published": "2026-12-01T06:37:15Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:ce3c4dbecb282d54",
+      "kind": "news",
+      "title": "영우디에스피, 삼성디스플레이와 44억원 장비 공급계약",
+      "abstract": "영우디에스피는 삼성디스플레이와 43억6000만원 규모의 디스플레이 장비 공급계약을 체결했다고 30일 공시했다. 계약금액은 지난해 매출의 5.42% 수준이다.공급하는 장비는 디스플레이 검사와 공정 관련 설비다. 영우디에스피는 유기발광다이오드(OLED) 검사장비 분야에서 축적한 기술과 양산 경험으로 삼성디스플레이 등 주요 고객사에 장비를 공급하고 있다.영우디에스피는 디스플레이 검사장비 사업에서 확보한 광학 검사, 영상처리, 정밀제어 기술을 다른 분야로도 확대하고 있다. 최근에는 로봇, 스마트 이송 시스템 공급 사업을 확대하고 있다. 반",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66086",
+      "source": "The Elec",
+      "published": "2026-11-30T16:28:26Z",
+      "authors": [],
+      "score": 4
+    },
+    {
+      "id": "url:c2e2cbb7f597d8ca",
+      "kind": "news",
+      "title": "디스플레이협회, 석·박사부터 현장인력까지 인재양성 확대",
+      "abstract": "한국디스플레이산업협회가 석·박사급 연구인력부터 산업 현장 실무인력까지 디스플레이 인재양성 체계를 확대하고 있다.협회는 30일 서울 롯데호텔월드에서 '2026 디스플레이 혁신인재양성 전략회의'를 열고 올해 인력양성 사업 성과를 공유했다고 밝혔다.행사에는 삼성디스플레이와 LG디스플레이, 뉴파워프라즈마, 동진쎄미켐, AP시스템 등 기업과 대학·연구기관 관계자 약 200명이 참석했다.산업 현장 수요에 맞춘 디스플레이 아카데미는 올해 1314명을 교육했다. 당초 목표인 800명의 164% 수준이다. 예비취업자 465명과 재직자 849명이 참",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66088",
+      "source": "The Elec",
+      "published": "2026-11-30T16:28:13Z",
+      "authors": [],
+      "score": 3
+    }
+  ],
+  "errors": [],
+  "plain": "显示行业日报 | 2026-12-01\n今日 26 篇论文 · 4 条新闻\n\n【论文日报】\n\n# 显示面板论文日报 2026-12-01\n\n- 检索机构关键词: 88 个 | 时间窗口: 2026-11-28 ~ 2026-12-01 | 新增论文: 26 篇\n- ⚠️ 检索失败批次 1 个(限流), 建议检查执行日志\n\n## 一般 [Credentials, Effort and Relatability: How Academic Influencers on Xiaohongshu Turn Educational Success into Platform Authority](https://doi.org/10.3390/journalmedia7040248)\n- 作者: Jingjing Wang\n- 期刊: Journalism and Media | 发表: 2026-11-28\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: This study examines how academic influencers on Xiaohongshu (RedNote) turn educational success into a platformed identity, understood as a persona assembled through the platform’s profile biography, cover and title text, hashtags, video and image-text formats and public engagement counts. Drawing on…\n\n## 一般 [Efficient blue emissive pyrene excimers for the application in non-doped OLEDs](https://doi.org/10.1016/j.dyepig.2026.114396)\n- 作者: Yibiao Ma, Chongrui Qu, Longjiang Xing\n- 期刊: Dyes and Pigments | 发表: 2026-11-28\n- 技术分类: OLED | 机构类别: \n\n## 一般 [Advancing Numerical Algorithms for Flood-Wave Simulation: Introducing the SWMM5+ Model and Its Application in Large-Scale River Networks](https://doi.org/10.3390/w18233006)\n- 作者: Cheng‐Wei Yu, Edward D. Tiernan, Sazzad Sharior\n- 期刊: Water | 发表: 2026-11-29\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: This study introduces and evaluates SWMM5+, a newly developed finite-volume Saint-Venant solver that extends the EPA SWMM framework. The solver’s structural architecture was designed with the foundational objective of facilitating computationally scalable simulations of large-scale river networks wi…\n\n## 一般 [Carbon Nanomaterial–Based Treatment of Wastewater for Heavy Metal Removal](https://doi.org/10.1002/wer.70701)\n- 作者: Marimuthu Govindasamy, RameshKumar Angappan, Arivalagan Pugazhendhi\n- 期刊: Water Environment Research | 发表: 2026-11-29\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Heavy-metal contamination of industrial discharge and urban wastewater requires treatment approaches that achieve low residual concentrations in chemically complex matrices. Carbon-based materials have been investigated as adsorbents because their porosity, surface chemistry, and morphology can be t…\n\n## 一般 [Electrically and Optically Reconfigurable Periodic Surface Topographies and Nonlinear Diffraction in Ferroelectric Nematic Thin Films](https://doi.org/10.1002/adom.72114)\n- 作者: Xiuhu Zhao, Yu Zou, Anjali Devi Das\n- 期刊: Advanced Optical Materials | 发表: 2026-11-29\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Ferroelectric nematic (N F) liquid crystals possess both fluidic behavior and spontaneous polarization, providing a promising platform for advanced electro‐optical and nonlinear photonic applications. While the design of bulk N F materials advances rapidly, harnessing their superior properties in th…\n\n## 一般 [Metasurface‐Enabled See‐Through Contact Lenses](https://doi.org/10.1002/nap2.70389)\n- 作者: Yuhui Gan, Andrea Di Falco\n- 期刊: Nanophotonics | 发表: 2026-11-29\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Contact lenses are the ultimate wearable optics platform, placing directly on the eye of the wearer a desired optical functionality, in an unobtrusive and lightweight form factor. Metasurfaces are ultrathin materials hosting regular distributions of features at the nanoscales, which offer unique opp…\n\n## 一般 [Salivary 2.6 k EV ‐Associated Cytokines in Periodontal Disease and Response to Non‐Surgrical Periodontal Treatment](https://doi.org/10.1111/jcpe.70229)\n- 作者: Ning Yang, Chun Liu, Srinivas Sulugodu Ramachandra\n- 期刊: Journal Of Clinical Periodontology | 发表: 2026-11-29\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: AIM: To evaluate cross-sectional and longitudinal changes of salivary extracellular vesicle (EV)-associated cytokines in periodontal status and response to non-surgical periodontal therapy (NSPT) for up to 6 months. MATERIALS AND METHODS: Sixty participants were recruited, including 20 healthy, 16 g…\n\n## 一般 [Target-conditioned generative design of MKNK1 ligands integrating scaffold-aware QSAR, repeated docking, and molecular dynamics](https://doi.org/10.1007/s11030-026-11739-4)\n- 作者: Jianxi Liu, Guotao Liu, Shulin Chen\n- 期刊: Molecular Diversity | 发表: 2026-11-29\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [2D carbon based nanomaterials for photocatalytic energy conversion and environment purification reactions](https://doi.org/10.20517/cs.2025.93)\n- 作者: Chenxu Zhu, Aocheng Feng, Yang Ding\n- 期刊: Chemical Synthesis | 发表: 2026-11-30\n- 技术分类: 封装/模组 | 机构类别: \n- 摘要: The sustainable development of humanity is facing two major challenges: environmental pollution and energy shortage. Solar light is a sustainable, clean, and inexpensive green energy source. Therefore, the efficient and fast utilization, conversion, and storage of solar energy have attracted increas…\n\n## 一般 [Achieving treatment improvement in a practical WWTP through an integrative framework – modelling, simulation and multi-objective optimization](https://doi.org/10.1007/s10668-026-08255-8)\n- 作者: 张一楠, Xinyao Wu, Xiang Zhang\n- 期刊: Environment Development and Sustainability | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Advances and emerging trends in anisotropic material design and properties for photothermal applications](https://doi.org/10.1007/s42114-026-02188-6)\n- 作者: Xin Ma, Yuerui Lu, Liu Yang\n- 期刊: Advanced Composites and Hybrid Materials | 发表: 2026-11-30\n- 技术分类: Micro-LED | 机构类别: \n- 摘要: Anisotropic materials are attracting increasing attention in the photothermal research credited to their unique structures, morphologies and orientational asymmetries. These features enable directional light absorption, tunable plasmonic responses, and controlled heat and mass transfer behaviours, t…\n\n## 一般 [Author Correction: Ultra-low power-consumption OLEDs via phosphor-assisted thermally-activated-delayed-fluorescence-sensitized narrowband emission](https://doi.org/10.1038/s41467-026-79463-z)\n- 作者: Chen Yin, Yangyang Xin, Tianyu Huang\n- 期刊: Nature Communications | 发表: 2026-11-30\n- 技术分类: OLED | 机构类别: \n- 摘要: In the version of this article initially published, in the Fig. 3c Source Data, there was a copy–paste error of Ir(PPy)₂acac absorption values into the tCz-FI-Abs column. In Fig. 5b, a maximum PE of “187.7 lm/W” was originally reported; the correct value is “185.5 lm/W.” The value in the figure has …\n\n## 一般 [Data for: Measuring the Centimeter-Scale Debris Environment with Inter-Satellite Laser Links: Diffraction Signatures, Terminal Requirements, and Network Retrieval](https://doi.org/10.5281/zenodo.24680348)\n- 作者: Haofan Dong, Xiaofang Wen\n- 期刊: Zenodo (CERN European Organization for Nuclear Research) | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Data for: Measuring the Centimeter-Scale Debris Environment with Inter-Satellite Laser Links:Diffraction Signatures, Terminal Requirements, and Network RetrievalHaofan Dong and Xiaofang Wen, Department of Engineering, University of Cambridge ContentsFigure_03.csv to Figure_14.csv: plotted values of …\n\n## 一般 [Experimental observation of bifractality for area-integrated passive scalar fluctuations in turbulent pipe flow](https://doi.org/10.1017/jfm.2026.12360)\n- 作者: Huixin Li, Jin-Han Xie, Guowei He\n- 期刊: Journal of Fluid Mechanics | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Scalar turbulence has been evidenced to display multifractality, complicating fundamental understanding and flow modelling. Recent studies demonstrate that the area integral of vorticity fluctuations gives approximate bifractal statistics, simplifying the problem description. In this study, we exami…\n\n## 一般 [Family Medicine Subinternship Settings and Perceived Preparedness for Residency, Michigan, 2024-2025](https://doi.org/10.3886/icpsr40028)\n- 作者: Patricia Elainee Sears\n- 期刊: ICPSR Data Holdings | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Family medicine subinternship guidelines recommend experiences across multiple patient-care settings, yet many programs remain predominantly inpatient. Researchers described the settings included in family medicine subinternships and identified perceived gaps in preparedness for residency from the c…\n\n## 一般 [High-throughput affinity measurements of activation domain–coactivator interactions](https://doi.org/10.1038/s41589-026-02354-3)\n- 作者: Nicole V. DelRosso, Peter Suzuki, Daniel Griffith\n- 期刊: Nature Chemical Biology | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Activation domains often fall within disordered regions of transcription factors and recruit coactivators that initiate transcription, yet how these regions recognize coactivators and tune gene activation strength remains largely unknown. Here we deploy a high-throughput microfluidic platform to ass…\n\n## 一般 [Monolithically Integrated Gate‐Driven Macro‐ and Micro‐Diodes for On‐Chip and Free Space Optical Interconnects](https://doi.org/10.1002/adma.75870)\n- 作者: Muhammad Hunain Memon, Huabin Yu, Yang Kang\n- 期刊: Advanced Materials | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Optical interconnects, including transmitters and receivers that communicate through free-space or guided optical media, are increasingly viewed as a scalable solution for high-speed and energy-efficient data communication. However, most existing implementations rely on discrete optical components t…\n\n## 一般 [Preregistration: Is slowing after stop signals larger after failed stops? A confirmatory test of the double difference in two public data sets (Study 5)](https://doi.org/10.5281/zenodo.24685491)\n- 作者: Hongwon Jeong\n- 期刊: Zenodo (CERN European Organization for Nuclear Research) | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Preregistration of a confirmatory analysis of existing, public data (secondary data), made public before any response time of the data was displayed, summarized, or analyzed. Question: in the stop-signal task, is the slowing of go responses at the trial after a stop signal larger after failed than a…\n\n## 一般 [Real-time electrochemical tuning of ultrahigh index mid-infrared metamaterials](https://doi.org/10.1038/s44455-026-00048-3)\n- 作者: Nicolas Spiesshofer, Tabitha Jones, Zoltan Sztranyovszky\n- 期刊: npj Metamaterials | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Resonant mid-infrared (MIR) plasmonic metamaterials strongly enhance light at their surfaces, enabling sensitive analyte detection via surface-enhanced IR absorption (SEIRA). However, exploiting their geometric sensitivity for resonance tuning has so far not yielded large real-time MIR modulation. H…\n\n## 一般 [Reconfigurable Ferroelectric Van der Waals Heterostructure for Noise‐Robust Neuromorphic Motion Inference](https://doi.org/10.1002/adma.75902)\n- 作者: Minji Kim, Jong Hun Moon, Sion Kim\n- 期刊: Advanced Materials | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Integrated neuromorphic systems mimic the biological pathway from sensing through memory and decision to action, ideally uniting all functions in one architecture. However, existing platforms integrate only part of this pathway, and their conductance-based electrical readout reintroduces the wiring,…\n\n## 一般 [Researching Features and Revision Outcomes of Internal Feedback in Comparison with Peer and Teacher Feedback](https://doi.org/10.58304/ijts.261216)\n- 作者: Maggie Ma\n- 期刊: International Journal of TESOL Studies | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Internal feedback is essential to learner self-regulation. However, there is limited research on internal feedback learners generate by comparing their writing with peers’ production. This study investigated feedback features and revision outcomes associated with internal feedback produced by 12 EFL…\n\n## 一般 [Robust hole-transport layers enabled by spiro-based dendrimers for efficient perovskite quantum dot light-emitting diodes](https://doi.org/10.1093/nsr/nwag744)\n- 作者: Xin Luo, Daqing Zhang, Xiansheng Li\n- 期刊: National Science Review | 发表: 2026-11-30\n- 技术分类: QLED/QD | 机构类别: \n- 摘要: The development of robust and efficient hole-transport layers (HTLs) is essential for advancing perovskite quantum dot light-emitting diodes (Pe-QLEDs) toward next-generation display applications. However, conventional hole-transport materials (HTMs) typically suffer from poor thermal stability and …\n\n## 一般 [Simultaneous Activation of Pyroptosis and cGAS‐STING Pathway With Engineered Bacterial OMVs Encapsulating Iridium (III) Complex for Cancer Chemoimmunotherapy](https://doi.org/10.1002/adfm.79976)\n- 作者: Wen Qin, Shan Jiang, Sihan Chen\n- 期刊: Advanced Functional Materials | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: To overcome inefficient immunogenic cell death (ICD) induction and the immunosuppressive tumor microenvironment (TME) in cancer immunotherapy, we developed a multifunctional platform using Salmonella VNP20009‐derived outer membrane vesicles (OMVs). OMVs displayed MMP‐2‐cleavable melittin on the surf…\n\n## 一般 [Stable and Context‐Sensitive Components of Interpersonal Complementarity](https://doi.org/10.1111/jopy.70114)\n- 作者: Kimberly Gilbert, Florian Bachofner, Maxim Trenkenschuh\n- 期刊: Journal of Personality | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: OBJECTIVE: Interpersonal complementarity, in which warmth elicits warmth and dominance elicits submissiveness, is central to interpersonal theory. This study examined whether complementarity is stable across couples, varies across interpersonal situations, and relates to relationship satisfaction. M…\n\n## 一般 [Student- and school-level factors associated with physician-scientist career intentions among Korean medical students: a cluster-robust path analysis](https://doi.org/10.3946/kjme.2026.241)\n- 作者: Hye-Kyung Shin, Shinjun Park, Sangmi Teresa Lee\n- 期刊: Korean journal of medical education | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: PURPOSE: We used social cognitive career theory as the guiding framework to examine student- and school-level factors associated with Korean medical students' intentions to pursue physician-scientist careers. METHODS: A nationwide online survey was conducted with 1,939 students from 39 Korean medica…\n\n## 一般 [lensfoundry-jwst: ready-to-model strong lens imaging data from JWST](https://doi.org/10.5281/zenodo.24670473)\n- 作者: Samuel C. Lange\n- 期刊: Zenodo (CERN European Organization for Nuclear Research) | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Ready-to-model image stamps of strong gravitational lenses from three samples, reduced from James Webb Space Telescope archive NIRCam imaging. For every lens and filter the record provides the science image, a per-pixel noise map, the point-spread function (PSF) and its error map, and a hand-drawn c…\n\n【行业新闻】\n\n显示行业日报 | 2026-12-01\n今日 26 篇论文 · 4 条新闻\n\n今日条目集中在三星显示与QD-OLED相关的产业链动态：QD-OLED面板首次进入EIZO专业色彩管理显示器产品线，同时三星显示与韩国设备商签订检测与工艺设备供应合同。此外，韩国显示行业协会公布的人才培养数据显示，现场实务培训规模已明显超出年度目标。\n\n行业新闻\n\n1. 三星显示向日本EIZO专业显示器供应QD-OLED\n   The Elec · 2026-12-01\n   三星显示将向日本EIZO的ColorEdge专业显示器产品线供应QD-OLED面板，首款自发光的ColorEdge产品CG3200X采用31.5英寸QD-OLED，面板自7月起量产，成品于本月初在日本上市。ColorEdge是用于照片与视频制作、色彩校正的专业显示器系列，EIZO曾于2021年凭借自动校准等技术获得美国电影艺术与科学学院颁发的科学技术奖。\n   https://www.thelec.kr/news/articleView.html?idxno=66102\n\n2. 三星显示向EIZO供应QD-OLED面板，用于其首款OLED ColorEdge专业显示器\n   OLED-Info · 2026-12-01\n   三星显示宣布向日本EIZO供应31.5英寸4K QD-OLED面板，用于ColorEdge CG3200X，这是EIZO色彩管理显示器产品线中首款自发光产品，面板自7月起量产，产品于12月1日在日本开售。该显示器具备4K分辨率、1000尼特峰值亮度（全屏白色300尼特）和1,500,000:1对比度，采用三星显示2026年3月推出的低反射高耐久薄膜QuantumBlack，反射光较此前薄膜减少约20%，EIZO还自行开发了ABL控制以缓解OLED显示器常见的整体亮度骤降问题。\n   https://www.oled-info.com/samsung-display-supply-qd-oled-panels-eizo-its-first-oled-coloredge\n\n3. Youngwoo DSP与三星显示签订44亿韩元设备供应合同\n   The Elec · 2026-11-30\n   Youngwoo DSP于30日公告，与三星显示签订规模为43.6亿韩元的显示设备供应合同，合同金额相当于其去年销售额的5.42%。所供设备为显示检测与工艺相关设备，该公司凭借在OLED检测设备领域积累的技术和量产经验向三星显示等主要客户供货，并正将光学检测、图像处理、精密控制技术拓展至机器人、智能输送系统等业务。\n   https://www.thelec.kr/news/articleView.html?idxno=66086\n\n4. 韩国显示协会扩大硕士博士至现场人员的全链条人才培养\n   The Elec · 2026-11-30\n   韩国显示产业协会正将人才培养体系从硕博士级研究人力扩展至产业现场实务人力，30日在首尔乐天酒店世界举行“2026显示创新人才培养战略会议”并分享年度成果，三星显示、LG显示、New Power Plasma、东进世美肯、AP Systems等企业及大学、研究机构约200名相关人士参会。面向产业现场需求的显示学院今年培训1314人，达到原定目标800人的164%，其中包括预备就业者465人和在职者849人。\n   https://www.thelec.kr/news/articleView.html?idxno=66088\n"
+}
