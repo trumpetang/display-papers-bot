@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T19:22:21Z",
+  "digest": {
+    "overview": "今日条目集中在OLED与MicroLED两条主线：苹果iPad Air转向OLED带动三星显示与BOE的供应竞争，同时三星显示越南模组产线周边设备与材料配套持续完善。MicroLED方面，Avicena与Ennostar达成代工合作，行业会议MicroLED-Connect 2027进入早鸟报名阶段。此外，OLED在车载尾灯与AI可穿戴设备上的应用继续扩展。",
+    "papers": [],
+    "news": [
+      {
+        "id": "url:6390ba576db9b198",
+        "kind": "news",
+        "title_zh": "MicroLED-Connect 2027早鸟票12月18日截止，最高可省38%",
+        "summary_zh": "MicroLED-Connect 2027早鸟优惠将于2026年12月18日截止，单人通票价格为700欧元，而非1100欧元，所有优惠票至少比全价低35%。会议将于2027年9月22-23日在荷兰埃因霍温High Tech Campus举行，9月21日设大师课与参观，并与AR/VR Connect、Optical I/O Connect同址举办，一张通票覆盖三场活动。",
+        "why": "会议与AR/VR、光互连同址联动，反映MicroLED正与光互连、近眼显示生态加速融合。",
+        "tags": [
+          "MicroLED",
+          "行业会议",
+          "AR/VR",
+          "光互连"
+        ]
+      },
+      {
+        "id": "url:ec8229bbca17f4c2",
+        "kind": "news",
+        "title_zh": "Avicena与Ennostar合作，为其LightBundle光互连制造microLED产品",
+        "summary_zh": "microLED光互连开发商Avicena与台湾LED厂商Ennostar宣布战略合作，Ennostar将为Avicena的LightBundle光互连制造并供应部分microLED产品。双方将在代工制造、工艺开发和量产方面合作，Ennostar作为Avicena的供应商；Avicena此前于2022年收购Nanosys的GaN microLED晶圆厂与工程团队。",
+        "why": "microLED从显示向光互连延伸并引入外部代工，可能重塑microLED供应链分工。",
+        "tags": [
+          "MicroLED",
+          "光互连",
+          "代工合作",
+          "供应链"
+        ]
+      },
+      {
+        "id": "url:cdc67921878a1d64",
+        "kind": "news",
+        "title_zh": "三星显示将独家供应iPad Air 13英寸OLED面板",
+        "summary_zh": "三星显示预计将独家供应苹果明年上半年推出的iPad Air所用13英寸OLED面板，同时供应11英寸面板；中国BOE推进供应的型号仅为11英寸。据悉BOE自10月起已投入iPad Air 11英寸面板所需玻璃基板，因苹果最终审批晚于计划，为赶上明年1月出货而先行生产。",
+        "why": "三星显示在iPad Air OLED供应中占据主导，BOE以风险生产争取11英寸份额，中韩面板厂竞争加剧。",
+        "tags": [
+          "OLED",
+          "iPad Air",
+          "三星显示",
+          "BOE"
+        ]
+      },
+      {
+        "id": "url:8371e5a93d1ecc7a",
+        "kind": "news",
+        "title_zh": "AP Systems在越南启用OLED模组设备工厂，毗邻三星显示模组产线",
+        "summary_zh": "韩国AP Systems宣布在越南Bac Ninh省建成新的OLED后段（模组）设备工厂，于2026年11月底开始运营，厂房面积3366平方米，含设备组装与调试设施，可就近为客户模组产线设计、建造、安装和改造OLED生产设备。Bac Ninh是三星显示OLED模组生产的主要全球枢纽，三星2024年决定在此建设18亿美元新模组线，累计投资约83亿美元。",
+        "why": "设备厂贴近三星显示越南模组集群布局，将强化当地OLED后段设备配套与响应速度。",
+        "tags": [
+          "OLED",
+          "模组设备",
+          "越南",
+          "三星显示"
+        ]
+      },
+      {
+        "id": "url:d5cb677b08f2cdcd",
+        "kind": "news",
+        "title_zh": "苹果2027年iPad OLED面板需求预计达1300万片，三星显示约占60%",
+        "summary_zh": "据韩国最新报告，随着iPad Air从LCD转向OLED，苹果2027年预计订购1300万至1350万片iPad OLED面板，其中iPad Air最大为750万片，iPad Pro为350万至400万片，iPad mini为200万片。三星显示预计独家供应13英寸iPad Air面板，并供应11英寸Air面板及全部iPad mini面板，约占苹果iPad OLED订单的60%。",
+        "why": "iPad全系转向OLED将带来可观面板需求，三星显示份额领先，BOE争取剩余11英寸订单。",
+        "tags": [
+          "OLED",
+          "iPad",
+          "三星显示",
+          "面板需求"
+        ]
+      },
+      {
+        "id": "url:d2360445f6b6dd8d",
+        "kind": "news",
+        "title_zh": "Sunic System获韩国KOSDAQ大奖金融委员会委员长奖",
+        "summary_zh": "Sunic System宣布在首尔汝矣岛韩国交易所举行的第18届韩国KOSDAQ大奖中荣获金融委员会委员长奖，该奖由中小风险企业部与KOSDAQ协会主办，综合评估经营业绩、技术开发实绩与KOSDAQ市场贡献度。公司为笔记本、平板用OLED及智能眼镜用超小型显示器产线供应蒸镀设备，2016年向韩国面板厂供应大尺寸OLED量产蒸镀设备后，又推进FMM方式8.6代OLED四条蒸镀线。",
+        "why": "蒸镀设备商获资本市场认可，反映OLED产线扩产对国产设备的需求持续。",
+        "tags": [
+          "OLED",
+          "蒸镀设备",
+          "Sunic System",
+          "KOSDAQ"
+        ]
+      },
+      {
+        "id": "url:65375a6378953885",
+        "kind": "news",
+        "title_zh": "BOE据称在未获苹果最终批准前已开始为2027年iPad Air生产OLED面板",
+        "summary_zh": "据韩国最新报道，BOE已开始为苹果下一代iPad Air生产11英寸OLED面板，尽管苹果尚未给出最终批准；BOE于10月开始投入玻璃基板，目标是2027年1月量产并首次出货。新款iPad Air预计2027年上半年发布，将是Air系列首次采用OLED，BOE仅竞争11英寸型号。",
+        "why": "BOE以风险生产抢进度，若获批将扩大其在苹果OLED供应链中的份额，否则面临报废风险。",
+        "tags": [
+          "OLED",
+          "iPad Air",
+          "BOE",
+          "风险生产"
+        ]
+      },
+      {
+        "id": "url:328f6f8e56655ab2",
+        "kind": "news",
+        "title_zh": "从发光材料到喷墨打印：OLED-Info Pro最新付费文章",
+        "summary_zh": "OLED-Info Pro持续发布关于OLED技术、市场与企业的深度研究与分析，自8月上次汇总以来已发布17篇新付费文章，包括解释OLED像素背后发光材料与背板的两大技术系列、LG Display与TCL CSOT公司聚焦，以及BOE对维信诺兴趣、喷墨打印、中韩力量对比变化、内存涨价对OLED采用影响的战略分析。该批文章完成七部分OLED显示背板指南，并启动新的六部分OLED发光材料系统系列。",
+        "why": "付费研究覆盖发光材料、背板与喷墨打印等关键环节，为产业决策提供系统性技术参考。",
+        "tags": [
+          "OLED",
+          "行业研究",
+          "喷墨打印",
+          "发光材料"
+        ]
+      },
+      {
+        "id": "url:50e72b5cd83b5229",
+        "kind": "news",
+        "title_zh": "新款奥迪Q7采用由OLEDWorks驱动的第三代数字OLED尾灯",
+        "summary_zh": "OLEDWorks宣布其Atala数字OLED技术为奥迪最新2026款Q7 SUV的数字OLED尾灯提供支持，这是第二款采用OLEDWorks数字OLED照明的Q7。新尾灯采用奥迪第三代数字OLED技术（OLEDWorks称digital OLED 3.0），客户可选多达8种数字灯光签名，高于上一代的4种，奥迪称新面板分段数更多，可实现三维效果，但双方未披露具体分段数。",
+        "why": "数字OLED尾灯向更多车型与更高个性化升级，利好车载OLED照明供应链。",
+        "tags": [
+          "OLED",
+          "车载照明",
+          "奥迪",
+          "OLEDWorks"
+        ]
+      },
+      {
+        "id": "url:c7caa13ad735e45b",
+        "kind": "news",
+        "title_zh": "Meta Muse Charm",
+        "summary_zh": "Meta Muse Charm是一款掌心大小、钥匙扣形态的设备，围绕Meta的Muse个人AI代理构建，配备2英寸OLED触摸屏，呈圆角方形，可显示用户自定义的Muse动画头像（Meta未披露其他显示规格）。其他配置包括500万像素前摄与900万像素后摄、圆形按钮内置指纹传感器、麦克风与扬声器、Wi-Fi/蓝牙/5G连接、IP54防护及最长24小时续航，现已在美国以299美元发售，含12个月Verizon 5G服务。",
+        "why": "AI可穿戴设备采用小尺寸OLED触控屏，为OLED在新型AI终端上的应用提供新场景。",
+        "tags": [
+          "OLED",
+          "AI可穿戴",
+          "Meta",
+          "小尺寸显示"
+        ]
+      }
+    ],
+    "trends": [
+      "苹果iPad Air转向OLED带动面板订单增长，三星显示与BOE围绕13英寸和11英寸型号展开供应竞争。",
+      "三星显示越南模组产线集群持续扩张，配套设备与材料企业加速在当地布局。",
+      "OLED与MicroLED应用边界外扩，覆盖车载数字尾灯、AI可穿戴设备及microLED光互连等新场景。"
+    ]
+  },
+  "items": [
+    {
+      "id": "url:6390ba576db9b198",
+      "kind": "news",
+      "title": "MicroLED-Connect 2027 early bird ends December 18 - register now and save up to 38%",
+      "abstract": "The early bird discount for MicroLED-Connect 2027 ends on December 18, 2026. If you plan to join us in Eindhoven next September, now is the time to book: a 1-person pass costs €700 instead of €1,100, and every pass in the offer is at least 35% below the full price. MicroLED-Connect 2027 will take place on September 22-23, 2027 at the High Tech Campus in Eindhoven, the Netherlands, with masterclasses and tours on September 21. It is again co-located with AR/VR Connect and Optical I/O Connect, and one pass covers all three.",
+      "url": "https://www.microled-info.com/microled-connect-2027-early-bird-ends-december-18-register-now-and-save-38",
+      "source": "MicroLED-Info",
+      "published": "2026-12-02T16:13:34Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:ec8229bbca17f4c2",
+      "kind": "news",
+      "title": "Avicena partners with Ennostar to manufacture microLED products for its LightBundle optical interconnects",
+      "abstract": "MicroLED optical interconnect developer Avicena and Taiwan-based LED maker Ennostar announced a strategic partnership, under which Ennostar will manufacture and supply certain microLED-based products for Avicena's LightBundle optical interconnects. The two companies will cooperate on contract manufacturing, process development and mass production, with Ennostar serving as a supplier to Avicena. This is an interesting development, as Avicena has its own microLED R&D and production capabilities. In 2022, Avicena acquired the GaN microLED fab and engineering team of Nanosys . The fab was originally built by glō (which Nanosys acquired in 2021), which invested over $200 million in the facility. Avicena will now likely source at least some of its microLED products from Ennostar, and it is not yet clear whether its own fab will continue to produce microLEDs, or focus on R&D and process development.",
+      "url": "https://www.microled-info.com/avicena-partners-ennostar-manufacture-microled-products-its-lightbundle-optical",
+      "source": "MicroLED-Info",
+      "published": "2026-12-02T11:46:41Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:cdc67921878a1d64",
+      "kind": "news",
+      "title": "삼성D, 아이패드 에어 13인치 OLED 단독 공급",
+      "abstract": "삼성디스플레이가 내년 상반기 출시 예정인 애플 아이패드 에어에 13인치 유기발광다이오드(OLED) 패널을 단독 공급할 전망이다. 삼성디스플레이는 11인치 패널도 공급한다. 중국 BOE가 공급을 추진하는 모델은 11인치뿐이다.2일 업계에 따르면 BOE는 지난 10월부터 아이패드 에어 11인치 패널 생산에 쓸 유리기판을 투입했다. 애플의 최종 승인이 예정보다 늦어지자 내년 1월 출하 일정에 맞추기 위해 생산을 먼저 시작한 것으로 파악됐다.BOE는 당초 계획보다 애플의 최종 승인 일정이 늦어지면서 리스크 생산에 들어간 것으로 전해졌다.",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66195",
+      "source": "The Elec",
+      "published": "2026-12-02T14:49:14Z",
+      "authors": [],
+      "score": 5
+    },
+    {
+      "id": "url:8371e5a93d1ecc7a",
+      "kind": "news",
+      "title": "AP Systems starts operating an OLED module equipment plant in Vietnam, close to Samsung Display's module lines",
+      "abstract": "Korea-based AP Systems announced that it has completed a new OLED back-end (module) equipment plant in Bac Ninh province, Vietnam, which starts operating at the end of November 2026. The 3,366 m² plant includes equipment assembly and setup facilities, and will enable AP Systems to design, build, install and modify OLED production equipment locally, close to its customers' module lines. Bac Ninh is Samsung Display's main global hub for OLED module production. In 2024 SDC decided to build a new $1.8 billion module line there , mostly for automotive and IT OLED modules, which brought Samsung's cumulative investment in the province to about $8.3 billion. SDC's back-end lines in Vietnam are expanding beyond smartphone panels, to 8.6-Gen IT OLEDs, foldable OLEDs and automotive OLEDs. AP Systems supplies back-end equipment such as module dispensers (MDS) and module lamination systems (MLS), and it says that the more panel sizes, formats and applications its customers produce, the more module equipment they need - and every change in a customer's product mix also creates demand for line modifications and added processes.",
+      "url": "https://www.oled-info.com/ap-systems-starts-operating-oled-module-equipment-plant-vietnam-close-samsung",
+      "source": "OLED-Info",
+      "published": "2026-12-02T14:00:04Z",
+      "authors": [],
+      "score": 5
+    },
+    {
+      "id": "url:d5cb677b08f2cdcd",
+      "kind": "news",
+      "title": "Apple's iPad OLED panel demand to reach 13 million units in 2027, with Samsung Display taking around 60%",
+      "abstract": "According to a new report from Korea, Apple is expected to order 13 to 13.5 million OLED panels for its iPad tablets in 2027, as it switches the iPad Air from LCD to OLED. The iPad Air will be the largest product at 7.5 million panels, followed by the iPad Pro at 3.5 to 4 million and the iPad mini at 2 million. Samsung Display is expected to be the sole supplier of the 13-inch iPad Air panels, and it will also supply 11-inch Air panels and all of the iPad mini panels, which should give it around 60% of Apple's iPad OLED orders. Samsung Display is expected to supply 5 to 5.5 million iPad Air panels, and together with 2 million iPad mini panels, its shipments for these two products alone will reach 7 to 7.5 million. BOE is aiming to supply the rest of the iPad Air panels, 2 to 2.5 million 11-inch panels, and as we reported earlier today , it has already started producing these panels ahead of Apple's final approval. If BOE's entry into the supply chain is delayed, Samsung's share will grow further. LG Display is expected to focus on the high-end iPad Pro, and Apple may give it most of its 2027 iPad Pro orders. In 2026, LGD is estimated to supply 3 million iPad Pro panels and Samsung 500,000. If Apple keeps a similar split in 2027 (as we assumed in the chart above), Samsung will end up with around 60% of all iPad OLED panels.",
+      "url": "https://www.oled-info.com/apples-ipad-oled-panel-demand-reach-13-million-units-2027-samsung-display",
+      "source": "OLED-Info",
+      "published": "2026-12-02T15:31:38Z",
+      "authors": [],
+      "score": 4
+    },
+    {
+      "id": "url:d2360445f6b6dd8d",
+      "kind": "news",
+      "title": "선익시스템, 대한민국코스닥대상 금융위원장상 수상",
+      "abstract": "선익시스템은 1일 서울 여의도 한국거래소에서 열린 제18회 대한민국코스닥대상에서 금융위원회 위원장상을 수상했다고 밝혔다.대한민국코스닥대상은 중소벤처기업부와 코스닥협회가 주관하는 행사다. 경영 성과와 기술개발 실적, 코스닥시장 기여도 등을 종합 평가해 우수 상장사를 선정한다.선익시스템은 노트북, 태블릿용 유기발광다이오드(OLED)와 스마트글래스용 초소형 디스플레이 생산라인에 증착장비를 공급하고 있다.2016년 국내 패널사에 대형 OLED 양산용 증착장비를 공급한 데 이어 파인메탈마스크(FMM) 방식 8.6세대 OLED 4개 증착라인을",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66193",
+      "source": "The Elec",
+      "published": "2026-12-02T10:52:18Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:65375a6378953885",
+      "kind": "news",
+      "title": "BOE reportedly starts producing OLED panels for Apple's 2027 iPad Air, before receiving Apple's final approval",
+      "abstract": "According to a new report from Korea, BOE has started producing 11-inch OLED panels for Apple's next iPad Air, even though Apple has not yet given its final approval. BOE started loading glass substrates for these panels in October, after Apple's final approval was delayed beyond the original schedule, and it is targeting mass production and the first panel shipments in January 2027. The new iPad Air, expected to launch in the first half of 2027, will be the first Air model to adopt an OLED display. This approach is called \"risk production\": a supplier starts making products before the customer's final approval, so that it can meet the delivery schedule. It is a gamble. If Apple does not approve the panels, BOE may have to scrap them, but if it waits for a late approval, it may not be able to ramp up in time to ship the volumes it hopes to win. BOE is only competing for the 11-inch model. Samsung Display is expected to be the sole supplier of the 13-inch iPad Air panels, and it will also supply 11-inch panels. Out of the around 7.5 million iPad Air OLED panels that Apple is expected to need in 2027, BOE is projected to supply 2 to 2.5 million, and Samsung 5 to 5.5 million ( see our separate article for the full 2027 iPad OLED supply breakdown ).",
+      "url": "https://www.oled-info.com/boe-reportedly-starts-producing-oled-panels-apples-2027-ipad-air-receiving",
+      "source": "OLED-Info",
+      "published": "2026-12-02T15:31:21Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:328f6f8e56655ab2",
+      "kind": "news",
+      "title": "From Emitters to Inkjet Printing: OLED-Info Pro's latest premium articles",
+      "abstract": "OLED-Info Pro continues to publish in-depth research and analysis on OLED technologies, markets and the companies that shape the industry. Since our last roundup in August , we have published 17 new premium articles: two technology series that explain the emitters and the backplanes behind every OLED pixel, company spotlights on LG Display and TCL CSOT, and strategic analysis of BOE's interest in Visionox, inkjet printing, the shifting balance of power between China and Korea, and what rising memory prices really mean for OLED adoption. This batch completes our seven-part guide to OLED display backplanes and launches a new six-part series, OLED Emitter Systems . It also includes an exclusive Q&A with blue phosphorescent emitter developer LORDIN, a new edition of Bright Side with Brannan , and our quarterly walk down OLED memory lane. In November, Pro subscribers also gained access to our first interactive market report, on OLED stack materials . Below is an overview of the latest premium stories, and why each is worth your time.",
+      "url": "https://www.oled-info.com/emitters-inkjet-printing-oled-info-pros-latest-premium-articles-2026-11",
+      "source": "OLED-Info",
+      "published": "2026-12-02T04:00:06Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:50e72b5cd83b5229",
+      "kind": "news",
+      "title": "The new Audi Q7 adopts third-generation digital OLED rear lights powered by OLEDWorks",
+      "abstract": "OLEDWorks announced that its Atala digital OLED technology powers the digital OLED rear lights in Audi's latest 2026 Q7 SUV. This is the second Q7 to use OLEDWorks' digital OLED lighting - the upgraded 2024 Q7 ( which we covered in 2024 ) introduced first-generation digital OLED rear lights with 36 segments and four digital light signatures, while the new model adopts Audi's third-generation digital OLED technology (OLEDWorks calls it digital OLED 3.0). The new rear lights offer a lot more personalization: customers can choose from up to eight digital light signatures (Audi says these cover both the rear lights and the headlights), up from four in the previous model. Audi says that the new OLED panels have more segments than previous generations, which enables light signatures with three-dimensional effects, although neither company disclosed the exact number of segments. The digital OLED rear lights are an optional extra on the new Q7.",
+      "url": "https://www.oled-info.com/new-audi-q7-adopts-third-generation-digital-oled-rear-lights-powered-oledworks",
+      "source": "OLED-Info",
+      "published": "2026-12-01T13:58:56Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:c7caa13ad735e45b",
+      "kind": "news",
+      "title": "Meta Muse Charm",
+      "abstract": "The Meta Muse Charm is a palm-sized, keychain-style device built around Meta's Muse personal AI agent. It sports a 2\" OLED touch display with a rounded-square shape, which shows the user's customizable animated Muse avatar (Meta did not disclose any other display specifications). Other features include a 5MP front camera and a 9MP rear camera, a fingerprint sensor built into the round button, microphones and a speaker, Wi-Fi, Bluetooth and 5G connectivity, an IP54 rating and up to 24 hours of battery life. The Muse Charm is now available in the US for $299, including 12 months of Verizon 5G service.",
+      "url": "https://www.oled-info.com/meta-muse-charm",
+      "source": "OLED-Info",
+      "published": "2026-12-02T15:13:14Z",
+      "authors": [],
+      "score": 2
+    }
+  ],
+  "errors": [],
+  "plain": "显示行业日报 | 2026-12-03\n今日 32 篇论文 · 10 条新闻\n\n【论文日报】\n\n# 显示面板论文日报 2026-12-03\n\n- 检索机构关键词: 88 个 | 时间窗口: 2026-11-30 ~ 2026-12-03 | 新增论文: 32 篇\n\n## 一般 [A veiled BKL singularity and its holographic probes](https://doi.org/10.48550/arxiv.2611.41791)\n- 作者: Sean A. Hartnoll, Alexander Zhiboedov\n- 期刊: arXiv | 发表: 2026-11-30\n- 技术分类: 显示光学 | 机构类别: \n- 摘要: We analyse an M-theory realisation of BKL chaos in the interior of a black hole dual to nonzero-temperature ABJM theory. We show that BKL bounces in the interior lead to complex extremal surfaces which we call holographic veils. Holographic veils effectively hide the physical, real black hole interi…\n\n## 一般 [Advancing Tracheostomy Care Across the Lifespan and Care Continuum](https://doi.org/10.62905/001c.175479)\n- 作者: Vinciya Pandian, Michael Joel Brenner\n- 期刊: Tracheostomy Official Journal of the Global Tracheostomy Collaborative | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Tracheostomy care across the lifespan depends on individualized decisions and reliable systems that support airway safety, communication, and participation in daily life. Emerging evidence suggests that ventilator pressure requirements alone are insufficient to predict outcomes or guide tracheostomy…\n\n## 一般 [Effect of activated biochar incorporation on microstructure and hydrogen storage kinetics of AZ31 magnesium alloy](https://doi.org/10.1016/j.matchemphys.2026.133425)\n- 作者: Song‐Jeng Huang, Mahnaz Mahmoudi, Devasena Kalimamurugan\n- 期刊: Materials Chemistry and Physics | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Folded Periodically-Poled Thin-Film Lithium Niobate for Compact and Efficient Frequency Conversion](https://doi.org/10.48550/arxiv.2611.40492)\n- 作者: Shengyuan Lu, C. J. Xin, Jiayu Yang\n- 期刊: arXiv | 发表: 2026-11-30\n- 技术分类: OLED | 机构类别: \n- 摘要: Efficient nonlinear frequency conversion is essential for emerging applications ranging from quantum frequency conversion and photon-pair generation to squeezing and integrated optical amplification. Periodically poled thin-film lithium niobate (TF-PPLN) is a leading platform for realizing such proc…\n\n## 一般 [Hybrid HiPIMS/MFMS-deposited TiCN-Cu/TiN-Cu/Ti nanocomposite films: Effect of copper content on the microstructure, mechanical and wear properties](https://doi.org/10.1016/j.surfcoat.2026.134201)\n- 作者: Jing Kong, Xiaomi Chen, Chunjie Xiang\n- 期刊: Surface and Coatings Technology | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Implementation of Visual Speech Assistance for Hearing-Impaired Users Using a Raspberry Pi-Based Smart Hat](https://doi.org/10.3390/electronics15235616)\n- 作者: Ching‐Ta Lu, Haoyu Yang, Zhong-Wei Wang\n- 期刊: Electronics | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: A large proportion of the global population suffers from hearing loss. In particular, people with sensorineural hearing loss often experience recruitment phenomena, making it difficult for them to rely on conventional hearing aids in severely noisy environments. Since traditional hearing aids primar…\n\n## 一般 [Simultaneous inference on mean difference for large-scale functional data under weak constraints](https://doi.org/10.1080/07350015.2026.2770659)\n- 作者: Kaijie Xue, Fang Yao, Riquan Zhang\n- 期刊: Journal of Business and Economic Statistics | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: In data-rich contexts, time-varying economic and financial series typically display pronounced volatility and limited smoothness, emerging as large-scale functional data. However, such real-world random processes often violate the standard assumptions on traditional functional data, such as square-i…\n\n## 一般 [Tidal Evolution of Satellite Dwarf Galaxies. II. Ultra-diffuse and Dark-matter-deficient Remnants](https://doi.org/10.48550/arxiv.2611.41179)\n- 作者: Feihong He, Fangzhou Jiang\n- 期刊: arXiv | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Dwarf galaxies exhibit substantial structural diversity, with some displaying both low surface brightness---characteristic of ultra-diffuse galaxies (UDGs), and a deficit of dark matter (DM) within their stellar extent. We examine these joint requirements with the suite of controlled simulations of …\n\n## 一般 [Two Paths of South Korean Forensic Culture: The Historical Formation of the Concepts of Scientific Investigation and Forensic Medicine](https://doi.org/10.7580/kjlm.2026.50.4.146)\n- 作者: Byeong Woong Min\n- 期刊: Korean Journal of Legal Medicine | 发表: 2026-11-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: In this paper, I examined the historical formation and transformation of the concepts of scientific investigation and forensic medicine from the 1960s to the early 1980s. Analyzing how prosecutors, police, and forensic pathologists utilized these concepts reveals the contribution of forensic actors …\n\n## 一般 [Ultra‐Wide‐Color‐Gamut With Dielectric Localized‐Index‐Matched Dimer Metasurfaces](https://doi.org/10.1002/nap2.70393)\n- 作者: Jiajun Zhu, Xiaoxin Li, Yu Hongli\n- 期刊: Nanophotonics | 发表: 2026-11-30\n- 技术分类: 封装/模组 | 机构类别: \n- 摘要: Structural colors based on dielectric metasurfaces offer a compact route to high‐resolution and wide‐gamut color generation. However, broadband parasitic reflection and broadened resonances often limit spectral selectivity in simple dielectric architectures. Although multipolar engineering, bound st…\n\n## 一般 [A Nanobody and Terbium-to-Quantum Dot Förster Resonance Energy Transfer Immunoassay for the Rapid and Sensitive Detection of Soluble Thrombomodulin and D-Dimer](https://doi.org/10.1021/acssensors.6c02621)\n- 作者: Congcong Jia, Ke Wu, Wenjing Li\n- 期刊: ACS Sensors | 发表: 2026-12-01\n- 技术分类: QLED/QD | 机构类别: \n- 摘要: Venous thromboembolism imposes a substantial global burden; thus, rapid risk assessment is essential but urgently requires technological advances to improve clinical outcomes. In this study, we developed a homogeneous Förster resonance energy transfer (FRET) immunoassay (terbium [Tb]-to-quantum dot …\n\n## 一般 [A pixel-to-cell leap: Unlocking efficient microalgal cell volume predictions from microscopic hyperspectral data](https://doi.org/10.1016/j.algal.2026.105090)\n- 作者: Jiayun Yu, Yi Yang, Zhan Su\n- 期刊: Algal Research | 发表: 2026-12-01\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [A tough homopolymer hydrogel with mechanically regulated thermal phase separation for optical patterning and pressure recording](https://doi.org/10.1016/j.cej.2026.184777)\n- 作者: Puqing Yao, Hongying Wang, Xuandi Deng\n- 期刊: Chemical Engineering Journal | 发表: 2026-12-01\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Comparative analysis of mitochondrial genomes between cultivated and wild Nicotiana species reveals lineage-specific conservatism and inter-organellar phylogenetic discordance](https://doi.org/10.1186/s12870-026-10392-1)\n- 作者: Kun Yang, Linfeng Jin, Zhefu Li\n- 期刊: BMC Plant Biology | 发表: 2026-12-01\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Nicotiana is an economically and scientifically important genus, and its mitochondrial genomes remain underexplored compared to nuclear and chloroplast genomes. Here, we assembled and annotated the mitochondrial and chloroplast genomes of 13 Nicotiana accessions, including nine cultivated N. tabacum…\n\n## 一般 [Complete and haplotype-resolved maps of genomic and epigenetic discordance in monozygotic twins](https://doi.org/10.1038/s41421-026-00940-2)\n- 作者: Tengxue Lou, Dongming Fang, Guigao Lin\n- 期刊: Cell Discovery | 发表: 2026-12-01\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Telomere-to-telomere (T2T) assemblies are indispensable for the accurate detection of genetic variation and for resolving complex repetitive regions. Monozygotic (MZ) twins provide a powerful model for studying de novo mutations (DNMs) and epigenetic variation; however, comprehensive haplotype-resol…\n\n## 一般 [Crystallization and defect engineering of Zn-doped copper iodide for high-performance p-type thin-film transistors and monolithic 3D inverters](https://doi.org/10.1016/j.apsadv.2026.101116)\n- 作者: Kyumin Lee, Doyeon Kim, Jong Gyu Oh\n- 期刊: Applied Surface Science Advances | 发表: 2026-12-01\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: High-performance p -type semiconductors are essential for the development of thin-film transistors (TFTs) and complementary circuits. Copper iodide (CuI) has emerged as a promising transparent p -type semiconductor owing to its high Hall mobility, low effective mass, and wide bandgap. The low format…\n\n## 一般 [Guanidine‐Rich Interlayer‐Assisted Sequential Deposition Boosts Ultra‐High Luminance All‐Thermally Evaporated Green Perovskite LEDs](https://doi.org/10.1002/adma.75952)\n- 作者: Xiping He, Ben Chen, Shuang Xu\n- 期刊: Advanced Materials | 发表: 2026-12-01\n- 技术分类: PeLED | 机构类别: \n- 摘要: Thermal evaporation is a promising route for scalable perovskite light-emitting diodes (PeLEDs) in ultra-high-definition displays, yet the performance of all-thermally evaporated PeLEDs is severely limited by the lack of effective perovskite crystallization control strategies. In this work, we innov…\n\n## 一般 [Hierarchical Assembly of Anisotropic Conductive Hydrogels through Directional Freezing and Hofmeister Salting-Out](https://doi.org/10.1021/acsami.6c22099)\n- 作者: Zhihang Wu, Tianqiang He, Yong Wang\n- 期刊: ACS Applied Materials & Interfaces | 发表: 2026-12-01\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Soft conductive hydrogels maintaining stable electronic connections on dynamic body surfaces are in increasing demand for wearable electronics. However, integrating high mechanical strength, conductivity, structural anisotropy, and self-healing capability into a single hydrogel remains a challenge, …\n\n## 一般 [Hierarchically Porous 1,2,4-Triazolium Poly(ionic liquid)s for Efficient CO2 Conversion with Epoxides](https://doi.org/10.1021/acs.iecr.6c04826)\n- 作者: Xi Cheng, Tianya Li, Lang Zhou\n- 期刊: Industrial & Engineering Chemistry Research | 发表: 2026-12-01\n- 技术分类: 封装/模组 | 机构类别: \n- 摘要: Hydroxyl-functionalized 1,2,4-triazolium poly(ionic liquid)s (PILs) with tunable side-chain lengths and cross-linking densities were designed as heterogeneous metal-free catalysts for the cycloaddition of CO2 with epoxides under cocatalyst-free and solvent-free conditions. The catalysts were prepare…\n\n## 一般 [Identification and Broad-Spectrum Immunoprotective Evaluation of Salmonella Epitope Peptides Using a Phage-Displayed Cyclic Heptapeptide Library](https://doi.org/10.1016/j.fm.2026.105388)\n- 作者: Bingmei Du, Xu Dong, Xiaochen Ren\n- 期刊: Food Microbiology | 发表: 2026-12-01\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [In silico analysis of candidate conserved genetic determinants of Mycobacterium tuberculosis survival across diverse host infection models](https://doi.org/10.1186/s12866-026-05979-5)\n- 作者: Ling Hao, Nadeem Ullah\n- 期刊: BMC Microbiology | 发表: 2026-12-01\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Background Tuberculosis (TB) remains a major global health challenge, in part because Mycobacterium tuberculosis (Mtb) can persist within heterogeneous host environments. Although multiple transposon sequencing (Tn‑seq) screens have identified Mtb fitness determinants, most have been model-specific,…\n\n## 一般 [Layer-dependent coupling coefficients in topological valley photonic crystal waveguide–resonator coupling system](https://doi.org/10.1016/j.optlastec.2026.117190)\n- 作者: Rong Deng, Yao Zeng, Sheng Wang\n- 期刊: Optics & Laser Technology | 发表: 2026-12-01\n- 技术分类: 显示光学 | 机构类别: \n\n## 一般 [Low-frequency nanomechanical circular instability in a voltage-biased two-dimensional shuttle device](https://doi.org/10.1063/10.0047448)\n- 作者: Sunghun Park, L. Y. Gorelik, M. J. Park\n- 期刊: Low Temperature Physics | 发表: 2026-12-01\n- 技术分类: QLED/QD | 机构类别: \n- 摘要: We consider a voltage-biased nanomechanical device in which a single-level quantum dot moves in a two-dimensional plane, both perpendicular and parallel to the drain electrode. The coupling between the quantum dot’s mechanical and electronic degrees of freedom generates inelastic electron scattering…\n\n## 一般 [Multimodal characterization of sensorimotor peripheral neuropathy in a preclinical mouse model of SCA3](https://doi.org/10.64898/2026.11.30.770304)\n- 作者: Juan P. Mato, Jacen Emerson, John M. Hayes\n- 期刊: bioRxiv (Cold Spring Harbor Laboratory) | 发表: 2026-12-01\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Spinocerebellar ataxia type 3 (SCA3), also known as Machado Joseph disease, is the most common dominantly inherited ataxia caused by a toxic gain-of-function CAG expansion in ATXN3. Currently, no effective preventive or disease-modifying treatments exist for this uniformly fatal disorder. This progr…\n\n## 一般 [Optical and thermal design of diamond add-drop microring resonators for multi-band integrated photonics](https://doi.org/10.1088/1402-4896/aec907)\n- 作者: Jiahang Zhang, Pengyu Huo, Yusen Guo\n- 期刊: Physica Scripta | 发表: 2026-12-01\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Diamond is an attractive material for integrated photonics because of its high refractive index, broad optical transparency, high thermal conductivity, and relatively low thermo-optic coefficient. In this work, we investigate the optical and thermal characteristics of a diamond add-drop microring re…\n\n## 一般 [Primary central nervous system tumors in patients with Li Fraumeni syndrome—a case series and analysis of germline TP53 database](https://doi.org/10.1016/j.jocn.2026.112414)\n- 作者: Muhammad Izhar, Yusuke S. Hori, Ahed H. Kattaa\n- 期刊: Journal of Clinical Neuroscience | 发表: 2026-12-01\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Progress on new-principle-driven architectures for integrated in-pixel memory, processing, and display](https://doi.org/10.1007/s44275-026-00058-3)\n- 作者: Hongjing Zhu, Fei Wang, Enlong Li\n- 期刊: Moore and More | 发表: 2026-12-01\n- 技术分类: QLED/QD | 机构类别: \n- 摘要: Augmented reality (AR), virtual reality (VR), and embodied intelligence are advancing rapidly. As a result, increasingly stringent demands are being imposed on next-generation micro-light-emitting diode (Micro-LED) and quantum dot light-emitting diode (QD-LED) displays to achieve ultra-high pixel de…\n\n## 一般 [Spatial Defect Engineering in ALD CuO x Thin-Film Transistors via Oxygen-Regulated Growth and Interfacial Reduction](https://doi.org/10.1021/acsami.6c17545)\n- 作者: Ji-Hwan Choi, Taikyu Kim, Gwang-Bok Kim\n- 期刊: ACS Applied Materials & Interfaces | 发表: 2026-12-01\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: We demonstrate spatial defect engineering in atomic-layer-deposited copper oxide (CuOx) thin-film transistors (TFTs) through oxygen-regulated growth and Al2O3-induced interfacial reduction. Ozone concentration during thermal ALD controls the bulk oxidation state and hole concentration, while the oxy…\n\n## 一般 [Synthesis, MIF Inhibition and Antiproliferative Activity of Benzamide-1,3,4-Thiadiazole Analogues](https://doi.org/10.3390/molecules31234402)\n- 作者: Seung Hwan Lee, Uttapol Permpoon, Susuk Choi\n- 期刊: Molecules | 发表: 2026-12-01\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Macrophage migration inhibitory factor (MIF) is involved in tumor progression and the regulation of the tumor microenvironment, making it a potential therapeutic target for cancer, including breast cancer. MIF is defined as a dual-functional cytokine that acts as both a tautomerase and a ligand for …\n\n## 一般 [Unravelling Seismicity in the Ridgecrest–Coso Region: Statistical Characteristics and Tectonic Insights](https://doi.org/10.1093/gji/ggag525)\n- 作者: Yicun Guo, Huai Zhang, Jiancang Zhuang\n- 期刊: Geophysical Journal International | 发表: 2026-12-01\n- 技术分类: 封装/模组 | 机构类别: \n- 摘要: Summary We quantify spatiotemporal variations in seismic triggering across the Ridgecrest-Coso region by coupling a 3D finite-source ETAS formulation with residual-based stochastic reconstruction of local ETAS parameters. Using the ANSS catalogue (1981-2025, Mc ≥ 2.0) and explicit finite-fault sourc…\n\n## 一般 [Visual Attention Allocation Toward Ophthalmic Health Education Displays: A Real-World Eye-Tracking Study in an Ophthalmology Waiting Area](https://doi.org/10.2147/opth.s640461)\n- 作者: Shuo Wu, Yutong Li, Kai Wang\n- 期刊: Clinical ophthalmology | 发表: 2026-12-01\n- 技术分类: 封装/模组 | 机构类别: \n- 摘要: Purpose: To describe visual attention to ophthalmic health education displays and explore differences between children and adult accompanying family members. Methods: This exploratory cross-sectional study enrolled 17 children and 17 adults at the Optometry Center of Peking University People’s Hospi…\n\n## 一般 [When does uniqueness signal status? A signal utility framework](https://doi.org/10.1108/ejm-05-2021-0364)\n- 作者: Marcelo Gattermann Perin, Diego Costa Pinto, Fernando de Oliveira Santini\n- 期刊: European Journal of Marketing | 发表: 2026-12-02\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Purpose This research introduces the signal utility framework to examine consumers’ need for uniqueness (CNFU) as a context-contingent signaling motive. The framework specifies contextual boundary conditions that determine when expressions of uniqueness successfully convey status and drive purchase …\n\n【行业新闻】\n\n显示行业日报 | 2026-12-03\n今日 32 篇论文 · 10 条新闻\n\n今日条目集中在OLED与MicroLED两条主线：苹果iPad Air转向OLED带动三星显示与BOE的供应竞争，同时三星显示越南模组产线周边设备与材料配套持续完善。MicroLED方面，Avicena与Ennostar达成代工合作，行业会议MicroLED-Connect 2027进入早鸟报名阶段。此外，OLED在车载尾灯与AI可穿戴设备上的应用继续扩展。\n\n行业新闻\n\n1. MicroLED-Connect 2027早鸟票12月18日截止，最高可省38%\n   MicroLED-Info · 2026-12-02\n   MicroLED-Connect 2027早鸟优惠将于2026年12月18日截止，单人通票价格为700欧元，而非1100欧元，所有优惠票至少比全价低35%。会议将于2027年9月22-23日在荷兰埃因霍温High Tech Campus举行，9月21日设大师课与参观，并与AR/VR Connect、Optical I/O Connect同址举办，一张通票覆盖三场活动。\n   https://www.microled-info.com/microled-connect-2027-early-bird-ends-december-18-register-now-and-save-38\n\n2. Avicena与Ennostar合作，为其LightBundle光互连制造microLED产品\n   MicroLED-Info · 2026-12-02\n   microLED光互连开发商Avicena与台湾LED厂商Ennostar宣布战略合作，Ennostar将为Avicena的LightBundle光互连制造并供应部分microLED产品。双方将在代工制造、工艺开发和量产方面合作，Ennostar作为Avicena的供应商；Avicena此前于2022年收购Nanosys的GaN microLED晶圆厂与工程团队。\n   https://www.microled-info.com/avicena-partners-ennostar-manufacture-microled-products-its-lightbundle-optical\n\n3. 三星显示将独家供应iPad Air 13英寸OLED面板\n   The Elec · 2026-12-02\n   三星显示预计将独家供应苹果明年上半年推出的iPad Air所用13英寸OLED面板，同时供应11英寸面板；中国BOE推进供应的型号仅为11英寸。据悉BOE自10月起已投入iPad Air 11英寸面板所需玻璃基板，因苹果最终审批晚于计划，为赶上明年1月出货而先行生产。\n   https://www.thelec.kr/news/articleView.html?idxno=66195\n\n4. AP Systems在越南启用OLED模组设备工厂，毗邻三星显示模组产线\n   OLED-Info · 2026-12-02\n   韩国AP Systems宣布在越南Bac Ninh省建成新的OLED后段（模组）设备工厂，于2026年11月底开始运营，厂房面积3366平方米，含设备组装与调试设施，可就近为客户模组产线设计、建造、安装和改造OLED生产设备。Bac Ninh是三星显示OLED模组生产的主要全球枢纽，三星2024年决定在此建设18亿美元新模组线，累计投资约83亿美元。\n   https://www.oled-info.com/ap-systems-starts-operating-oled-module-equipment-plant-vietnam-close-samsung\n\n5. 苹果2027年iPad OLED面板需求预计达1300万片，三星显示约占60%\n   OLED-Info · 2026-12-02\n   据韩国最新报告，随着iPad Air从LCD转向OLED，苹果2027年预计订购1300万至1350万片iPad OLED面板，其中iPad Air最大为750万片，iPad Pro为350万至400万片，iPad mini为200万片。三星显示预计独家供应13英寸iPad Air面板，并供应11英寸Air面板及全部iPad mini面板，约占苹果iPad OLED订单的60%。\n   https://www.oled-info.com/apples-ipad-oled-panel-demand-reach-13-million-units-2027-samsung-display\n\n6. Sunic System获韩国KOSDAQ大奖金融委员会委员长奖\n   The Elec · 2026-12-02\n   Sunic System宣布在首尔汝矣岛韩国交易所举行的第18届韩国KOSDAQ大奖中荣获金融委员会委员长奖，该奖由中小风险企业部与KOSDAQ协会主办，综合评估经营业绩、技术开发实绩与KOSDAQ市场贡献度。公司为笔记本、平板用OLED及智能眼镜用超小型显示器产线供应蒸镀设备，2016年向韩国面板厂供应大尺寸OLED量产蒸镀设备后，又推进FMM方式8.6代OLED四条蒸镀线。\n   https://www.thelec.kr/news/articleView.html?idxno=66193\n\n7. BOE据称在未获苹果最终批准前已开始为2027年iPad Air生产OLED面板\n   OLED-Info · 2026-12-02\n   据韩国最新报道，BOE已开始为苹果下一代iPad Air生产11英寸OLED面板，尽管苹果尚未给出最终批准；BOE于10月开始投入玻璃基板，目标是2027年1月量产并首次出货。新款iPad Air预计2027年上半年发布，将是Air系列首次采用OLED，BOE仅竞争11英寸型号。\n   https://www.oled-info.com/boe-reportedly-starts-producing-oled-panels-apples-2027-ipad-air-receiving\n\n8. 从发光材料到喷墨打印：OLED-Info Pro最新付费文章\n   OLED-Info · 2026-12-02\n   OLED-Info Pro持续发布关于OLED技术、市场与企业的深度研究与分析，自8月上次汇总以来已发布17篇新付费文章，包括解释OLED像素背后发光材料与背板的两大技术系列、LG Display与TCL CSOT公司聚焦，以及BOE对维信诺兴趣、喷墨打印、中韩力量对比变化、内存涨价对OLED采用影响的战略分析。该批文章完成七部分OLED显示背板指南，并启动新的六部分OLED发光材料系统系列。\n   https://www.oled-info.com/emitters-inkjet-printing-oled-info-pros-latest-premium-articles-2026-11\n\n9. 新款奥迪Q7采用由OLEDWorks驱动的第三代数字OLED尾灯\n   OLED-Info · 2026-12-01\n   OLEDWorks宣布其Atala数字OLED技术为奥迪最新2026款Q7 SUV的数字OLED尾灯提供支持，这是第二款采用OLEDWorks数字OLED照明的Q7。新尾灯采用奥迪第三代数字OLED技术（OLEDWorks称digital OLED 3.0），客户可选多达8种数字灯光签名，高于上一代的4种，奥迪称新面板分段数更多，可实现三维效果，但双方未披露具体分段数。\n   https://www.oled-info.com/new-audi-q7-adopts-third-generation-digital-oled-rear-lights-powered-oledworks\n\n10. Meta Muse Charm\n   OLED-Info · 2026-12-02\n   Meta Muse Charm是一款掌心大小、钥匙扣形态的设备，围绕Meta的Muse个人AI代理构建，配备2英寸OLED触摸屏，呈圆角方形，可显示用户自定义的Muse动画头像（Meta未披露其他显示规格）。其他配置包括500万像素前摄与900万像素后摄、圆形按钮内置指纹传感器、麦克风与扬声器、Wi-Fi/蓝牙/5G连接、IP54防护及最长24小时续航，现已在美国以299美元发售，含12个月Verizon 5G服务。\n   https://www.oled-info.com/meta-muse-charm\n"
+}
