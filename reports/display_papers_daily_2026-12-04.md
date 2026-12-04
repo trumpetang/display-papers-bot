@@ -1,244 +1,187 @@
 # 显示面板论文日报 2026-12-04
 
-- 检索机构关键词: 88 个 | 时间窗口: 2026-12-01 ~ 2026-12-04 | 新增论文: 41 篇
+- 检索机构关键词: 88 个 | 时间窗口: 2026-12-01 ~ 2026-12-04 | 新增论文: 31 篇
 
-## 一般 [A Flexible High‐Isolation Eight‐Element Dual‐Band MIMO Antenna for 5G/6G Wearable Applications](https://doi.org/10.1002/mop.70889)
-- 作者: Jikai Liu, Chengzhu Du, Tianxiang Wang
-- 期刊: Microwave and Optical Technology Letters | 发表: 2026-12-01
-- 技术分类: 显示光学 | 机构类别: 
-- 摘要: This paper presents an eight‐element dual‐band MIMO antenna fabricated on a 0.1 mm liquid crystal polymer LCP substrate and excited by coplanar waveguide (CPW) feeds. The design occupies 123 × 123 mm 2 and targets conformal wearable scenarios by delivering two operational regimes: the 1.935–3.475 GH…
-
-## 一般 [Antibiotic Overuse for Never-Antibiotic-Appropriate Acute Respiratory Tract Infections Among Older Adults Presenting to U.S. Emergency Departments, 2013-2025: Interrupted Time-Series Evaluation of National Stewardship Policies](https://doi.org/10.1093/ofid/ofag633.118)
-- 作者: Mayar Al Mohajer, Claudia Pereira, David Slusky
-- 期刊: Open Forum Infectious Diseases | 发表: 2026-12-01
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: Background Antibiotic overuse for acute respiratory tract infections (ARTIs) remains common in emergency departments (EDs), especially among older adults at risk for antibiotic-associated harm. We assessed national trends, geographic variation, and associations of national stewardship milestones wit…
-
-## 一般 [Comorbidity-Driven Antiretroviral Therapy Selection in the INSTI Era: A Nationwide South Korean Study](https://doi.org/10.1093/ofid/ofag633.1349)
-- 作者: Jeong Yeon Kim, Yujin Jeong, You Seung Chung
-- 期刊: Open Forum Infectious Diseases | 发表: 2026-12-01
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: Background With the rapid expansion of antiretroviral therapy (ART) options, regimen selection for people living with HIV (PLWH) has become increasingly complex. However, real-world evidence on how clinical factors influence ART selection at a national level remains limited. We aimed to evaluate tem…
-
-## 一般 [Comparison of Topological Organization of Structural Covariance Networks in Humans and Chimpanzees](https://doi.org/10.1007/s12264-026-01756-6)
-- 作者: Tingwei Wei, Yufan Wang, Yifan Wei
-- 期刊: Neuroscience Bulletin | 发表: 2026-12-01
+## 一般 [Divergent fluid–parenchymal profiles in adolescent mood disorders: Integrating choroid plexus volume, fluid dynamics, and tissue-specific white matter microstructure](https://doi.org/10.1016/j.jad.2026.122807)
+- 作者: Yuhang Yang, Jun Luo, Hang Hou
+- 期刊: Journal of Affective Disorders | 发表: 2026-12-01
 - 技术分类: 其他/跨领域 | 机构类别: 
 
-## 一般 [Comparison of Ventilator-Associated Event Definitions to a Novel ECMO-Associated Pneumonia Criteria Across Two Large Academic Centers](https://doi.org/10.1093/ofid/ofag633.1950)
-- 作者: Madison D Granger, Jeremey B. Walker, Rachael A. Lee
-- 期刊: Open Forum Infectious Diseases | 发表: 2026-12-01
+## 一般 [ERA26-RES-1066 Impact of frailty on long-term outcomes in patients after acute kidney injury](https://doi.org/10.1093/ndt/gfag160.1321)
+- 作者: Jui‐Yi Chen, Yusheng Wu
+- 期刊: Nephrology Dialysis Transplantation | 发表: 2026-12-01
 - 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: Background Ventilator associated pneumonia (VAP) is a major cause of morbidity and mortality in critical care medicine; however, no acceptable definition for pneumonia in patients on extracorporeal membrane oxygenation (ECMO) has been defined. In a prior single-center study, we explored the performa…
+- 摘要: Background and aims Frailty is increasingly recognized as a determinant of adverse outcomes after acute illness, reflecting diminished physiological reserve, and vulnerability to stressors. However, its long-term prognostic significance following dialysis-requiring acute kidney injury (AKI-D) remain…
 
-## 一般 [Connectivity-Faithful Graph Sparsification for Connectivity-Faithful Graph Drawing](https://doi.org/10.1109/tvcg.2026.3758890)
-- 作者: Amyra Meidiana, Seok‐Hee Hong, Yongcheng Jing
-- 期刊: IEEE Transactions on Visualization and Computer Graphics | 发表: 2026-12-01
+## 一般 [ERA26-RES-1712 Immune-driven transcriptomic subgroups define disease severity and progression in IgA nephropathy](https://doi.org/10.1093/ndt/gfag160.303)
+- 作者: Francesca Annese, Céline C. Berthier, Wenjun Ju
+- 期刊: Nephrology Dialysis Transplantation | 发表: 2026-12-01
 - 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: We present the initial studies for connectivity-faithful graph drawing. We first leverage the well-known Nagamochi-Ibaraki ($NI$) algorithm, which computes a sparsification $G_{NI}$ that preserves the $k$-connectivity of a $k$-connected graph $G$, for graph sampling, by comparing it with the state-o…
+- 摘要: Background and aims IgA nephropathy (IgAN) is the most common primary glomerulonephritis worldwide and a major contributor to chronic kidney disease and kidney failure. Despite a shared histological diagnosis, IgAN shows marked clinical heterogeneity, complicating risk stratification and treatment d…
 
-## 一般 [DQ-Flow: Depth-Supervised Query Flow Matching for Humanoid Whole-Body Loco-Manipulation](https://doi.org/10.48550/arxiv.2612.01427)
-- 作者: Xinyi Liao, Yibo Wang, Hongyi Chen
-- 期刊: arXiv | 发表: 2026-12-01
+## 一般 [ERA26-RES-1970 ITGAM+ extracellular vesicles trigger CD8⁺ T cell activation in acute kidney injury by boosting mitochondrial metabolism via S100a9/Slc25a12 signaling](https://doi.org/10.1093/ndt/gfag160.114)
+- 作者: Yuqi Fu, Anran Shen, Yan Bao
+- 期刊: Nephrology Dialysis Transplantation | 发表: 2026-12-01
 - 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: Humanoid loco-manipulation requires a robot to coordinate object manipulation with whole-body motions, which continuously change the viewpoint and body configuration, making it challenging for visuomotor policies to maintain reliable execution. To address these challenges, we present an integrated f…
+- 摘要: Background and aims Acute kidney injury (AKI) triggers rapid sterile inflammation and immune-mediated tissue damage, yet the early signals that activate adaptive T cell response remain poorly defined. Extracellular vesicles (EVs) are emerging mediators of immune intercellular communication, but thei…
 
-## 一般 [Divergent Dynamical Histories: Planet and Brown Dwarf Eccentricities from exoGRAVITY](https://doi.org/10.48550/arxiv.2612.00740)
-- 作者: Jonathan Roberts, Jason J. Wang, K. Abd El Dayem
-- 期刊: arXiv | 发表: 2026-12-01
+## 一般 [ERA26-RES-3264 Adiponectin protects diabesity-induced kidney injury through mitochondrial remodeling](https://doi.org/10.1093/ndt/gfag160.1377)
+- 作者: Baoyi Shao, J. Guo, Haiyong Chen
+- 期刊: Nephrology Dialysis Transplantation | 发表: 2026-12-01
 - 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: Orbital eccentricity is a powerful tracer of the formation and dynamical history of substellar companions. Direct imaging has uncovered a growing population of wide-orbit giant planets and brown dwarfs ($\sim$3--7,000~au, $\sim$2--75~$M_\mathrm{Jup}$), yet individual eccentricities remain poorly con…
+- 摘要: Background and aims Diabesity, defined as the co-existence of obesity and type 2 diabetes mellitus, represents a global metabolic disorder and a primary driver of chronic kidney disease (CKD). A key pathophysiological feature of diabesity is the susceptibility of renal proximal tubules to combined m…
 
-## 一般 [Evolutionary optimization of micromagnet geometry for balancing spin qubit performance and addressability](https://doi.org/10.48550/arxiv.2612.01272)
-- 作者: 김태욱, Jonginn Yun, Dohun Kim
-- 期刊: arXiv | 发表: 2026-12-01
+## 一般 [MAG-CAP: A Novel Magnetic Cap Device for Real-Time Colonoscope Localization and Visualization](https://doi.org/10.1016/j.magmed.2026.100091)
+- 作者: Ruiqiang Xie, Yichong Sun, Ray Lau
+- 期刊: Magnetic Medicine | 发表: 2026-12-01
+- 技术分类: 封装/模组 | 机构类别: 
+- 摘要: This paper proposes a real-time magnetic localization and visualization system for colonoscopes based on a novel magnetic cap (MAG-CAP) device. The system consists of a MAG-CAP attached to the colonoscope tip, a planar Hall-effect sensor array placed against the patient’s back, and a visual interfac…
+
+## 一般 [Benzonaphthofuran side groups modulate packing for long-lived deep blue OLED hosts](https://doi.org/10.1016/j.jlumin.2026.122344)
+- 作者: Junteng Zhang, Yulong Li, Lei Xu
+- 期刊: Journal of Luminescence | 发表: 2026-12-02
+- 技术分类: OLED | 机构类别: 
+
+## 一般 [Body image: Representations of musicianship in the layout of burials, circa 400–800 CE](https://doi.org/10.1553/jma-004-06)
+- 作者: Graeme Lawson
+- 期刊: Journal of Music Archaeology | 发表: 2026-12-02
 - 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: As micromagnet-assisted electric-dipole spin resonance (EDSR) is extended to larger silicon spin-qubit arrays, micromagnet geometry becomes increasingly important for balancing qubit performance and individual addressability. In this study, we optimize micromagnet geometries for a multiple quantum d…
+- 摘要: Today we are accustomed to explore ancient musicianship through images and descriptions of musicians in action, and few musical actions have been more thoroughly explored than those used by lyre players. However, texts and images may not be the only sources of information available to us. In the 197…
 
-## 一般 [Experimental Investigation on Dynamic Behavior of a Multi‐Disk Rotor System With Oil‐Filmed Elastic Damping Supports Subjected to Continuous Spatial Rotations](https://doi.org/10.1002/jegt.70007)
-- 作者: Xi Chen, Xiaohua Gan, Quankun Li
-- 期刊: Journal of Engineering for Gas Turbines and Power | 发表: 2026-12-01
+## 一般 Constraining the Formation Epoch of Interstellar Ices with Gaseous H2O and CH3OH
+- 作者: Julia C. Santos, Karin I. Öberg, A. Coutens
+- 期刊: arXiv | 发表: 2026-12-02
 - 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: To address the issue of engine vibration exceeding the limits during flights, experimental investigation was conducted using a large‐scale test bench, combing continuous foundation rotations with high‐speed rotor dynamics. An engine rotor system supported by bearings and squeeze film dampers (SFD) w…
+- 摘要: Ices drive interstellar chemical complexity and feed volatiles into planet-forming systems. They form in distinct stages during cloud evolution: an early water-dominated layer, followed by a CO-rich layer where the bulk of methanol ice is expected to form after CO freeze-out. Determining in which ph…
 
-## 一般 [First-Principles Insights into Strain-Tunable K2PdX6 (X = F, Cl, Br, I) Double Perovskites for Optoelectronic Applications](https://doi.org/10.1016/j.micrna.2026.209041)
-- 作者: Md. Robytul Islam Akhand, Sumon Deb Nath, Md.  Mahfuzul Haque
-- 期刊: Micro and Nanostructures | 发表: 2026-12-01
-- 技术分类: 其他/跨领域 | 机构类别: 
-
-## 一般 [Genomic diversity of global colonizing multidrug-resistant Klebsiella pneumoniae isolates across multiple high prevalence resource-limited settings](https://doi.org/10.1093/ofid/ofag633.057)
-- 作者: Ahmed Yahia Mahadi Babiker, Douglas Call, Nicolás Canales
-- 期刊: Open Forum Infectious Diseases | 发表: 2026-12-01
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: Background Colonization with multidrug-resistant Klebsiella pneumoniae (MDR-Kp) frequently precedes invasive infection. The genomic diversity of colonizing MDR-Kp remains poorly characterized in high burden resource-limited settings. We characterized the genomic diversity of MDR-Kp colonizing strain…
-
-## 一般 [Host Transcriptomics Identify Undetected Bacterial Co-Infections in Children Classified with Viral Community-Acquired Pneumonia](https://doi.org/10.1093/ofid/ofag633.128)
-- 作者: Diogo F T Veiga, Rouba Sayegh, Ki Wook Yun
-- 期刊: Open Forum Infectious Diseases | 发表: 2026-12-01
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: Background Community-acquired pneumonia (CAP) is a leading cause of morbidity and mortality in children. Accurate etiologic classification into bacterial, viral, or atypical CAP is critical for guiding treatment decisions. Current diagnostic methods — including blood cultures and respiratory PCR pan…
-
-## 一般 [Machine-Learning-Assisted Sensor-Level Optical Analysis of Boronic Acid-Functionalized Carbon Quantum Dots on Cellulose Interfaces for Molecular Recognition](https://doi.org/10.1016/j.sna.2026.118881)
-- 作者: Kalimuthu Rajendran, Lingquan Zhu, Wengao Zhang
-- 期刊: Sensors and Actuators A Physical | 发表: 2026-12-01
-- 技术分类: QLED/QD | 机构类别: 
-
-## 一般 [Octenyl Succinic Anhydride‐Modified Water Chestnut Starch Enhanced the Cinnamon Essential Oil Pickering Emulsion in Chitosan/Gelatin Films for Milk Preservation](https://doi.org/10.1002/star.70336)
-- 作者: Lixin Zhang, Qifeng Chen, Jie Chen
-- 期刊: Starch - Stärke | 发表: 2026-12-01
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: This study developed multifunctional composite films by incorporating cinnamon essential oil Pickering emulsion and anthocyanins into chitosan/gelatin matrices for food packaging applications. OSA‐WCS was synthesized from chestnut starch through esterification with octenyl succinic anhydride (OSA) t…
-
-## 一般 [Sample-efficient statistical modeling of signal fluctuations in photonic filters: handling limited samples and unavailable analytical input distributions](https://doi.org/10.1016/j.sigpro.2026.111050)
-- 作者: Hao Luo, Yun Li, Yaojing Zhang
-- 期刊: Signal Processing | 发表: 2026-12-01
-- 技术分类: 其他/跨领域 | 机构类别: 
-
-## 一般 [Stigma Is the Threshold: Expected Utility Theory in HIV PrEP Decisions Across Patient Populations](https://doi.org/10.1093/ofid/ofag633.1315)
-- 作者: Juan Felipe Daza‐Ovalle, Javier A Perez- Navarro, Jose-Alejandro Ramirez-Penuela
-- 期刊: Open Forum Infectious Diseases | 发表: 2026-12-01
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: Background Preexposure prophylaxis (PrEP) is recommended when annual HIV risk exceeds ∼2%, yet current guidelines apply a uniform threshold regardless of regimen burden, patient preferences, or stigma. We aimed to calculate the risk threshold in which PrEP would be recommended based on the patient's…
-
-## 一般 [Wide-bandgap p-SnO/4H-SiC heterojunctions for X-ray imaging, diagnostic and therapeutic radiation applications](https://doi.org/10.1016/j.jsamd.2026.101295)
-- 作者: Chowdam Venkata Prasad, Beomjun Park, Jeongho Kim
-- 期刊: Journal of Science Advanced Materials and Devices | 发表: 2026-12-01
+## 一般 [Effect of elasticity on the drying pattern of confined colloidal droplets](https://doi.org/10.48550/arxiv.2612.04272)
+- 作者: Ilaria Beechey-Newman, Andreas Andersen Hennig, Yann Dumay
+- 期刊: arXiv | 发表: 2026-12-02
 - 技术分类: 材料/设备 | 机构类别: 
-- 摘要: In this study, Ni/p-SnO/4H-SiC heterojunction (HJ) devices were fabricated and systematically investigated for their electrical transport and X-ray detection characteristics. The p-type tin(II) monoxide (p-SnO) thin films were deposited on n-type 4H-SiC by RF magnetron sputtering, followed by anneal…
+- 摘要: Sessile droplets containing suspended solid particles often display drying patterns resembling a coffee-ring, with most colloids deposited at the contact line [1]. However, when the evaporation of a particle-laden droplet is strongly throttled due to being confined in a flat quasi-sealed cylindrical…
 
-## 一般 [Aldosterone Suppression Testing and Subtype Prediction for Primary Aldosteronism](https://doi.org/10.1093/ejendo/lvag229)
-- 作者: Manaporn Payanundana, Wasita Warachit Parksook, Kantawich Piyanirun
-- 期刊: European Journal of Endocrinology | 发表: 2026-12-02
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: OBJECTIVES: To evaluate the accuracy of predicting PA subtype using: 1) the 2025 Endocrine Society primary aldosteronism (PA) guideline-endorsed classification to "high," "intermediate," and "low" probabilities of lateralization; and 2) the seated saline suppression test (SST) results. DESIGN: A mul…
-
-## 一般 [Autoimmune disruption of IFN-γ immunity can underlie tuberculosis.](https://doi.org/10.64898/2026.11.30.770374)
-- 作者: Jessica N. Peel, Hailun Li, Joseph Vellutini
-- 期刊: bioRxiv (Cold Spring Harbor Laboratory) | 发表: 2026-12-02
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: Autoantibodies (auto-Abs) neutralizing IFN-γ have been detected in rare individuals, typically adults of Asian descent carrying HLA-DRB1*15:02 and/or 16:02 alleles, who develop infections with weakly virulent nontuberculous mycobacteria (NTM). Here using an antigen-agnostic approach, we report auto-…
-
-## 一般 [Blastocyst complementation rescues the TIE2 null porcine embryo](https://doi.org/10.1093/cvr/cvag284)
-- 作者: Chan‐Hee Jo, Satyabrata Das, Anh Quynh Le
-- 期刊: Cardiovascular Research | 发表: 2026-12-02
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: AIMS: Establishing a functional microvascular network is essential for successful interspecies organogenesis and xenotransplantation. Previous blastocyst complementation studies targeting the early hematoendothelial specification factors have demonstrated donor-derived vascular reconstitution. Howev…
-
-## 一般 Driven Critical Dynamics of Localizable Entanglement in Measurement-Induced Phase Transitions
-- 作者: wang wantao, Jiaqiang Li, 友鹏 钟
+## 一般 [Fully cladded thin-film lithium niobate soliton microcombs for optical frequency division](https://doi.org/10.48550/arxiv.2612.03555)
+- 作者: Min Wang, Chenyang Cao, Xinrui Luo
 - 期刊: arXiv | 发表: 2026-12-02
-- 技术分类: 封装/模组 | 机构类别: 
-- 摘要: Localizable entanglement (LE) quantifies the maximal average entanglement that can be concentrated between two selected degrees of freedom by local measurements on the remainder of a many-body system, providing an operational probe of long-range entanglement in measurement-induced phase transitions …
-
-## 一般 [Electrically tunable photon correlations over microscopic distances from waveguide dipolar polaritons](https://doi.org/10.1088/1361-6633/aec989)
-- 作者: Yoad Ordan, Dror Liran, K. W. Baldwin
-- 期刊: Reports on Progress in Physics | 发表: 2026-12-02
-- 技术分类: 显示光学 | 机构类别: 
-- 摘要: An extreme yet reconfigurable nonlinear response at the few-photons level by a photonic system is crucial for realizing a universal two-photon gate, an elementary building block for photonic quantum computing. Yet such a response, characterized by the photon blockade effect, has only been achieved i…
-
-## 一般 [Exclusion of immature granulocytes and detection of neutrophil exhaustion improves diagnostic specificity of neutrophil oxidative burst assay](https://doi.org/10.64898/2026.11.30.26369329)
-- 作者: Ananyaa Srinivasan, Yuvaporn Sookpisal, Jean S. Oak
-- 期刊: medRxiv | 发表: 2026-12-02
 - 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: The dihydrorhodamine (DHR)-based neutrophil oxidative burst assay is considered the gold standard assay for diagnosis of chronic granulomatous disease (CGD). However, its clinical utility is limited in the setting of acute illness or inflammation, where neutrophils from patients without CGD are know…
+- 摘要: Soliton microcombs coherently connect optical and microwave frequencies, but practical integrated systems require resonators that combine anomalous dispersion, high optical quality and long-term stability. Thin-film lithium niobate (TFLN) is well suited to such systems because it combines Kerr nonli…
 
-## 一般 [Exploring differences in route choice behaviors between motorcycle riders and car drivers from a loss aversion perspective](https://doi.org/10.1016/j.eastsj.2026.100207)
-- 作者: An Minh Ngoc, Yasuhiro Shiomi, Charitha Dias
-- 期刊: Asian Transport Studies | 发表: 2026-12-02
+## 一般 [Function-based OBOC screening for the direct discovery of potent protein–protein interaction inhibitors](https://doi.org/10.1039/d6cb00273k)
+- 作者: Hee Myeong Wang, Seungyoon Jang, Sanggil Kim
+- 期刊: RSC Chemical Biology | 发表: 2026-12-02
 - 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: This study investigates differences and similarities in route choice behavior between motorcycle riders and car drivers using Prospect Theory (PT), focusing on the psychological valuation of travel time gains and losses. A stated choice experiment was conducted across road widths, and PT parameters …
+- 摘要: Protein-protein interactions (PPIs) represent an attractive class of therapeutic targets, yet the discovery of PPI inhibitors remains challenging because PPI interfaces are typically shallow and lack well-defined binding pockets. Moreover, target binding alone does not necessarily translate into fun…
 
-## 一般 [Facile porphyrin and metalla-aromatic coupling toward NIR absorption materials with a superior photothermal effect](https://doi.org/10.1073/pnas.2625994123)
-- 作者: Bula Cao, Anyi Dao, Shiyan Chen
-- 期刊: Proceedings of the National Academy of Sciences | 发表: 2026-12-02
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: Porphyrins have played a time-honored role in chemistry and they continue to attract attention because of their widespread applications. Expanding the range of wavelengths absorbed into the near-infrared (NIR) and increasing the absorption intensity is crucial to improve the photochemical properties…
-
-## 一般 [Flow–polarity decoupling and overall mobility enhancement in dense bacterial active fluids with mesoscale order](https://doi.org/10.1073/pnas.2615960123)
-- 作者: Yuhao Wang, Premkumar Leishangthem, Yan Ding
-- 期刊: Proceedings of the National Academy of Sciences | 发表: 2026-12-02
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: Active fluids consisting of living cells or synthetic microswimmers display rich emergent behavior and nonequilibrium mechanical properties, which not only shed light on various biological processes but also inform the engineering of autonomous fluidics and self-driven materials. The individual beha…
-
-## 一般 [Generalized Difference-in-Differences: Extending Honest DiD through an Asymmetric LASSO Penalty](https://doi.org/10.5281/zenodo.24743295)
-- 作者: Keunkwan Ryu
-- 期刊: Zenodo (CERN European Organization for Nuclear Research) | 发表: 2026-12-02
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: Difference-in-differences rests on parallel trends, which the data cannot confirm. HonestDiD relaxes the assumption rather than imposing it exactly: it allows parallel trends to fail byup to a bounded multiple of the pre-treatment deviation the design displays, and reports thelargest multiple that c…
-
-## 一般 [MAG-CAP: A Novel Magnetic Cap Device for Real-Time Colonoscope Localization and Visualization](https://doi.org/10.48321/d166d9a0f4)
-- 作者: Ruiqiang Xie
-- 期刊: California Digital Library | 发表: 2026-12-02
-- 技术分类: 封装/模组 | 机构类别: 
-- 摘要: This project proposes a real-time magnetic localization and visualization system for colonoscopes based on a novel magnetic cap (MAG-CAP) device. The system consists of a MAG-CAP attached to the colonoscope tip, a planarHall-effect sensor array placed against the patient’s back, and a visual interfa…
-
-## 一般 [Microstructure and Corrosion and Wear Resistance Properties of the WC-10Co-4Cr Coating Obtained by Thermal Spraying](https://doi.org/10.3390/ma19235161)
-- 作者: Changjun Zhang, Zhipei Chen, Xiaona Ren
-- 期刊: Materials | 发表: 2026-12-02
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: This study employed 9Cr3Mo rolls as the substrate and fabricated cemented carbide coatings via thermal spraying technology. A systematic investigation was conducted on the feasibility of their application in the rolling of lithium-ion battery (LIB) electrodes. The results indicated that the WC-10Co-…
-
-## 一般 Parallel dispersion-mapped optical computing at the optical I/O interface
-- 作者: Weijie Xu, Zhekai Zheng, Tang Baoyuan
-- 期刊: arXiv | 发表: 2026-12-02
-- 技术分类: 显示光学 | 机构类别: 
-- 摘要: Growing computational demands from artificial intelligence have motivated research on optical neural networks (ONNs) to overcome the speed and energy-efficiency bottlenecks of electronic processors. However, most on-chip ONN architectures rely heavily on planar waveguide routing and cascaded interfe…
-
-## 一般 [Platinum(II) Emitters With Carbene‐Based Tridentate Chromophore and Monodentate Ancillary for Blue Electroluminescence](https://doi.org/10.1002/smll.76917)
-- 作者: Yixin Wu, Luo Huang, Yufeng Sang
-- 期刊: Small | 发表: 2026-12-02
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: Platinum(II) metal phosphors have witnessed remarkable progression in efficient and durable blue electroluminescence. To push forward the related investigations, we designed and synthesized three Pt(II) emitters, namely: Pt-tBu, Pt-CN, and Pt-NCN, all flanked with tridentate aryl-carbene-phenolate c…
-
-## 一般 [Pricing Strategies in Manufacturer-Led Dual-Channel Supply Chains: The Roles of Service Provision and Customer Heterogeneity](https://doi.org/10.3390/jtaer21120453)
-- 作者: Yuan Jin, Yangyang Huang, Weiguo Fang
-- 期刊: Journal of theoretical and applied electronic commerce research | 发表: 2026-12-02
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: We investigated pricing strategies in a dual-channel supply chain comprising a dominant manufacturer and a subordinate retailer, wherein the manufacturer engages in direct online sales while simultaneously wholesaling products to the retailer for offline resale. We incorporated independent service p…
-
-## 一般 [Quadruple-targeting chimeric mRNA-based HBV vaccine elicits robust immune response and displays therapeutic efficacy against chronic hepatitis B](https://doi.org/10.1186/s43556-026-00673-4)
-- 作者: Pengxiang Qiu, Nuo Yang, Fengfei Xie
-- 期刊: Molecular Biomedicine | 发表: 2026-12-02
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: Chronic hepatitis B (CHB) continues to pose a significant global health challenge, largely due to the persistence of covalently closed circular DNA (cccDNA) and profound immune exhaustion in affected individuals. Current clinical treatments, including nucleos(t)ide analogs and pegylated interferons,…
-
-## 一般 [RAB29 p.Arg175Lys in Parkinson's disease](https://doi.org/10.64898/2026.12.02.26368190)
-- 作者: Carolin Gabbert, Jordan Follett, Konstantin A. Senkevich
-- 期刊: medRxiv | 发表: 2026-12-02
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: Importance: RAB GTPases have recently emerged as contributors to Parkinson's disease (PD) through the discovery of RAB32 p.Ser71Arg, highlighting vesicular trafficking and LRRK2 signaling as key pathogenic pathways. Objective: To determine whether additional rare coding variants in the RAB GTPase ge…
-
-## 一般 [Resilient Manhood: A Qualitative Study of Genitourinary Injury Among Veterans](https://doi.org/10.1093/milmed/usag537)
-- 作者: Rachel H. Adler, Kayla J. Torres Morales, Roxana E. Delgado
-- 期刊: Military Medicine | 发表: 2026-12-02
-- 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: INTRODUCTION: The purpose of this study is to explore the lived experience of combat-related genitourinary (GU) injuries from the firsthand perspective of a sample of male veterans from the wars in Iraq and Afghanistan. MATERIALS AND METHODS: This is a qualitative study. Nine male participants were …
-
-## 一般 [Retinal projection augmented reality display based on perovskite light-emitting diodes](https://doi.org/10.1038/s41467-026-79698-w)
-- 作者: Xiang Zhang, Wenzong Lai, Yang Lu
-- 期刊: Nature Communications | 发表: 2026-12-02
-- 技术分类: 显示光学 | 机构类别: 
-- 摘要: Augmented reality (AR) displays are emerging as next-generation display platforms for human-machine interactions. However, state-of-the-art AR displays are restricted by undesirable flexibility and low system efficiency. Here, we present a flexible and efficient retinal projection display based on p…
-
-## 一般 [Spin–angle-locked 3D-OAM metasurface holographic encryption](https://doi.org/10.1088/1361-6463/aec96b)
-- 作者: Jiawei Fu, Yougang Ke, Peng Yang
-- 期刊: Journal of Physics D Applied Physics | 发表: 2026-12-02
-- 技术分类: 显示光学 | 机构类别: 
-- 摘要: Orbital angular momentum (OAM) offers a route to high-capacity holographic multiplexing and optical encryption via its orthogonal helical modes. However, conventional OAM schemes face three challenges: inherent rotational symmetry, interplane crosstalk, and limited joint use of macroscopic and micro…
-
-## 一般 [Targeting super enhancer remodeling to overcome dual therapy resistance of prostate cancer](https://doi.org/10.1186/s12929-026-01293-4)
-- 作者: Ching-Yu Lin, Huang-Hui Chen, Sheng‐Chieh Hsu
-- 期刊: Journal of Biomedical Science | 发表: 2026-12-02
+## 一般 [Targeting super enhancer remodeling to overcome dual therapy resistance of prostate cancer](https://doi.org/10.6084/m9.figshare.c.8882875)
+- 作者: Ching-Yu Lin, Huang-Hui Chen, Sheng-Chieh Hsu
+- 期刊: Figshare | 发表: 2026-12-02
 - 技术分类: 其他/跨领域 | 机构类别: 
 - 摘要: Background Prostate cancer is the second most common malignancy among men worldwide and remains a major cause of cancer-related mortality. Although treatments such as androgen-deprivation therapy (ADT) and PARP inhibitors (e.g., enzalutamide and olaparib, respectively) have provided clinical benefit…
 
-## 一般 [Correction to "Colloidally Stable P-Type Quantum Dot Ink with an ALD Interlayer for High-Detectivity Photodetectors"](https://doi.org/10.1021/acsami.6c21597)
-- 作者: Hong Gu Kang, Daekwon Shin, Seohee Park
-- 期刊: ACS Applied Materials & Interfaces | 发表: 2026-12-03
-- 技术分类: QLED/QD | 机构类别: 
-
-## 一般 [More overlap, more calories: the effect of overlapping product display on calorie judgment](https://doi.org/10.1108/ejm-08-2025-0704)
-- 作者: Zheng‐Ming Huang, Zhixin Huang
-- 期刊: European Journal of Marketing | 发表: 2026-12-04
+## 一般 [Amorphous–Crystalline Polymorphism-Programmed Antibacterial Activity in TiFeHfZrCu High-Entropy Oxide Nanoparticles](https://doi.org/10.1021/acs.langmuir.6c04275)
+- 作者: Yi Liu, Hanhui Wang, Shang Gao
+- 期刊: Langmuir | 发表: 2026-12-03
 - 技术分类: 其他/跨领域 | 机构类别: 
-- 摘要: Purpose Although overlapping product displays are frequently used in advertising, marketing research has largely overlooked how such display arrangements influence consumers’ calorie judgment. This paper aims to investigate whether and how overlapping displays lead consumers to perceive a product as…
+- 摘要: The growing challenge of antibiotic resistance necessitates the development of novel, controllable antimicrobial agents. High-entropy oxide nanoparticles (HEO NPs) have emerged as promising candidates due to their tunable functionalities, yet achieving precise, application-specific control over thei…
+
+## 一般 [Comparison of Oxygen Saturation and Hypoxia Symptoms in Initial and Refresher Hypobaric Hypoxia Training: A Retrospective Matched Study of Flight Cadets](https://doi.org/10.1093/milmed/usag551)
+- 作者: Meng-Hung Shih, Wei‐Chi Tsai, Chung‐Yu Lai
+- 期刊: Military Medicine | 发表: 2026-12-03
+- 技术分类: 其他/跨领域 | 机构类别: 
+- 摘要: INTRODUCTION: Pilots who experienced in-flight hypoxia have reported sensations similar to those encountered during prior hypoxia awareness training (HAT). Periodic refresher training is essential to reinforce awareness. This study aimed to investigate whether hypoxia symptoms reported during the in…
+
+## 一般 Degenerate Parametric Amplification in a Superconducting Millimeter-Wave Nanowire Resonator
+- 作者: Mohammad Farhan Rawnak, Debadri Das, Kevin Multani
+- 期刊: arXiv | 发表: 2026-12-03
+- 技术分类: 其他/跨领域 | 机构类别: 
+- 摘要: Low-noise parametric amplification at millimeter-wave (mm-wave) frequencies is an important capability for extending superconducting quantum measurements and ultrasensitive detection beyond the conventional microwave regime. Here, we demonstrate a resonant nanowire kinetic-inductance parametric ampl…
+
+## 一般 [Gut Mucosal Microbiota Derived Glycerophospholipid Metabolite POPC (PC(16:0/18:1)) Sensitizes Colorectal Cancer to Chemotherapy Via AURKA/p‐AURKA](https://doi.org/10.1002/advs.79002)
+- 作者: Yang Shao, Chengjia Qian, Fan Wu
+- 期刊: Advanced Science | 发表: 2026-12-03
+- 技术分类: 封装/模组 | 机构类别: 
+- 摘要: Neoadjuvant chemotherapy (NAC) is widely used for locally advanced rectal cancer (LARC), yet determinants of heterogeneous therapeutic response remain incompletely understood. Here, paired tumor and adjacent normal mucosal tissues from 153 colorectal cancer patients, including 52 receiving NAC, are …
+
+## 一般 [High energy storage performance achieved in (Pb,La)(Zr,Sn,Ti)O3 antiferroelectric ceramics via nanosizing the domain structure](https://doi.org/10.21203/rs.3.rs-11832146/v1)
+- 作者: Chenhong Xu, Xuefeng Chen, Zhenqian Fu
+- 期刊: Research Square | 发表: 2026-12-03
+- 技术分类: 其他/跨领域 | 机构类别: 
+- 摘要: Antiferroelectric ceramic capacitors have been used in pulse energy storage technology, but cracking failure during charging and discharging limits their application. Doping some elements to make the squared double hysteresis loop evolve to the slanted loop could prolong the charge-discharge cycles.…
+
+## 一般 [Intrinsic epidermal signaling shapes early psoriasis- and atopic dermatitis-associated inflammatory trajectories in 3D human skin organoids](https://doi.org/10.64898/2026.12.01.770283)
+- 作者: Patrick K. Grudzien, Dimitri Trubetskoy, Lam C. Tsoi
+- 期刊: bioRxiv (Cold Spring Harbor Laboratory) | 发表: 2026-12-03
+- 技术分类: 其他/跨领域 | 机构类别: 
+- 摘要: African American (AA) individuals have a higher risk of atopic dermatitis (AD), whereas White non-Hispanic (WNH) individuals are more susceptible to psoriasis, however the molecular basis for these differences remains poorly understood. We tested whether healthy AA and WNH epidermis display distinct…
+
+## 一般 [Laminate-Period Engineering of PEALD-Derived IGZO Channels for All-Oxide Backplane Applications with High Mobility and Tunable Subthreshold Swing](https://doi.org/10.1021/acsami.6c16293)
+- 作者: Seong Hun Yoon, Seong Min Park, Yena Kim
+- 期刊: ACS Applied Materials & Interfaces | 发表: 2026-12-03
+- 技术分类: OLED | 机构类别: 
+- 摘要: The transition from low-temperature polycrystalline silicon and oxide (LTPO) to all-oxide active-matrix organic light-emitting diode (AMOLED) backplanes requires oxide thin-film transistors (TFTs) with function-specific switching characteristics. While a steep subthreshold swing (SS) is desirable fo…
+
+## 一般 [Pd-Catalyzed Enantioselective N-Alkylation of Azetidines](https://doi.org/10.1021/acs.orglett.6c04672)
+- 作者: Nain Tara, Alemayehu Gashaw Woldegiorgis, Jiali Luo
+- 期刊: Organic Letters | 发表: 2026-12-03
+- 技术分类: 其他/跨领域 | 机构类别: 
+- 摘要: The construction of enantioenriched N-allylated azetidines is crucial owing to their ubiquitous applications in drug discovery and organic synthesis. Thus, we herein report a palladium-catalyzed enantioselective N-alkylation of azetidines to afford enantioenriched allylated azetidines with up to 97%…
+
+## 一般 [Population structure and pathotype framework of Streptococcus suis from diagnostic submissions across major swine-producing regions (2018–2024): implications for surveillance and disease control](https://doi.org/10.1186/s13567-026-01897-6)
+- 作者: Ruwini Rupasinghe, Robert Mugabi, Ganwu Li
+- 期刊: Veterinary Research | 发表: 2026-12-03
+- 技术分类: 其他/跨领域 | 机构类别: 
+- 摘要: Streptococcus suis exhibits extensive genetic diversity and a wide spectrum of virulence, yet standardized frameworks for predicting pathogenic potential in swine remain limited. We analyzed whole-genome sequences of 1349 S. suis isolates from clinical diagnostic submissions collected between 2014 a…
+
+## 一般 [Pressure-driven suppression of non-radiative vibrational losses enhances NIR phosphorescence in atomically precise gold clusters](https://doi.org/10.1038/s41467-026-80016-7)
+- 作者: Gaosong Chen, Qiu-Yang Wan, Yani Yang
+- 期刊: Nature Communications | 发表: 2026-12-03
+- 技术分类: 其他/跨领域 | 机构类别: 
+- 摘要: Obtaining solid-state metal clusters with high near-infrared (NIR) phosphorescence quantum yield (QY) remains challenging, mainly due to diverse non-radiative energy dissipation pathways and inefficient intersystem crossing (ISC). Herein, we synthesize two nearly non-luminescent superatomic Au clust…
+
+## 一般 [RST1, a conserved regulator of endomembrane trafficking, modulates plant growth and development through sugar-dependent pathway in Arabidopsis thaliana and Marchantia polymorpha](https://doi.org/10.1242/dev.206167)
+- 作者: Haoran Liu, Xin-Yi Liao, Chongwen Shen
+- 期刊: Development | 发表: 2026-12-03
+- 技术分类: 其他/跨领域 | 机构类别: 
+- 摘要: The conserved RST1 protein has been implicated in endomembrane trafficking, but its developmental roles in land plants remain unclear. Here we show that RST1 conservatively regulates cell division, bilateral symmetry and organ development in Marchantia polymorpha and Arabidopsis thaliana. M. polymor…
+
+## 一般 Reflex: Serving Interactive World Models in Real Time
+- 作者: Xiaoxiao Jiang, Hanfeng Lu, Wei Wang
+- 期刊: arXiv | 发表: 2026-12-03
+- 技术分类: 其他/跨领域 | 机构类别: 
+- 摘要: Interactive world models generate continuous video conditioned on live user controls, requiring fast session startup, stall-free playback, and low action-to-display latency. Serving these workloads faces two coupled challenges: dynamic session arrivals require activating additional workers without d…
+
+## 一般 [Replisome-dependent co-regulation of genes and transposable elements in animals](https://doi.org/10.64898/2026.11.25.769237)
+- 作者: Juan Carlos Rueda-Silva, Miguel Vasconcelos Almeida, Lisa Lampersberger
+- 期刊: bioRxiv (Cold Spring Harbor Laboratory) | 发表: 2026-12-03
+- 技术分类: 其他/跨领域 | 机构类别: 
+- 摘要: Replisome components are crucial for recycling parental histones and the maintenance of histone modifications through the cell cycle. How multicellular organisms respond to replisome perturbation at the phenotypic and molecular levels remains to be answered. We show that Caenorhabditis elegans repli…
+
+## 一般 [Robotic E-Skin: Sensing, Computation, Display, and Power](https://doi.org/10.1021/acs.chemrev.6c00537)
+- 作者: Sungmin Sun, Dong Chan Kim, Fengyuan Liu
+- 期刊: Chemical Reviews | 发表: 2026-12-03
+- 技术分类: 其他/跨领域 | 机构类别: 
+- 摘要: Robotic electronic skin (e-skin) is evolving from a soft sensor layer into an integrated interface that enables machines to perceive contact, process distributed information, communicate internal states, and operate under practical energy constraints. This transition requires multimodal sensing, emb…
+
+## 一般 [Sleep disruption lowers the threshold for aggression by weakening serotonergic restraint of the lateral septum](https://doi.org/10.64898/2026.12.02.770870)
+- 作者: Ja Eun Choi, May Wang, Christine Egebjerg
+- 期刊: bioRxiv (Cold Spring Harbor Laboratory) | 发表: 2026-12-03
+- 技术分类: 其他/跨领域 | 机构类别: 
+- 摘要: Sleep disruption impairs emotional regulation and amplifies irritability and aggression, yet the neural mechanisms linking sleep loss to aggression are not understood. Here, we discover that repeated sleep disruption weakens a serotonergic pathway from the median raphe nucleus (MRN) to the ventral l…
+
+## 一般 The DECam MAGIC Survey: The Spatial Distribution of Low-metallicity Stars in Dwarf Spheroidal Galaxies
+- 作者: F. O. Barbosa, A. Chiti, Guilherme Limberg
+- 期刊: arXiv | 发表: 2026-12-03
+- 技术分类: 其他/跨领域 | 机构类别: 
+- 摘要: The most metal-poor stars in dwarf galaxies trace their early formation and evolution. It has been difficult to obtain spatially complete spectroscopic samples of the MW's satellite dwarf galaxies. Here, we use narrowband photometry from the Mapping the Ancient Galaxy in CaHK (MAGIC) survey around M…
+
+## 一般 [The two-dimensional disordered O(N) sigma model](https://doi.org/10.1007/jhep12(2026)033)
+- 作者: Martí Berenguer, Felix M. Haehl, Elisa Tabor
+- 期刊: Journal of High Energy Physics | 发表: 2026-12-03
+- 技术分类: 其他/跨领域 | 机构类别: 
+- 摘要: We introduce a two-dimensional O (N) nonlinear sigma model with random Gaussian p -body interactions. The model combines the structure of a two-dimensional bosonic SYK-type quantum field theory with the stabilizing spherical constraint of the nonlinear sigma model. At large N we derive the Schwinger…
+
+## 一般 [scFv Inhibitors for Hot-Start Regulation of Family A and B DNA Polymerases](https://doi.org/10.5281/zenodo.24769596)
+- 作者: Aishwarya Venkatramani, Mathis Leroi, Samir W. Hamaia
+- 期刊: Zenodo (CERN European Organization for Nuclear Research) | 发表: 2026-12-03
+- 技术分类: 其他/跨领域 | 机构类别: 
+- 摘要: This repository provides GenBank-format sequence records for twelve recombinant single-chain variable fragments (scFvs), A1–A6 and B1–B6, developed as inhibitors of Family A and Family B DNA polymerases. The collection accompanies the manuscript “Engineering Family-Specific scFv Inhibitors for Hot-S…
