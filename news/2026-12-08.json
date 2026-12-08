@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T09:09:11Z",
+  "digest": {
+    "overview": "今日两条新闻分别聚焦 MicroLED 光互连与蓝色磷光 OLED 发光材料：前者在融资、合作与量产路线方面密集推进，后者公布了器件寿命与效率的大幅提升并进入与面板厂洽谈阶段。整体看，显示材料与新型互连技术都在从实验室验证走向产业化对接。",
+    "papers": [],
+    "news": [
+      {
+        "id": "url:2ba3e5090318fc3b",
+        "kind": "news",
+        "title_zh": "MicroLED 光互连繁忙的一个月，以及 2027 年在哪里与业界会面",
+        "summary_zh": "MicroLED-Info 汇总了 11 月中旬至 12 月初三周内 MicroLED 光互连领域的进展，包括新一轮融资、首份光互连协议、制造合作与多家公司的新路线图。其中 Avicena 完成超 1 亿美元的 C 轮融资，累计融资达 2.3 亿美元，并与台湾 Ennostar 合作由其制造和供应部分 MicroLED 产品，计划明年推出首款产品。",
+        "why": "显示 MicroLED 正从显示应用向 AI 数据中心光互连延伸，融资与制造合作加速其产品化，可能带动 MicroLED 产业链在非显示场景的新需求。",
+        "tags": [
+          "MicroLED",
+          "光互连",
+          "融资",
+          "数据中心"
+        ]
+      },
+      {
+        "id": "url:76f98976f4b48efd",
+        "kind": "news",
+        "title_zh": "LORDIN 称其蓝色磷光 OLED 发光材料在寿命和效率上取得重大提升，正与面板厂洽谈",
+        "summary_zh": "韩国 OLED 材料开发商 LORDIN 在 IDW 2026 上公布了其铂基蓝色磷光 OLED 发光材料的新结果，相较现有蓝色磷光参考材料 BD-02，器件寿命提升 300%、效率提升 125%。公司表示正与全球面板厂就原型和量产进行洽谈。",
+        "why": "蓝色磷光 OLED 若实现寿命与效率突破，有望改善 OLED 蓝光短板并推动面板厂在材料体系上的升级与量产导入。",
+        "tags": [
+          "OLED",
+          "蓝色磷光",
+          "发光材料",
+          "面板厂"
+        ]
+      }
+    ],
+    "trends": [
+      "MicroLED 与 OLED 材料均在从实验室验证走向产品化与量产对接",
+      "融资、制造合作与面板厂洽谈成为推动新型显示技术落地的关键环节",
+      "新型显示技术正拓展至数据中心光互连等非传统显示应用场景"
+    ]
+  },
+  "items": [
+    {
+      "id": "url:2ba3e5090318fc3b",
+      "kind": "news",
+      "title": "A busy month for microLED optical interconnects, and where to meet the industry in 2027",
+      "abstract": "MicroLED-based optical interconnects for AI data centers are moving from the lab toward real products. In the three weeks from mid-November to early December, MicroLED-Info reported on new funding rounds, a first optical interconnect agreement, a manufacturing partnership and new roadmaps from companies across the field. Here is a short summary of what happened, what it tells us about where the technology stands, and where you can meet the people behind it next year. The biggest optical interconnect deal was Avicena's Series C round : over $100 million, which brings its total funding to $230 million. A week later, Avicena partnered with Taiwan's Ennostar , which will manufacture and supply some of the microLED-based products for Avicena's LightBundle links. Avicena plans to bring its first product to market next year. Avicena was not alone. Tera Electronics, a member of the MicroLED Industry Association, received an investment from Alpha Networks , a network equipment maker in the Qisda Group, and the two will work together on technology validation and system integration. Polar Light Technologies, also an MIA member, signed its first optical interconnect agreement , with Foxconn Technology, and the two will evaluate its 5 µm green microLEDs as light sources for optical links in data centers. And in China, the Shanghai startup Shanke Guanglian closed seed and angel rounds worth tens of millions of yuan.",
+      "url": "https://www.microled-info.com/busy-month-microled-optical-interconnects-and-where-meet-industry-2027",
+      "source": "MicroLED-Info",
+      "published": "2026-12-07T07:11:54Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:76f98976f4b48efd",
+      "kind": "news",
+      "title": "LORDIN reports major lifetime and efficiency gains for its blue phosphorescent OLED emitter, in talks with panel makers",
+      "abstract": "Korea-based OLED material developer LORDIN presented new results for its platinum-based blue phosphorescent OLED emitter at the IDW 2026 conference (the 33rd International Display Workshops). Compared with an existing blue phosphorescent reference material (BD-02), LORDIN reports a 300% improvement in device lifetime and a 125% improvement in efficiency. LORDIN says that it is now in discussions with global panel makers on prototypes and mass production. In September we published an in-depth Q&A with LORDIN , in which the company explained its ZRIET mechanism and ZETPLEX molecular design, how its materials compare with UDC's PHOLEDs and with PSF and Hyperfluorescence emitter systems, and its supply chain in India. LORDIN told us then that it was moving from internal proof-of-concept work toward closer evaluation with panel makers, and that it preferred not to announce \"an artificial commercialization date\". The new results are a step in that direction - although note that these are LORDIN's own comparisons, and the company did not give more details about the BD-02 reference material or the device structure.",
+      "url": "https://www.oled-info.com/lordin-reports-major-lifetime-and-efficiency-gains-its-blue-phosphorescent-oled",
+      "source": "OLED-Info",
+      "published": "2026-12-07T07:10:25Z",
+      "authors": [],
+      "score": 3
+    }
+  ],
+  "errors": [],
+  "plain": "显示行业日报 | 2026-12-08\n今日 6 篇论文 · 2 条新闻\n\n【论文日报】\n\n# 显示面板论文日报 2026-12-08\n\n- 检索机构关键词: 88 个 | 时间窗口: 2026-12-05 ~ 2026-12-08 | 新增论文: 6 篇\n\n## 一般 [Functional outcomes in STXBP1 -related disorder correlate with EEG spectral features](https://doi.org/10.64898/2026.12.02.26369426)\n- 作者: Ian McSalley, Sarah McKeown Ruggiero, Torrey Chisari\n- 期刊: medRxiv | 发表: 2026-12-05\n- 技术分类: Mini-LED | 机构类别: \n- 摘要: STXBP1 -related disorder (STXBP1 -RD) is one of the most common genetic causes of developmental and epileptic encephalopathy, with existing literature describing a spectrum of phenotypic heterogeneity across developmental trajectories, seizure burden, and movement disorders. This variability poses a…\n\n## 一般 [RNASEH2B as a novel genetic risk factor for optic disc drusen linking genomic stress to neurodegeneration and vision loss](https://doi.org/10.1038/s41598-026-83220-z)\n- 作者: Manisha Prajapat, Rishita Rama Pujari, Hirenkumar Patel\n- 期刊: Scientific Reports | 发表: 2026-12-05\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Optic disc drusen (ODD) are the most common cause of ectopic calcification in the human optic nerve. ODD occur in children and adults, sometimes in an autosomal dominant pattern. We performed whole genome sequencing in patients with ODD and identified 10 ODD patients (4 from the same family) with he…\n\n## 一般 [TLR4 deficiency attenuates hepatocellular carcinoma progression by modulating gut microbiota and tumor-associated immune responses](https://doi.org/10.1080/19490976.2026.2769716)\n- 作者: Chi‐Yu Lai, Chi‐Chen Cheng, Yi-Chu Kao\n- 期刊: Gut Microbes | 发表: 2026-12-05\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Hepatocellular carcinoma (HCC) is promoted by metabolic dysfunction and gut microbiota (GM) dysbiosis, but how Toll-like receptor 4 (TLR4) integrates microbial signals to regulate the tumor immune microenvironment remains unclear. We investigated the GM-TLR4-myeloid-derived suppressor cell (MDSC) ax…\n\n## 一般 [First Evidence of Organic Light-Emitting Materials in Municipal Sewage: Occurrence, Fate, and Mass Balance](https://doi.org/10.1021/acs.estlett.6c00919)\n- 作者: Yuting Zhan, Jiafu Li, Xiaotong Xu\n- 期刊: Environmental Science & Technology Letters | 发表: 2026-12-06\n- 技术分类: OLED | 机构类别: \n- 摘要: Organic light-emitting materials (OLEMs) are core components of organic light-emitting diode (OLED) displays, yet their environmental occurrence and fate in sewage remain largely uncharacterized. We present the first systematic investigation of OLEMs in municipal wastewater, quantifying 14 target co…\n\n## 一般 [Fungicide activity of isopyrazam and difenoconazole against Fusarium oxysporum and Colletotrichum spp. causing crown diseases of strawberry](https://doi.org/10.1038/s41598-026-83096-z)\n- 作者: Ying Jin, Zhupeiqi Zhong, Yicai Zhang\n- 期刊: Scientific Reports | 发表: 2026-12-06\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: The major crown diseases of strawberry include Fusarium wilt caused by Fusarium oxysporum and anthracnose caused by Colletotrichum species. This study investigated the pathogen composition in Zhejiang Province, China, identifying C. siamense as the most frequently isolated species, with an isolation…\n\n## 一般 [Integrated proteomic and phosphoproteomic profiling reveals aging-related molecular alterations in rheumatoid arthritis](https://doi.org/10.1186/s13075-026-03955-y)\n- 作者: Hongwei Zeng, Yong Xia, Shangying Wu\n- 期刊: Arthritis Research & Therapy | 发表: 2026-12-06\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Immune aging is increasingly recognized as a key contributor to rheumatoid arthritis (RA) pathogenesis, yet its molecular basis remains elusive. We performed integrative proteomic and phosphoproteomic profiling of peripheral blood mononuclear cells (PBMCs) from 96 RA patients and 90 healthy controls…\n\n【行业新闻】\n\n显示行业日报 | 2026-12-08\n今日 6 篇论文 · 2 条新闻\n\n今日两条新闻分别聚焦 MicroLED 光互连与蓝色磷光 OLED 发光材料：前者在融资、合作与量产路线方面密集推进，后者公布了器件寿命与效率的大幅提升并进入与面板厂洽谈阶段。整体看，显示材料与新型互连技术都在从实验室验证走向产业化对接。\n\n行业新闻\n\n1. MicroLED 光互连繁忙的一个月，以及 2027 年在哪里与业界会面\n   MicroLED-Info · 2026-12-07\n   MicroLED-Info 汇总了 11 月中旬至 12 月初三周内 MicroLED 光互连领域的进展，包括新一轮融资、首份光互连协议、制造合作与多家公司的新路线图。其中 Avicena 完成超 1 亿美元的 C 轮融资，累计融资达 2.3 亿美元，并与台湾 Ennostar 合作由其制造和供应部分 MicroLED 产品，计划明年推出首款产品。\n   https://www.microled-info.com/busy-month-microled-optical-interconnects-and-where-meet-industry-2027\n\n2. LORDIN 称其蓝色磷光 OLED 发光材料在寿命和效率上取得重大提升，正与面板厂洽谈\n   OLED-Info · 2026-12-07\n   韩国 OLED 材料开发商 LORDIN 在 IDW 2026 上公布了其铂基蓝色磷光 OLED 发光材料的新结果，相较现有蓝色磷光参考材料 BD-02，器件寿命提升 300%、效率提升 125%。公司表示正与全球面板厂就原型和量产进行洽谈。\n   https://www.oled-info.com/lordin-reports-major-lifetime-and-efficiency-gains-its-blue-phosphorescent-oled\n"
+}
