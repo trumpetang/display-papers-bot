@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T08:44:40Z",
+  "digest": {
+    "overview": "今日两条新闻均来自 The Elec，聚焦韩国显示产业在 OLED 技术与产业化方面的进展与荣誉认可。一条是 LG Display 车用可滑动 OLED 获韩国技术大奖国务总理奖，另一条是三星显示高管因 OLED 低功耗高亮度技术获银塔产业勋章。整体看，车用 OLED 与 OLED 性能/结构创新是今日报道的核心主题。",
+    "papers": [],
+    "news": [
+      {
+        "id": "url:5a15dfc0744eec31",
+        "kind": "news",
+        "title_zh": "LG Display 车用可滑动 OLED 获国务总理奖",
+        "summary_zh": "LG Display 宣布其车用可滑动 OLED 获得韩国技术大奖国务总理奖，该产品采用塑料基板的 P-OLED，不使用时可将显示屏卷起收纳进车辆前仪表板内。该产品因技术优越性、商用化成果和产业带动效应等获得认可，OLED 特性还带来高黑色表现力，有利于昼夜可视性。",
+        "why": "车用可滑动 OLED 获奖有助于推动车载显示向可卷曲、高空间利用率方向演进，提升 P-OLED 在汽车产业链中的渗透预期。",
+        "tags": [
+          "车用显示",
+          "可滑动OLED",
+          "P-OLED",
+          "韩国技术大奖"
+        ]
+      },
+      {
+        "id": "url:94f51422ed3d0cb0",
+        "kind": "news",
+        "title_zh": "三星显示副总裁李周亨获银塔产业勋章",
+        "summary_zh": "三星显示中小型事业部部长（副总裁）李周亨因对 OLED 技术开发和产业竞争力提升的贡献，在“2026 韩国科技节”开幕式上获得银塔产业勋章。他主导开发了去除偏光片并将防外光反射功能内置的低功耗、高亮度技术 LEAD，并涉及正面清晰、侧面不易看清的隐私显示技术。",
+        "why": "去除偏光片的内置防反射低功耗高亮度 OLED 技术获认可，利好 OLED 功耗与亮度性能升级，并可能推动隐私显示等差异化车载/移动显示应用。",
+        "tags": [
+          "OLED",
+          "低功耗高亮度",
+          "无偏光片",
+          "隐私显示"
+        ]
+      }
+    ],
+    "trends": [
+      "车用 OLED 与可滑动/可卷曲形态成为显示产业关注方向",
+      "OLED 技术围绕低功耗、高亮度与结构简化（如去除偏光片）持续创新",
+      "韩国显示产业通过技术奖项与产业勋章体现对 OLED 技术开发和商用化的认可"
+    ]
+  },
+  "items": [
+    {
+      "id": "url:5a15dfc0744eec31",
+      "kind": "news",
+      "title": "LGD, 차량용 슬라이더블 OLED로 국무총리상",
+      "abstract": "LG디스플레이가 차량용 슬라이더블 유기발광다이오드(OLED)로 대한민국 기술대상 국무총리상을 받았다.LG디스플레이는 9일 차량용 슬라이더블 OLED가 기술 우수성과 상용화 성과, 산업 파급효과 등을 인정받아 대한민국 기술대상 국무총리상을 수상했다고 밝혔다.이 제품은 플라스틱 기판을 사용하는 P-OLED를 적용했다. 사용하지 않을 때는 디스플레이를 말아 차량 앞 대시보드 안에 넣을 수 있어 공간 활용도를 높일 수 있다. OLED 특성상 블랙 표현력이 높아 주·야간 시인성 확보에도 유리하다.LG디스플레이는 슬라이더블 구조에 맞춰 패널",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66568",
+      "source": "The Elec",
+      "published": "2026-12-09T09:33:52Z",
+      "authors": [],
+      "score": 5
+    },
+    {
+      "id": "url:94f51422ed3d0cb0",
+      "kind": "news",
+      "title": "이주형 삼성디스플레이 부사장, 은탑산업훈장 수상",
+      "abstract": "이주형 삼성디스플레이 중소형사업부장(부사장)이 유기발광다이오드(OLED) 기술 개발과 산업 경쟁력 강화에 기여한 공로로 은탑산업훈장을 받았다.삼성디스플레이는 이 부사장이 9일 서울 코엑스에서 열린 '2026 코리아 테크 페스티벌' 개막식에서 산업기술진흥 유공자 포상 중 은탑산업훈장을 수상했다고 밝혔다.이 부사장은 OLED에서 편광판을 없애고 외광 반사 방지 기능을 내재화한 저전력·고휘도 기술 리드(LEAD) 개발을 주도했다. 정면에서는 화면을 선명하게 보여주고 측면에서는 화면이 잘 보이지 않도록 하는 프라이버시 디스플레이 기술 플렉",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66564",
+      "source": "The Elec",
+      "published": "2026-12-09T09:34:02Z",
+      "authors": [],
+      "score": 4
+    }
+  ],
+  "errors": [
+    "RSS OLED-Info: 403 Client Error: Forbidden for url: https://www.oled-info.com/rss.xml",
+    "RSS MicroLED-Info: 403 Client Error: Forbidden for url: https://www.microled-info.com/rss.xml"
+  ],
+  "plain": "显示行业日报 | 2026-12-09\n今日 14 篇论文 · 2 条新闻\n\n【论文日报】\n\n# 显示面板论文日报 2026-12-09\n\n- 检索机构关键词: 88 个 | 时间窗口: 2026-12-06 ~ 2026-12-09 | 新增论文: 14 篇\n\n## 一般 [Assessment of Zoonotic Virus–Host and Tissue Susceptibility Using Comparative Airway Organoids](https://doi.org/10.1002/adhm.72058)\n- 作者: Nam Wook Kim, Christine S. Kim, Junhee Park\n- 期刊: Advanced Healthcare Materials | 发表: 2026-12-06\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: The emergence of new pandemic zoonotic diseases is accelerating. However, current control strategies, which begin after an outbreak, often fail to prevent epidemic or pandemic spread, as exemplified by COVID-19. Prediction of host and tissue susceptibility to an emerging zoonotic virus could help mi…\n\n## 一般 [Hedgehog-Interacting Protein (HHIP) Suppresses Lung Squamous Cell Carcinoma via GSTP1-Mediated Inhibition of ROS-Driven Glycolysis](https://doi.org/10.3390/cells15232231)\n- 作者: Wenqing Yang, Yixian Liu, Rui Xiao\n- 期刊: Cells | 发表: 2026-12-06\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Lung squamous cell carcinoma (LUSC) lacks effective targeted therapies and displays a pronounced glycolytic phenotype. Here, we identify Hedgehog-interacting protein (HHIP) as a non-canonical regulator of redox and metabolic homeostasis in LUSC. We observed significant downregulation of HHIP in LUSC…\n\n## 一般 [Histopathological characterization of HSV-1-positive achalasia patients in LES tissue](https://doi.org/10.1007/s10388-026-01278-0)\n- 作者: Xingyu Jia, Qianjun Zhuang, Xun Hou\n- 期刊: Esophagus | 发表: 2026-12-06\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Microneedle-integrated water-soluble activatable NIR-II optical probe enables nondestructive in-situ monitoring of hydrazine contamination in living crop plants](https://doi.org/10.1016/j.snb.2026.141367)\n- 作者: Yonghe Zhang, Mingyang Zhao, Fang Zeng\n- 期刊: Sensors and Actuators B Chemical | 发表: 2026-12-06\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [A Dynamic Blurring Method for VR Sickness Reduction](https://doi.org/10.3390/app162312142)\n- 作者: Hae Chan Na, Jong Won Lee, Yoon Sang Kim\n- 期刊: Applied Sciences | 发表: 2026-12-07\n- 技术分类: 显示光学 | 机构类别: \n- 摘要: Video viewing using head-mounted displays (HMDs) can induce virtual reality (VR) sickness. Among the methods for reducing this, blurring has the advantage of preserving content by weakening vection without blocking it, and optical flow (OF) has been used as a parameter for determining the regions in…\n\n## 一般 [Clinically used triazoles attenuate Aspergillus fumigatus culture filtrate-associated inflammatory signaling and aggressive phenotypes in A549 cells](https://doi.org/10.1007/s00203-026-05301-x)\n- 作者: Geling Teng, Mengqi Zhang, Liang Su\n- 期刊: Archives of Microbiology | 发表: 2026-12-07\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Engineering Interfacial Energy Transfer Through Topological Core–Shell Nanostructure to Enhance Multiphoton Upconversion Toward High‐Level Information Security](https://doi.org/10.1002/lpor.72338)\n- 作者: Hongyuan Fei, Songbin Liu, Yushuang Peng\n- 期刊: Laser & Photonics Review | 发表: 2026-12-07\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Precise engineering of energy transfer pathways is an effective strategy to modulate the emission selectivity of multiple upconversion channels. However, difficulties still exist in nanostructure regulation and mechanistic understanding, which limit the ability to produce the desired emission output…\n\n## 一般 [Extreme Multiwavelength Variability in the Recurrent Intermediate-type Changing-look Seyfert Galaxy SDSS J234728.73+242745.7](https://doi.org/10.3847/1538-4357/aebea7)\n- 作者: Jiahua Wu, Liming Dou, Yanli Ai\n- 期刊: The Astrophysical Journal | 发表: 2026-12-07\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: We report the discovery of the Seyfert galaxy J234728.73+242745.7 as a recurrent intermediate-type changing-look active galactic nucleus (CLAGN) with extreme optical/UV variability. Optical spectra spanning nearly three decades reveal type 1.0→1.5→1.2 transitions, accompanied by the disappearance an…\n\n## 一般 [Global diversity and biogeography of eukaryotic populations in activated sludge from wastewater treatment plants](https://doi.org/10.1038/s41467-026-80290-5)\n- 作者: Yue Lin Huang, Yuxiang Zhao, Xuemei Mao\n- 期刊: Nature Communications | 发表: 2026-12-07\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Wastewater treatment plants (WWTPs), the largest human-engineered water purification systems, are important to human and environmental health, yet the community structure and assembly of microeukaryotes in activated sludge remain poorly understood. Leveraging global metagenomic data, we identify 5,4…\n\n## 一般 [Green Chiral Sulfur Quantum Dots as Nanoscale Chiral Sources with High Dissymmetry in Luminescence](https://doi.org/10.1021/acsanm.6c05317)\n- 作者: Karthika S. Sunil, Hung-Ming Chen, Bramhaiah Kommula\n- 期刊: ACS Applied Nano Materials | 发表: 2026-12-07\n- 技术分类: QLED/QD | 机构类别: \n- 摘要: We report a rapid 1 h hydrothermal synthesis of nanoscale chiral sulfur quantum dots (cSDs) using l- and d-cysteine as chiral precursors. Cysteine functionalization enhances the photoluminescence quantum yield by up to ∼25-fold, while the resulting cSDs exhibit mirror-image circularly polarized lumi…\n\n## 一般 [New genes contribute to the evolution of novel sperm classes in Drosophila](https://doi.org/10.1093/molbev/msag312)\n- 作者: Huangyi He, Qianwei Su, Lu Cao\n- 期刊: Molecular Biology and Evolution | 发表: 2026-12-07\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: The widespread and regulated production of infertile parasperm assisting eusperm fertilization provides a compelling model for elucidating the mechanisms of cellular innovation and altruism. Here we characterized two previously described parasperm lineages in Drosophila pseudoobscura that showed seg…\n\n## 一般 [Reflections on quantum reflectometry: Quantum and tunneling capacitances as well as Sisyphus and Hermes resistances](https://doi.org/10.1103/j4hh-1l78)\n- 作者: O. Yu. Kitsenko, S. N. Shevchenko, Lorenzo Peri\n- 期刊: Physical Review Research | 发表: 2026-12-07\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: When a quantum electronic device is coupled to an electrical resonator, admittance changes of the quantum subsystem may be detected. The effective reactance may include capacitive and inductive terms that incorporate geometric, quantum, and tunneling components, while the effective resistance may be…\n\n## 一般 [Tamm-plasmon polaritons for neuromorphic photonic computing](https://doi.org/10.1063/5.0356752)\n- 作者: Meng‐Cheng Yen, Yung-Chi Yao, Gong‐Ru Lin\n- 期刊: Applied Physics Letters | 发表: 2026-12-07\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Neuromorphic photonic computing requires a physical source of optical nonlinearity that can be efficiently controlled and electrically addressed. Conventional photonic nonlinearities are often weak at the device level and require additional resonant or interferometric structures to produce a useful …\n\n## 一般 [The Tower Ledger: Exact Identity Families, Two Locks, the Duality Algebra Relating the Fermion Sectors, and the Lattice-QCD Adjudication of the Mass Prescription](https://doi.org/10.5281/zenodo.24948834)\n- 作者: Liu S\n- 期刊: Zenodo (CERN European Organization for Nuclear Research) | 发表: 2026-12-07\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: This paper axiomatizes the rigorous results of the Koide tower program in the flavor and QCD sectors, and answers a precise question: what are the inter-relations among the fermion sectors of the Standard Model, and what is their theoretical origin? The central object is the tower charge qu = CF TR …\n\n【行业新闻】\n\n显示行业日报 | 2026-12-09\n今日 14 篇论文 · 2 条新闻\n\n今日两条新闻均来自 The Elec，聚焦韩国显示产业在 OLED 技术与产业化方面的进展与荣誉认可。一条是 LG Display 车用可滑动 OLED 获韩国技术大奖国务总理奖，另一条是三星显示高管因 OLED 低功耗高亮度技术获银塔产业勋章。整体看，车用 OLED 与 OLED 性能/结构创新是今日报道的核心主题。\n\n行业新闻\n\n1. LG Display 车用可滑动 OLED 获国务总理奖\n   The Elec · 2026-12-09\n   LG Display 宣布其车用可滑动 OLED 获得韩国技术大奖国务总理奖，该产品采用塑料基板的 P-OLED，不使用时可将显示屏卷起收纳进车辆前仪表板内。该产品因技术优越性、商用化成果和产业带动效应等获得认可，OLED 特性还带来高黑色表现力，有利于昼夜可视性。\n   https://www.thelec.kr/news/articleView.html?idxno=66568\n\n2. 三星显示副总裁李周亨获银塔产业勋章\n   The Elec · 2026-12-09\n   三星显示中小型事业部部长（副总裁）李周亨因对 OLED 技术开发和产业竞争力提升的贡献，在“2026 韩国科技节”开幕式上获得银塔产业勋章。他主导开发了去除偏光片并将防外光反射功能内置的低功耗、高亮度技术 LEAD，并涉及正面清晰、侧面不易看清的隐私显示技术。\n   https://www.thelec.kr/news/articleView.html?idxno=66564\n"
+}
