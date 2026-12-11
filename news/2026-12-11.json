@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T13:05:29Z",
+  "digest": {
+    "overview": "今日显示行业动态集中在MicroLED与OLED两大技术方向：MicroLED方面，Macroblock与BOE的LTPS microLED项目进入最后阶段，WG Tech展示了基于TGV玻璃基板的136英寸4K microLED显示屏；OLED方面，2026年OLED设备发布超过420款，Visionox的绿色pTSF OLED器件效率与寿命显著提升，三星OLED像素排布专利在美国上诉法院获得维持。此外，三星卷轴屏手机专利与Loewe OLED电视等终端产品信息也值得关注。",
+    "papers": [],
+    "news": [
+      {
+        "id": "url:6b09cd26ff3416ef",
+        "kind": "news",
+        "title_zh": "Macroblock预计2027年6月开始为BOE的microLED拼接显示屏量产驱动IC",
+        "summary_zh": "台湾LED显示驱动IC开发商Macroblock表示，其与BOE合作的LTPS microLED显示项目已进入最后阶段，样品正送往韩国，预计2027年6月开始量产爬坡。BOE的生产模式为17.3英寸LTPS玻璃基模块，像素间距0.9mm，可拼接成163英寸电视，张家港产能超过每月5000平方米，未来可扩至近10000平方米。",
+        "why": "该项目若如期量产，将推动LTPS microLED拼接显示方案的商业化，并带动驱动IC供应链需求。",
+        "tags": [
+          "MicroLED",
+          "驱动IC",
+          "BOE",
+          "LTPS"
+        ]
+      },
+      {
+        "id": "url:b9efac69a2b72773",
+        "kind": "news",
+        "title_zh": "WG Tech展示基于TGV玻璃封装基板的136英寸4K microLED显示屏",
+        "summary_zh": "中国玻璃电路板制造商WG Tech（江西沃格光电）在天津举办的第三届中国国际MLED显示与CPO光互连产业会议上展示了一款136英寸4K microLED显示屏，称是首款基于玻璃通孔（TGV）基板的此类显示屏。该显示屏像素间距0.78mm，厚度25mm，由25个机柜（5x5布局）和200块LED板组成，搭载超过829万个MiP器件，亮度1000尼特，刷新率3840Hz，DCI-P3色域100%，对比度10000:1，功耗430W/m²。",
+        "why": "TGV玻璃基板方案若成熟，有望降低大尺寸microLED显示屏的封装成本并提升可靠性，对玻璃基板供应链形成利好。",
+        "tags": [
+          "MicroLED",
+          "TGV",
+          "玻璃基板",
+          "大尺寸显示"
+        ]
+      },
+      {
+        "id": "url:a5241936dd6db7be",
+        "kind": "news",
+        "title_zh": "2026年OLED设备盘点：超过420款新品，从苹果首款OLED笔记本到印刷OLED显示器",
+        "summary_zh": "OLED-Info统计显示，2026年1月至12月初共有超过420款OLED新设备发布，智能手机仍以196款新机加18款折叠机遥遥领先，智能手表54款、显示器53款、笔记本46款紧随其后。年度亮点包括苹果首款OLED笔记本和首款折叠设备、原生全高清720Hz显示器、TCL CSOT印刷OLED面板的首批消费产品以及首款无掩膜OLED显示产品。",
+        "why": "OLED设备数量持续增长且品类多元化，表明OLED面板在中小尺寸市场的渗透加深，并开始向笔记本、显示器等IT应用加速扩展。",
+        "tags": [
+          "OLED",
+          "设备发布",
+          "市场趋势",
+          "印刷OLED"
+        ]
+      },
+      {
+        "id": "url:fbbf820ab49c75e5",
+        "kind": "news",
+        "title_zh": "Visionox最新绿色pTSF OLED器件效率提升31%、寿命延长57%",
+        "summary_zh": "Visionox在IDW'26会议上展示了与清华大学段炼教授团队及材料商EMT合作开发的绿色pTSF（磷光辅助TADF敏化荧光）OLED发光体技术，最佳器件达到接近BT.2020标准的深绿色坐标，效率比量产绿色磷光参考器件高31%，寿命长57%。该pTSF叠层可直接替换现有量产器件的发光层，通过磷光敏化剂收集激子并将能量转移至窄带荧光掺杂体，保持100%内量子效率。",
+        "why": "pTSF技术若导入量产，可在不改变器件结构的前提下显著提升绿色OLED的效率和寿命，对OLED面板性能升级具有直接推动作用。",
+        "tags": [
+          "OLED",
+          "pTSF",
+          "TADF",
+          "发光材料"
+        ]
+      },
+      {
+        "id": "url:e339a53fee4beb90",
+        "kind": "news",
+        "title_zh": "Loewe推出价格高昂的Atelier OLED电视，提供超过300种设计选项",
+        "summary_zh": "Loewe发布了Atelier OLED电视，提供超过300种设计定制选项，定位高端市场。该产品采用非串联OLED面板，价格非常昂贵。",
+        "why": "高端定制化OLED电视的推出表明OLED在奢侈家电细分市场的应用拓展，但非串联面板的选择可能影响其性能定位。",
+        "tags": [
+          "OLED",
+          "电视",
+          "高端市场",
+          "Loewe"
+        ]
+      },
+      {
+        "id": "url:3f32484b2bc11573",
+        "kind": "news",
+        "title_zh": "可隆工业以2208亿韩元将电子材料业务出售给IMM PE",
+        "summary_zh": "可隆工业（Kolon Industries）召开董事会，批准将旗下电子材料业务及相关股权以2208亿韩元出售给IMM私募股权（IMM PE），交易预计明年上半年完成。出售范围包括干膜光刻胶（DFR）、外涂层（OC）、OLED封装材料的韩国业务等，但用于AI半导体的改性聚苯醚（mPPO）材料被排除在出售范围之外。",
+        "why": "此次业务剥离意味着可隆工业退出部分显示材料领域，可能影响OLED封装材料及光刻胶的供应格局，同时反映其向AI半导体材料聚焦的战略调整。",
+        "tags": [
+          "OLED材料",
+          "业务出售",
+          "韩国",
+          "封装材料"
+        ]
+      },
+      {
+        "id": "url:cdec5b7c1e6d38b4",
+        "kind": "news",
+        "title_zh": "聚焦Aledia：microLED如何重塑光互连",
+        "summary_zh": "法国3D纳米线GaN-on-Si microLED开发商Aledia（2011年从CEA-Leti分拆）介绍了其进展：FlexiNOVA高压microLED平台已商业化，生产了单片RGB外延片，并与AUO合作开发microLED显示和光I/O解决方案。AI数据中心光互连已成为其三大目标市场之一，公司正在开发用于高带宽、低电流microLED阵列的µLink Datacom平台。",
+        "why": "microLED技术向光互连领域延伸，可能为AI数据中心提供新的高带宽互连方案，同时为microLED产业开辟显示之外的新增长空间。",
+        "tags": [
+          "MicroLED",
+          "光互连",
+          "数据中心",
+          "Aledia"
+        ]
+      },
+      {
+        "id": "url:ebe12c161ad7649b",
+        "kind": "news",
+        "title_zh": "美国上诉法院维持三星关键OLED像素排布专利，BOE、CSOT、天马和维信诺发起的挑战未果",
+        "summary_zh": "美国联邦巡回上诉法院就多家中国显示厂商对三星显示三项OLED像素排布专利的挑战作出裁决，维持了PTAB于2025年1月作出的三项决定：三星US 11,594,578专利全部24项权利要求维持有效，而同一专利族中两项较旧专利的大部分被挑战权利要求仍无效。上诉由TCL CSOT武汉公司、天马和维信诺提起，三星显示亦提起交叉上诉，法院驳回了双方主张。",
+        "why": "该裁决强化了三星在OLED像素排布领域的专利地位，可能对中国面板厂商的OLED产品设计及专利许可谈判产生影响。",
+        "tags": [
+          "OLED",
+          "专利诉讼",
+          "三星",
+          "像素排布"
+        ]
+      },
+      {
+        "id": "url:0cb1b9247d3dc016",
+        "kind": "news",
+        "title_zh": "三星卷轴屏手机新专利成形，报道称2027或2028年发布",
+        "summary_zh": "三星电子提交了多项美国专利申请，描述了采用可卷曲（可滑动）OLED显示屏的智能手机机械结构，进一步表明其正在开发首款卷轴屏手机。韩国报道称行业消息人士预计该手机将于2028年上半年发布，最早可能在2027年下半年亮相；三星显示正与三星电子MX业务部门讨论供应可卷曲OLED面板。",
+        "why": "若卷轴屏手机落地，将推动柔性OLED面板向新形态演进，并带动相关铰链、盖板及驱动IC等供应链环节的技术升级。",
+        "tags": [
+          "OLED",
+          "卷轴屏",
+          "三星",
+          "柔性显示"
+        ]
+      }
+    ],
+    "trends": [
+      "MicroLED技术从显示向光互连等新应用拓展，同时大尺寸拼接显示和玻璃基板方案持续推进。",
+      "OLED材料与器件性能持续提升，pTSF等新技术在效率和寿命上取得进展，同时OLED设备品类和数量保持增长。",
+      "显示行业知识产权竞争加剧，三星OLED像素排布专利在美获得维持，中国厂商面临专利挑战。"
+    ]
+  },
+  "items": [
+    {
+      "id": "url:6b09cd26ff3416ef",
+      "kind": "news",
+      "title": "Macroblock expects to start ramping up driver IC production for BOE's microLED tiled displays in June 2027",
+      "abstract": "Taiwan-based LED display driver IC developer Macroblock says that its LTPS microLED display project with BOE has entered its final phase. During an investor conference (held on December 10), the company said that samples are now being sent to Korea, and that it expects the production ramp-up to begin in June 2027. Macroblock expects to know by the first quarter of 2027 whether it has secured the mass production order. BOE's production model is a 17.3-inch LTPS (\"glass-based\") module with a pixel pitch of 0.9 mm. These modules can be tiled into larger displays, such as a 163-inch TV. Macroblock says that BOE has a production capacity of over 5,000 square meters per month in Zhangjiagang, which could grow to almost 10,000 square meters. The company estimates that the project could generate yearly revenues of $9-15 million, at a gross margin that is higher than its average, but the ramp-up will take one to two years.",
+      "url": "https://www.microled-info.com/macroblock-expects-start-ramping-driver-ic-production-boes-microled-tiled",
+      "source": "MicroLED-Info",
+      "published": "2026-12-11T08:11:50Z",
+      "authors": [],
+      "score": 7
+    },
+    {
+      "id": "url:b9efac69a2b72773",
+      "kind": "news",
+      "title": "WG Tech shows a 136-inch 4K microLED display built on its TGV glass packaging substrates",
+      "abstract": "China-based glass circuit board maker WG Tech (Jiangxi WG Tech) has shown a 136-inch 4K microLED display that it says is the first such display to be based on glass substrates with through-glass vias (TGV). The display was shown at the 3rd China International MLED Display and CPO Optical Interconnect Industry Conference, held in Tianjin on December 8-9. The 136-inch display has a 0.78 mm pixel pitch (P0.78) and is 25 mm thick. It is made from 25 cabinets (in a 5x5 layout) with a total of 200 LED boards, which carry over 8.29 million microLED-in-package (MiP) devices. WG Tech says the display has a brightness of 1,000 nits, a 3,840 Hz refresh rate, 100% DCI-P3 color gamut, a 10,000:1 contrast ratio and a power consumption of 430 W/m².",
+      "url": "https://www.microled-info.com/wg-tech-shows-136-inch-4k-microled-display-built-its-tgv-glass-packaging",
+      "source": "MicroLED-Info",
+      "published": "2026-12-11T02:00:12Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:a5241936dd6db7be",
+      "kind": "news",
+      "title": "2026 in OLED devices: over 420 launches, from Apple's first OLED laptop to printed OLED monitors",
+      "abstract": "We log new devices with OLED displays in the OLED devices spreadsheet in OLED-Info Pro , together with their display specifications, panel maker, and OLED features (tandem, production method, etc.). With 2026 almost over, we counted this year's sheet: more than 420 new devices announced from January to early December. Smartphones still lead by far, and monitors and laptops together make up nearly a quarter of the list. The year also brought Apple's first OLED laptop and its first foldable, a monitor that runs at 720Hz at its native full HD resolution, the first consumer products with TCL CSOT's inkjet-printed panels, and the first commercial product with a maskless OLED display. Smartphones remain by far the largest group, with 196 new models, plus 18 foldables. The next three groups are similar in size: 54 smartwatches, 53 monitors and 46 laptops. The rest are 17 TV lines (each in several sizes), 16 tablets and 22 other devices, including XR glasses and headsets with OLED microdisplays, handheld gaming consoles and fitness bands. Huawei had the most entries in the sheet, with phones, watches, foldables, tablets and laptops. The sheet itself has 453 rows, because a foldable's outer screen and a phone's rear screen get rows of their own, and so do some panel options. In the counts above, those extra rows, and a few duplicates, are left out.",
+      "url": "https://www.oled-info.com/2026-oled-devices-over-420-launches-apples-first-oled-laptop-printed-oled",
+      "source": "OLED-Info",
+      "published": "2026-12-11T09:23:13Z",
+      "authors": [],
+      "score": 5
+    },
+    {
+      "id": "url:fbbf820ab49c75e5",
+      "kind": "news",
+      "title": "Visionox's latest green pTSF OLED devices offer 31% higher efficiency and 57% longer lifetime than a production phosphorescent green",
+      "abstract": "At the IDW'26 conference on December 4, Visionox presented new results from its green pTSF (phosphor-assisted TADF-sensitized fluorescence) OLED emitter technology, developed with Prof. Lian Duan's team at Tsinghua University and with materials maker Eternal Material Technology (EMT). The best device reached a deep green color point close to the BT.2020 standard, while also offering higher efficiency and a longer lifetime than a mass-production green phosphorescent reference device. Visionox says the new pTSF stack can directly replace the emitting layer in existing mass-production devices. In a pTSF emitting layer, a phosphorescent sensitizer harvests the excitons and transfers their energy to a narrowband fluorescent dopant, which emits the light. This keeps the internal quantum efficiency at 100%, with a much narrower spectrum than phosphorescent emitters can achieve. Visionox first compared three bottom-emission devices: one with a mass-production phosphorescent green, one with a narrowband phosphorescent green, and a pTSF device that adds a narrowband fluorescent dopant. The pTSF device showed a much weaker shoulder at around 570 nm, and its spectrum was only 39 nm wide at 30% of the peak intensity, compared to 64 nm for the narrowband phosphorescent device. The top-emission devices, the structure used in smartphone displays, are more relevant to production. The phosphorescent reference device has a color point of (0.261, 0.707) and a 30 nm FWHM. The best pTSF device, ca",
+      "url": "https://www.oled-info.com/visionoxs-latest-green-ptsf-oled-devices-offer-31-higher-efficiency-and-57",
+      "source": "OLED-Info",
+      "published": "2026-12-11T04:00:03Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:e339a53fee4beb90",
+      "kind": "news",
+      "title": "Loewe unveils pricey Atelier OLED TV with over 300 design options",
+      "abstract": "Very expensive with a non-tandem OLED panel?",
+      "url": "https://www.flatpanelshd.com/news.php?subaction=showfull&id=1796904245",
+      "source": "FlatpanelsHD",
+      "published": "2026-12-10T11:05:00Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:3f32484b2bc11573",
+      "kind": "news",
+      "title": "코오롱인더, 전자재료 사업 2208억원에 IMM PE로 넘긴다",
+      "abstract": "코오롱인더스트리가 반도체 패키지와 디스플레이에 쓰이는 전자재료 사업을 2208억원에 IMM프라이빗에쿼티(IMM PE)에 매각한다. 인공지능(AI) 반도체용 소재로 키우고 있는 변성 폴리페닐렌옥사이드(mPPO)는 매각 대상에서 제외했다.코오롱인더스트리는 10일 이사회를 열어 스페셜티 사업본부 산하 전자재료 사업과 관련 지분 양도를 승인하고 IMM PE와 본계약을 체결했다고 밝혔다. 거래는 내년 상반기 중 마무리할 예정이다.매각 대상은 드라이필름 포토레지스트(DFR), 오버코트(OC), 유기발광다이오드(OLED) 봉지재 국내 사업과 중",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66676",
+      "source": "The Elec",
+      "published": "2026-12-11T09:04:51Z",
+      "authors": [],
+      "score": 2
+    },
+    {
+      "id": "url:cdec5b7c1e6d38b4",
+      "kind": "news",
+      "title": "A spotlight on Aledia: how microLEDs could reshape optical interconnects",
+      "abstract": "Aledia , a MicroLED Industry Association member, is a French developer of 3D nanowire GaN-on-silicon microLEDs, founded in 2011 as a spin-off from CEA-Leti and based near Grenoble. Since our previous spotlight in October 2025 , which focused on displays, Aledia has made its FlexiNOVA high-voltage microLED platform commercially available , produced a monolithic RGB epiwafer and partnered with AUO to co-develop microLED displays and optical I/O solutions. Optical interconnects for AI data centers are now one of the company's three target markets, and Aledia is developing its µLink Datacom platform of high-bandwidth, low-current microLED arrays for them. In this new spotlight, part of our series of interviews with MicroLED Industry Association members, we caught up with Aledia's Remy Girin to learn why the company believes microLEDs could reshape optical interconnects, what its \"wide and slow\" approach means, and what comes next.",
+      "url": "https://www.microled-info.com/spotlight-aledia-how-microleds-could-reshape-optical-interconnects",
+      "source": "MicroLED-Info",
+      "published": "2026-12-10T13:14:44Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:ebe12c161ad7649b",
+      "kind": "news",
+      "title": "US appeals court upholds Samsung's key OLED pixel layout patent, in a challenge started by BOE, CSOT, Tianma and Visionox",
+      "abstract": "The US Court of Appeals for the Federal Circuit has ruled on the challenge that several Chinese display makers filed against three of Samsung Display's OLED pixel arrangement patents. The court affirmed the three decisions that the US Patent Trial and Appeal Board (PTAB) issued in January 2025: Samsung's US Patent No. 11,594,578 survives in full, while most of the challenged claims in two older patents from the same family remain invalid. The appeal was brought by TCL CSOT's Wuhan unit, Tianma and Visionox, and Samsung Display filed a cross-appeal. The court rejected both sides' arguments, saying that the PTAB's decisions were not based on legal error and were supported by substantial evidence. The outcome for each patent: US 11,594,578: all 24 challenged claims remain valid. US 10,854,683: only dependent claim 2 remains valid. Ten claims (1, 4-10, 13 and 15) remain invalid as obvious. US 9,818,803: only dependent claim 5 remains valid. Seven claims (1-4 and 19-21) remain invalid as obvious. The three patents date back to 2012 and describe Samsung's Diamond Pixel layout, which Samsung introduced in the Galaxy S4 in 2013. In this layout, a small green subpixel sits at the center of a virtual square, with larger red and blue subpixels at its corners.",
+      "url": "https://www.oled-info.com/us-appeals-court-upholds-samsungs-key-oled-pixel-layout-patent-challenge-started-boe",
+      "source": "OLED-Info",
+      "published": "2026-12-10T16:00:03Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:0cb1b9247d3dc016",
+      "kind": "news",
+      "title": "Samsung's rollable smartphone takes shape in new patent filings, as reports point to a 2027 or 2028 launch",
+      "abstract": "Samsung Electronics has filed several new US patent applications that describe the mechanics of a smartphone with a rollable (slidable) OLED display, more evidence that the company is working on its first rollable phone. Samsung has not announced any rollable product, but a new report from Korea says that industry sources expect a launch in the first half of 2028, and that the phone could be unveiled as early as the second half of 2027. As we reported in June , Samsung Display is in discussions with Samsung Electronics' mobile (MX) business on the supply of rollable OLED panels for this phone. The three patent applications were published in October and November 2026. In all of them, the phone has two housings that slide against each other, and the flexible display is backed by a multi-bar structure (a row of thin support bars, a bit like a bicycle chain) that guides it around a curve and into the body when the phone is closed. The first patent, published on October 22, deals with a basic problem of rollable displays: where the panel wraps around a tight curve, it tries to spring back flat and pushes outwards, which can damage it or distort the image. Samsung's solution is to tilt the walls of the grooves that guide the support bars around the bend, so that the bars pull the display back inwards.",
+      "url": "https://www.oled-info.com/samsungs-rollable-smartphone-takes-shape-new-patent-filings-reports-point-2027",
+      "source": "OLED-Info",
+      "published": "2026-12-11T08:30:04Z",
+      "authors": [],
+      "score": 2
+    }
+  ],
+  "errors": [],
+  "plain": "显示行业日报 | 2026-12-11\n今日 11 篇论文 · 9 条新闻\n\n【论文日报】\n\n# 显示面板论文日报 2026-12-11\n\n- 检索机构关键词: 88 个 | 时间窗口: 2026-12-08 ~ 2026-12-11 | 新增论文: 11 篇\n- ⚠️ 检索失败批次 5 个(限流), 建议检查执行日志\n\n## 一般 [Advancing Infrared Optoelectronics via Surface Ligand Engineering: From Atomic Passivation to Controlled Defect Paradigms](https://doi.org/10.1002/admt.71542)\n- 作者: Chung Chi Yang, Tzu‐Yu Huang, Chien‐Cheng Li\n- 期刊: Advanced Materials Technologies | 发表: 2026-12-09\n- 技术分类: QLED/QD | 机构类别: \n- 摘要: Colloidal quantum dots (CQDs) have emerged as a versatile platform for infrared optoelectronics, offering broadly tunable bandgaps, solution processability, and compatibility with Complementary Metal‐Oxide‐Semiconductor (CMOS) processes. However, device performance remains constrained by the chemica…\n\n## 一般 [Broadband Low-Repetition-Rate Electro-Optic Combs in Thin-Film Lithium Niobate](https://doi.org/10.48550/arxiv.2612.14824)\n- 作者: Xiangzhi Xie, Zeyu Luo, Haochuan Li\n- 期刊: arXiv | 发表: 2026-12-09\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Optical frequency combs (OFCs) connect the frequency and time domains of light through evenly spaced and mutually coherent spectral lines, forming the cornerstone of modern spectro-temporal photonics. Established comb technologies predominantly operate at repetition rates either in the megahertz reg…\n\n## 一般 [Early glucose and subsequently detected creatinine rise in cardiac intensive care: two retrospective cohorts and external model assessment](https://doi.org/10.21203/rs.3.rs-11619119/v1)\n- 作者: Shuting Kong, Yibin Pan\n- 期刊: Research Square | 发表: 2026-12-10\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Background: Earlier cardiac studies of glucose and kidney outcomes largely examined selected diagnoses or derived glycemic measures. Whether a routine early glucose result precedes a later measured creatinine rise across cardiac intensive care unit (ICU) cohorts, and whether it improves risk predict…\n\n## 一般 [Fabrication of Hierarchically Structured Zinc Oxide/Polylactic Acid Antibacterial Membranes Using 3D Printing Integrated Electrospinning](https://doi.org/10.1002/app.71908)\n- 作者: Mohasena, Shahzaib Khan, Kulsoom Hanif Sahar\n- 期刊: Journal of Applied Polymer Science | 发表: 2026-12-10\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: In this study, zinc oxide (ZnO)‐integrated polylactic acid (PLA)‐based antibacterial composite membranes (ACMs) were successfully fabricated using a novel combination of three‐dimensional (3D) printing and electrospinning techniques. Hybrid precursor solutions were prepared by dispersing ZnO nanopar…\n\n## 一般 [KG-RSM: A Personalized Learning Resource Recommendation Model Integrating Knowledge Graphs and Deep Learning via Asymmetric Semantic Ripple Propagation](https://doi.org/10.3390/sym18122084)\n- 作者: Yang Zhou\n- 期刊: Symmetry | 发表: 2026-12-10\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Graph-based recommendation uses typed relations among learning resources, yet uniform neighborhood sampling can retain weakly related entities. KG-RSM integrates prioritized multi-hop ripple propagation, deep semantic matching (DSM), cross-compression and multilayer perceptron (MLP) prediction. Its …\n\n## 一般 [Lewis-Acidic Metal-Bromide Surface Engineering of InAs Colloidal Quantum Dots for Monolithic Infrared Image Sensors](https://doi.org/10.1021/acsenergylett.6c02970)\n- 作者: Young Kyun Choi, Dongmin Kim, Gyu Min Park\n- 期刊: ACS Energy Letters | 发表: 2026-12-10\n- 技术分类: QLED/QD | 机构类别: \n- 摘要: Heavy-metal-free indium arsenide (InAs) colloidal quantum dots (CQDs) have been investigated for use in infrared (IR) photodetectors (PDs); however, performance remains limited by inefficient modification of native surface chemistry. Strong coordination between native oleate ligands and surface indi…\n\n## 一般 [Oligoquinane Hydrocarbons Display Dual Fluorescence & Phosphorescence Anti-Kasha Emissions](https://doi.org/10.1038/s41467-026-79858-y)\n- 作者: Marcos Díaz‐Fernández, Chang Wang, Alicia Omist\n- 期刊: Nature Communications | 发表: 2026-12-10\n- 技术分类: 封装/模组 | 机构类别: \n- 摘要: Molecules containing oligoquinane structural motifs are prepared by connecting azulene units, resulting in a ladder-type structure of fused azulene oligomers also embedding sequences of oligofulvene units with cross-conjugated character. Furthermore, in the 2-position of the central azulene, one car…\n\n## 一般 [Scripts to reproduce the results in \"Heterogeneity of Neural Starting States of Language Learning in Neonates\" paper](https://doi.org/10.5281/zenodo.25033554)\n- 作者: Shaoqi Pan\n- 期刊: Zenodo (CERN European Organization for Nuclear Research) | 发表: 2026-12-10\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: This upload contains Python/Jupyter notebooks and supporting source data for reproducing Figures 2 and 3 and Supplementary Figures S1–S4 of the associated study on individual differences in infant auditory processing and language outcomes. Each figure is provided as a separate ZIP archive containing…\n\n## 一般 [TSECA-GAN: Two-Stage Edge-Color Attention GAN for SAR-to-Optical Translation Toward Cloud-Resilient Land-Cover Classification](https://doi.org/10.3390/rs18244270)\n- 作者: Qiangsheng Zong, Peng Jiang, Biao Wang\n- 期刊: Remote Sensing | 发表: 2026-12-10\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Cloud cover leaves persistent gaps in optical satellite observation, whereas synthetic aperture radar (SAR) is weather-independent yet hard to interpret directly. We propose TSECA-GAN, a two-stage edge-color attention GAN that translates SAR into a SAR-derived pseudo-optical representation for cloud…\n\n## 一般 [Ultrathin Flexible IGZO-TFT Platform Integrating Auxiliary-Transistor Bootstrap Amplification for Electrophysiological Monitoring](https://doi.org/10.1021/acsami.6c15841)\n- 作者: Boyi Xing, Shicheng Wang, Dong Li\n- 期刊: ACS Applied Materials & Interfaces | 发表: 2026-12-10\n- 技术分类: 氧化物TFT | 机构类别: \n- 摘要: Wearable electrophysiological monitoring during movement requires mechanically compliant electronics that amplify weak biopotential signals near the skin while managing common-mode interference and parasitic loading. Here, we report an ultrathin flexible indium−gallium−zinc oxide thin-film transisto…\n\n## 一般 [Exciton–plasmon coupling of chalcogenide quantum dots, halide perovskites, and transition-metal dichalcogenides with metal nanoparticles: fundamentals and applications](https://doi.org/10.1039/d6cs00539j)\n- 作者: Tianci Wang, Yabing Qi, Ch. Subrahmanyam\n- 期刊: Chemical Society Reviews | 发表: 2027-01-01\n- 技术分类: QLED/QD | 机构类别: \n- 摘要: Interactions between semiconductor and metal nanomaterials in an electromagnetic field highlight the coexistence of excitons and plasmons, making nanophotonics a field that extends beyond traditional space-time limits at the nanoscale. This review covers the fundamental theories and properties of ex…\n\n【行业新闻】\n\n显示行业日报 | 2026-12-11\n今日 11 篇论文 · 9 条新闻\n\n今日显示行业动态集中在MicroLED与OLED两大技术方向：MicroLED方面，Macroblock与BOE的LTPS microLED项目进入最后阶段，WG Tech展示了基于TGV玻璃基板的136英寸4K microLED显示屏；OLED方面，2026年OLED设备发布超过420款，Visionox的绿色pTSF OLED器件效率与寿命显著提升，三星OLED像素排布专利在美国上诉法院获得维持。此外，三星卷轴屏手机专利与Loewe OLED电视等终端产品信息也值得关注。\n\n行业新闻\n\n1. Macroblock预计2027年6月开始为BOE的microLED拼接显示屏量产驱动IC\n   MicroLED-Info · 2026-12-11\n   台湾LED显示驱动IC开发商Macroblock表示，其与BOE合作的LTPS microLED显示项目已进入最后阶段，样品正送往韩国，预计2027年6月开始量产爬坡。BOE的生产模式为17.3英寸LTPS玻璃基模块，像素间距0.9mm，可拼接成163英寸电视，张家港产能超过每月5000平方米，未来可扩至近10000平方米。\n   https://www.microled-info.com/macroblock-expects-start-ramping-driver-ic-production-boes-microled-tiled\n\n2. WG Tech展示基于TGV玻璃封装基板的136英寸4K microLED显示屏\n   MicroLED-Info · 2026-12-11\n   中国玻璃电路板制造商WG Tech（江西沃格光电）在天津举办的第三届中国国际MLED显示与CPO光互连产业会议上展示了一款136英寸4K microLED显示屏，称是首款基于玻璃通孔（TGV）基板的此类显示屏。该显示屏像素间距0.78mm，厚度25mm，由25个机柜（5x5布局）和200块LED板组成，搭载超过829万个MiP器件，亮度1000尼特，刷新率3840Hz，DCI-P3色域100%，对比度10000:1，功耗430W/m²。\n   https://www.microled-info.com/wg-tech-shows-136-inch-4k-microled-display-built-its-tgv-glass-packaging\n\n3. 2026年OLED设备盘点：超过420款新品，从苹果首款OLED笔记本到印刷OLED显示器\n   OLED-Info · 2026-12-11\n   OLED-Info统计显示，2026年1月至12月初共有超过420款OLED新设备发布，智能手机仍以196款新机加18款折叠机遥遥领先，智能手表54款、显示器53款、笔记本46款紧随其后。年度亮点包括苹果首款OLED笔记本和首款折叠设备、原生全高清720Hz显示器、TCL CSOT印刷OLED面板的首批消费产品以及首款无掩膜OLED显示产品。\n   https://www.oled-info.com/2026-oled-devices-over-420-launches-apples-first-oled-laptop-printed-oled\n\n4. Visionox最新绿色pTSF OLED器件效率提升31%、寿命延长57%\n   OLED-Info · 2026-12-11\n   Visionox在IDW'26会议上展示了与清华大学段炼教授团队及材料商EMT合作开发的绿色pTSF（磷光辅助TADF敏化荧光）OLED发光体技术，最佳器件达到接近BT.2020标准的深绿色坐标，效率比量产绿色磷光参考器件高31%，寿命长57%。该pTSF叠层可直接替换现有量产器件的发光层，通过磷光敏化剂收集激子并将能量转移至窄带荧光掺杂体，保持100%内量子效率。\n   https://www.oled-info.com/visionoxs-latest-green-ptsf-oled-devices-offer-31-higher-efficiency-and-57\n\n5. Loewe推出价格高昂的Atelier OLED电视，提供超过300种设计选项\n   FlatpanelsHD · 2026-12-10\n   Loewe发布了Atelier OLED电视，提供超过300种设计定制选项，定位高端市场。该产品采用非串联OLED面板，价格非常昂贵。\n   https://www.flatpanelshd.com/news.php?subaction=showfull&id=1796904245\n\n6. 可隆工业以2208亿韩元将电子材料业务出售给IMM PE\n   The Elec · 2026-12-11\n   可隆工业（Kolon Industries）召开董事会，批准将旗下电子材料业务及相关股权以2208亿韩元出售给IMM私募股权（IMM PE），交易预计明年上半年完成。出售范围包括干膜光刻胶（DFR）、外涂层（OC）、OLED封装材料的韩国业务等，但用于AI半导体的改性聚苯醚（mPPO）材料被排除在出售范围之外。\n   https://www.thelec.kr/news/articleView.html?idxno=66676\n\n7. 聚焦Aledia：microLED如何重塑光互连\n   MicroLED-Info · 2026-12-10\n   法国3D纳米线GaN-on-Si microLED开发商Aledia（2011年从CEA-Leti分拆）介绍了其进展：FlexiNOVA高压microLED平台已商业化，生产了单片RGB外延片，并与AUO合作开发microLED显示和光I/O解决方案。AI数据中心光互连已成为其三大目标市场之一，公司正在开发用于高带宽、低电流microLED阵列的µLink Datacom平台。\n   https://www.microled-info.com/spotlight-aledia-how-microleds-could-reshape-optical-interconnects\n\n8. 美国上诉法院维持三星关键OLED像素排布专利，BOE、CSOT、天马和维信诺发起的挑战未果\n   OLED-Info · 2026-12-10\n   美国联邦巡回上诉法院就多家中国显示厂商对三星显示三项OLED像素排布专利的挑战作出裁决，维持了PTAB于2025年1月作出的三项决定：三星US 11,594,578专利全部24项权利要求维持有效，而同一专利族中两项较旧专利的大部分被挑战权利要求仍无效。上诉由TCL CSOT武汉公司、天马和维信诺提起，三星显示亦提起交叉上诉，法院驳回了双方主张。\n   https://www.oled-info.com/us-appeals-court-upholds-samsungs-key-oled-pixel-layout-patent-challenge-started-boe\n\n9. 三星卷轴屏手机新专利成形，报道称2027或2028年发布\n   OLED-Info · 2026-12-11\n   三星电子提交了多项美国专利申请，描述了采用可卷曲（可滑动）OLED显示屏的智能手机机械结构，进一步表明其正在开发首款卷轴屏手机。韩国报道称行业消息人士预计该手机将于2028年上半年发布，最早可能在2027年下半年亮相；三星显示正与三星电子MX业务部门讨论供应可卷曲OLED面板。\n   https://www.oled-info.com/samsungs-rollable-smartphone-takes-shape-new-patent-filings-reports-point-2027\n"
+}
