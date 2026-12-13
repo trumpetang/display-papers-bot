@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T11:02:07Z",
+  "digest": {
+    "overview": "今日三条动态分别涉及MicroLED产能节奏、AR微显示光机小型化与OLED发光材料商用进展。整体看，microLED量产时间表继续后移，而面向AR的微显示与手机OLED材料升级仍在推进。",
+    "papers": [],
+    "news": [
+      {
+        "id": "url:4a094ed902c5d041",
+        "kind": "news",
+        "title_zh": "三安光电推迟湖北miniLED与microLED芯片生产计划",
+        "summary_zh": "三安光电原计划在湖北建设约17.8亿美元的miniLED和microLED生产基地，最初目标2021年3月投产，后因疫情等因素推迟至2026年，现又推迟至2028年6月。公司称推迟原因是宏观经济波动、市场低迷以及关键microLED工艺进展慢于预期，目前已投入该项目约10亿美元融资额的51%。",
+        "why": "microLED上游产能释放进一步后移，短期内将影响设备、材料与终端产品的量产节奏预期。",
+        "tags": [
+          "MicroLED",
+          "miniLED",
+          "产能",
+          "三安光电"
+        ]
+      },
+      {
+        "id": "url:1a025d23e6c0ee6a",
+        "kind": "news",
+        "title_zh": "雷鸟发布0.15cc全彩microLED光机，将首发于iO+ AI眼镜",
+        "summary_zh": "雷鸟公布第四代全彩光学系统Firefly 2.0，采用体积仅0.15cc的microLED光机，比上一代缩小近60%，同等性能下功耗降低36%。该光机通过X-cube棱镜合光三片单色microLED微显示，单屏面积较上代缩小31%，像素间距4微米（6350 PPI），峰值亮度700万尼特、60Hz刷新率、色彩均匀性超90%，将用于2027年春季发布的iO+ AI眼镜。",
+        "why": "全彩microLED光机进一步小型化，有利于AR眼镜减轻重量与降低功耗，推动微显示供应链向高PPI方向演进。",
+        "tags": [
+          "MicroLED",
+          "AR眼镜",
+          "光机",
+          "雷鸟"
+        ]
+      },
+      {
+        "id": "url:f758f494151b0385",
+        "kind": "news",
+        "title_zh": "天马天工OLED显示屏用户达1500万，PSF发光材料进入旗舰手机",
+        "summary_zh": "天马称截至2026年11月底，其高端天工智能手机OLED显示屏用户已突破1500万，较2026年8月底的1000万增加约500万，产品用于OPPO、荣耀、vivo和小米旗舰机。其最新两代OLED叠层均将绿色磷光敏化荧光（PSF）发光体与New Fluorescent Blue（NFB）结合，相关材料于2026年1月首次展示，现已用于商用手机。",
+        "why": "国产OLED材料方案进入旗舰机型商用，显示面板厂在发光材料层面的差异化竞争加剧。",
+        "tags": [
+          "OLED",
+          "PSF",
+          "天马",
+          "智能手机"
+        ]
+      }
+    ],
+    "trends": [
+      "microLED量产与产能建设节奏出现推迟",
+      "AR眼镜推动全彩microLED光机向更小体积、更高像素密度发展",
+      "OLED发光材料与叠层技术持续升级并进入旗舰手机商用"
+    ]
+  },
+  "items": [
+    {
+      "id": "url:4a094ed902c5d041",
+      "kind": "news",
+      "title": "San'an delays its plans to produce miniLED and microLED chips in Hubei",
+      "abstract": "In 2019 San'an Optoelectronics announced that it is planning to build a $1.78 billion miniLED and microLED production site in Hubei. The plans, originally, was to start production in March 2021. The construction was delayed , though, due to the Covid-19 pandemic, and a few years later San'an delayed its plans and aimed to start producing LEDs in Hubei in 2026. Today San'an announced that it is delaying the production of miniLED and microLED at the Hubei plant - to June 2028. San'an said that the decision to delay was due to macroeconomic volatility, sluggish markets and slower-than-expected progress in critical microLED processes. So far the company invested 51% of the around $1 billion it raised for the project, and as it \"aims to avoid premature capacity buildup amid market uncertainty\".",
+      "url": "https://www.microled-info.com/sanan-delays-its-plans-produce-miniled-and-microled-chips-hubei",
+      "source": "MicroLED-Info",
+      "published": "2026-12-13T09:00:06Z",
+      "authors": [],
+      "score": 9
+    },
+    {
+      "id": "url:1a025d23e6c0ee6a",
+      "kind": "news",
+      "title": "RayNeo unveils a 0.15 cc full-color microLED light engine, to debut in its upcoming iO+ AI glasses",
+      "abstract": "AR glasses developer RayNeo announced its fourth-generation full-color optical system, based on a new microLED light engine with a volume of only 0.15 cc. RayNeo says that the new engine, the Firefly 2.0, is nearly 60% smaller than its previous one and consumes 36% less power at the same performance, and that it is the world's smallest full-color microLED engine in mass production. It will debut in the RayNeo iO+ AI glasses, which are set to launch in the spring of 2027. The Firefly 2.0 combines the light from three monochrome microLED microdisplays (red, green and blue) using an X-cube prism. The new displays were customized for RayNeo, and each one is 31% smaller in area than in the previous generation, with a pixel pitch of 4 microns (6,350 PPI). RayNeo says that the engine reaches a peak output of 7 million nits, with a 60Hz refresh rate and a color uniformity of over 90%.",
+      "url": "https://www.microled-info.com/rayneo-unveils-015-cc-full-color-microled-light-engine-debut-its-upcoming-io-ai",
+      "source": "MicroLED-Info",
+      "published": "2026-12-13T07:11:00Z",
+      "authors": [],
+      "score": 8
+    },
+    {
+      "id": "url:f758f494151b0385",
+      "kind": "news",
+      "title": "Tianma's Tiangong OLED displays reach 15 million users, as its PSF emitter technology enters flagship smartphones",
+      "abstract": "Tianma says that its high-end Tiangong smartphone OLED displays passed 15 million users by the end of November 2026. Tianma launched the Tiangong brand in September 2025, and the displays are used in flagship phones from Oppo, Honor, vivo and Xiaomi. In late August 2026, Tianma reported over 10 million users, so it added around 5 million in about three months. Behind the brand name there is an interesting change in emitter technology. Tianma's two latest OLED stacks both combine green phosphor-sensitized fluorescence (PSF) emitters with what the company calls New Fluorescent Blue (NFB). Tianma first demonstrated these materials in January 2026, and they are now used in commercial smartphones.",
+      "url": "https://www.oled-info.com/tianmas-tiangong-oled-displays-reach-15-million-users-its-psf-emitter",
+      "source": "OLED-Info",
+      "published": "2026-12-13T06:59:00Z",
+      "authors": [],
+      "score": 3
+    }
+  ],
+  "errors": [],
+  "plain": "显示行业日报 | 2026-12-13\n今日 3 篇论文 · 3 条新闻\n\n【论文日报】\n\n# 显示面板论文日报 2026-12-13\n\n- 检索机构关键词: 88 个 | 时间窗口: 2026-12-10 ~ 2026-12-13 | 新增论文: 3 篇\n- ⚠️ 检索失败批次 2 个(限流), 建议检查执行日志\n\n## 一般 [Semi‐Insulating Buried Heterostructure With AlInAs Current‐Blocking Layers for Efficient High‐Power Lasers and Amplifiers](https://doi.org/10.1002/pssa.70604)\n- 作者: Cosimo Calò, Gustavo Afonso, Nicolas I. Vaissière\n- 期刊: physica status solidi (a) | 发表: 2026-12-11\n- 技术分类: 显示光学 | 机构类别: \n- 摘要: We report on the optimization of high‐mesa semi‐Insulating buried heterostructure (SIBH) technology through the development of wide‐bandgap AlInAs current‐blocking layers grown on the sides of dry‐etched ridge waveguides on InP. The low‐temperature epitaxial growth of AlInAs layers is systematically…\n\n## 一般 [Dual-polysaccharide functionalized mesoporous silica nanoparticles encapsulating hypoxia-responsive engineered probiotic for targeted colitis prophylaxis](https://doi.org/10.1186/s12951-026-05375-1)\n- 作者: Xiao Jiang, Shengnan Shao, Weike Shaoyong\n- 期刊: Journal of Nanobiotechnology | 发表: 2026-12-12\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Oral microecological therapeutics hold great potential for alleviating inflammatory bowel disease (IBD) by remodeling the gut microbiota and restoring intestinal homeostasis. However, their clinical translation remains challenging because the probiotics are susceptible to harsh gastrointestinal cond…\n\n## 一般 [IDH1 promotes repair-associated microglia formation via α-KG/KDM4C/H3K9me3 axis after ischemic stroke](https://doi.org/10.1186/s12974-026-04170-x)\n- 作者: 李志方, Xiaozhao Liu, Bihan Liu\n- 期刊: Journal of Neuroinflammation | 发表: 2026-12-12\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Ischemic stroke triggers a complex neuroinflammatory cascade, yet the intrinsic mechanisms that drive microglia toward a repair-associated state remain poorly understood. By leveraging single-nucleus RNA-sequencing of the ischemic hemisphere, we charted the post-stroke cellular landscape and identif…\n\n【行业新闻】\n\n显示行业日报 | 2026-12-13\n今日 3 篇论文 · 3 条新闻\n\n今日三条动态分别涉及MicroLED产能节奏、AR微显示光机小型化与OLED发光材料商用进展。整体看，microLED量产时间表继续后移，而面向AR的微显示与手机OLED材料升级仍在推进。\n\n行业新闻\n\n1. 三安光电推迟湖北miniLED与microLED芯片生产计划\n   MicroLED-Info · 2026-12-13\n   三安光电原计划在湖北建设约17.8亿美元的miniLED和microLED生产基地，最初目标2021年3月投产，后因疫情等因素推迟至2026年，现又推迟至2028年6月。公司称推迟原因是宏观经济波动、市场低迷以及关键microLED工艺进展慢于预期，目前已投入该项目约10亿美元融资额的51%。\n   https://www.microled-info.com/sanan-delays-its-plans-produce-miniled-and-microled-chips-hubei\n\n2. 雷鸟发布0.15cc全彩microLED光机，将首发于iO+ AI眼镜\n   MicroLED-Info · 2026-12-13\n   雷鸟公布第四代全彩光学系统Firefly 2.0，采用体积仅0.15cc的microLED光机，比上一代缩小近60%，同等性能下功耗降低36%。该光机通过X-cube棱镜合光三片单色microLED微显示，单屏面积较上代缩小31%，像素间距4微米（6350 PPI），峰值亮度700万尼特、60Hz刷新率、色彩均匀性超90%，将用于2027年春季发布的iO+ AI眼镜。\n   https://www.microled-info.com/rayneo-unveils-015-cc-full-color-microled-light-engine-debut-its-upcoming-io-ai\n\n3. 天马天工OLED显示屏用户达1500万，PSF发光材料进入旗舰手机\n   OLED-Info · 2026-12-13\n   天马称截至2026年11月底，其高端天工智能手机OLED显示屏用户已突破1500万，较2026年8月底的1000万增加约500万，产品用于OPPO、荣耀、vivo和小米旗舰机。其最新两代OLED叠层均将绿色磷光敏化荧光（PSF）发光体与New Fluorescent Blue（NFB）结合，相关材料于2026年1月首次展示，现已用于商用手机。\n   https://www.oled-info.com/tianmas-tiangong-oled-displays-reach-15-million-users-its-psf-emitter\n"
+}
