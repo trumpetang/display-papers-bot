@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T11:44:01Z",
+  "digest": {
+    "overview": "今日新闻聚焦OLED材料与终端应用：Noctiluca的OLED材料获中国OLEDoS厂商首单并进入试产，LG Display将展示人形机器人用“Real Face Display”并获CES 2027创新奖。同时，LG Display显示器用OLED最大客户由LG电子变为华硕，客户多元化推动出货量预计翻倍。",
+    "papers": [],
+    "news": [
+      {
+        "id": "url:5aebb56e6ad7877c",
+        "kind": "news",
+        "title_zh": "Noctiluca的NCEIL-4 OLED材料将在中国OLED微显示器制造商进入试产",
+        "summary_zh": "波兰OLED材料开发商Noctiluca获得其NCEIL-4材料的首个订单，客户为中国OLED微显示器（OLEDoS）制造商，将用于VR和AR设备的试产。客户同时订购了与NCEIL-4配套的电子传输层材料NCETL-01，Noctiluca称其材料使客户器件寿命较参考叠层提高一倍以上。",
+        "why": "OLEDoS材料进入试产阶段，有望推动VR/AR微显示器件寿命提升与供应链本土化。",
+        "tags": [
+          "OLED材料",
+          "OLEDoS",
+          "VR/AR",
+          "试产"
+        ]
+      },
+      {
+        "id": "url:56434c7b13b087a3",
+        "kind": "news",
+        "title_zh": "LG Display将在CES展示“机器人脸”显示器",
+        "summary_zh": "LG Display宣布将在CES 2027首次公开用于人形机器人的“Real Face Display”，该产品可表现表情与视线，并获得CES 2027机器人领域创新奖。该显示器应用于人形机器人面部，旨在突破现有机器人用曲面屏在表情和信息表达上的局限。",
+        "why": "面向人形机器人的专用显示方案拓展了显示面板的新应用场景，可能带动机器人产业链对显示模组的需求。",
+        "tags": [
+          "LG Display",
+          "人形机器人",
+          "CES",
+          "显示应用"
+        ]
+      },
+      {
+        "id": "url:f82526c396970535",
+        "kind": "news",
+        "title_zh": "OLED-Info新上线：OLED音频简报，几分钟了解最新OLED新闻",
+        "summary_zh": "OLED-Info网站新增OLED Audio Brief音频简报，每周一和周四早晨更新，免费版约两分钟且无需登录，Pro订阅版覆盖更多内容、时长可达约五分钟。用户可在侧边栏OLED-Info Pro框中找到播放器。",
+        "why": "该服务为OLED行业信息获取提供音频化渠道，提升新闻触达效率，对产业链信息传播方式有补充作用。",
+        "tags": [
+          "OLED-Info",
+          "音频简报",
+          "行业资讯"
+        ]
+      },
+      {
+        "id": "url:7f05ccaba3a1e895",
+        "kind": "news",
+        "title_zh": "LGD显示器最大客户由LG电子变为华硕",
+        "summary_zh": "LG Display显示器用OLED最大客户由LG电子变为台湾华硕，今年华硕占比约37%，LG电子约30%，去年分别为43%和44%。随着台湾和中国大陆显示器厂商扩大OLED产品线，LG Display对关联公司的依赖降低，今年显示器用OLED出货量预计接近去年的两倍。",
+        "why": "客户结构多元化降低了对单一关联客户的依赖，出货量增长预期利好OLED显示器面板供应链。",
+        "tags": [
+          "LG Display",
+          "OLED显示器",
+          "客户结构",
+          "出货量"
+        ]
+      }
+    ],
+    "trends": [
+      "OLED材料与器件向VR/AR微显示等新应用延伸",
+      "显示面板厂商拓展人形机器人等新兴终端应用场景",
+      "OLED显示器客户结构多元化，出货量预期增长"
+    ]
+  },
+  "items": [
+    {
+      "id": "url:5aebb56e6ad7877c",
+      "kind": "news",
+      "title": "Noctiluca's NCEIL-4 OLED material to enter pilot production at a Chinese OLED microdisplay maker",
+      "abstract": "Poland-based OLED material developer Noctiluca received its first-ever order for its NCEIL-4 material that is meant for the production of displays, and not only for testing. The order comes from a China-based maker of OLED microdisplays (OLEDoS), which will use the material in a pilot production run of displays for VR and AR devices. NCEIL-4 is an electron injection layer (EIL) material, used in the thin layer that helps electrons move from the cathode into the OLED stack. The customer also ordered NCETL-01, a new electron transport layer (ETL) material that Noctiluca designed to work together with NCEIL-4 in OLED microdisplays. Noctiluca says that its materials more than doubled the lifetime of the customer's devices, compared to the customer's own reference stack.",
+      "url": "https://www.oled-info.com/noctilucas-nceil-4-oled-material-enter-pilot-production-chinese-oled",
+      "source": "OLED-Info",
+      "published": "2026-12-13T14:59:47Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:56434c7b13b087a3",
+      "kind": "news",
+      "title": "LG디스플레이, CES서 '로봇 얼굴' 디스플레이 공개",
+      "abstract": "LG디스플레이가 사람 얼굴처럼 표정과 시선을 표현할 수 있는 휴머노이드 로봇용 디스플레이를 내놓는다. LG디스플레이는 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 휴머노이드용 '리얼 페이스 디스플레이'를 처음 공개한다고 13일 밝혔다. 이 제품은 CES 2027 로보틱스 부문 혁신상을 받았다.리얼 페이스 디스플레이는 휴머노이드의 얼굴 부분에 적용하는 디스플레이 솔루션이다. 기존 로봇용 디스플레이는 단순한 곡면 화면을 이용해 얼굴 표정이나 정보를 표현하는 데 한계가 있었다.LG디스플레이는 별도 장치를 추가하거나 로봇 구",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66749",
+      "source": "The Elec",
+      "published": "2026-12-14T14:14:20Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:f82526c396970535",
+      "kind": "news",
+      "title": "New on OLED-Info: the OLED Audio Brief, the latest OLED news in a few minutes",
+      "abstract": "You can now listen to the OLED news on our website. The OLED Audio Brief is a short spoken summary of our latest stories, with a new edition every Monday and Thursday morning. You will find the player in the OLED-Info Pro box in the sidebar. The free version takes about two minutes and is open to everyone, with no need to sign in. OLED-Info Pro subscribers get the full edition, which covers more stories and runs up to about five minutes. If you are a subscriber, just log in and press play.",
+      "url": "https://www.oled-info.com/new-oled-info-oled-audio-brief-latest-oled-news-few-minutes",
+      "source": "OLED-Info",
+      "published": "2026-12-14T08:37:45Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:7f05ccaba3a1e895",
+      "kind": "news",
+      "title": "LGD, 모니터 최대 고객사 LG전자서 에이수스로",
+      "abstract": "LG디스플레이의 모니터용 유기발광다이오드(OLED) 최대 고객사가 LG전자에서 대만 에이수스(ASUS)로 바뀐 것으로 파악됐다. 대만과 중국 모니터 제조사들이 OLED 제품군을 확대하면서 계열사 의존도가 낮아지고 있다. 고객 다변화에 힘입어 올해 모니터용 OLED 출하량은 지난해의 두 배 가까운 수준으로 늘어날 전망이다.14일 업계에 따르면 올해 LG디스플레이의 모니터용 OLED 출하량에서 에이수스가 차지하는 비중은 약 37%로 추산된다. LG전자는 30% 수준이다. 지난해 LG전자와 에이수스의 비중은 각각 44%, 43%였다. 1",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66771",
+      "source": "The Elec",
+      "published": "2026-12-14T14:20:12Z",
+      "authors": [],
+      "score": 2
+    }
+  ],
+  "errors": [],
+  "plain": "显示行业日报 | 2026-12-14\n今日 10 篇论文 · 4 条新闻\n\n【论文日报】\n\n# 显示面板论文日报 2026-12-14\n\n- 检索机构关键词: 88 个 | 时间窗口: 2026-12-11 ~ 2026-12-14 | 新增论文: 10 篇\n\n## 一般 [A Scoping Review of Research Involving Chinese Stepfamilies (2000–2025): Current Knowledge, Critical Gaps, and Future Directions](https://doi.org/10.1080/28375300.2026.2770428)\n- 作者: Yushan Zhao, Todd M. Jensen, Caleb W Yuan\n- 期刊: Family Transitions | 发表: 2026-12-11\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: The divorce and remarriage rates in China have increased, and consequently, a growing number of Chinese individuals are living in diverse family structures, including stepfamilies. Understanding individuals’ experiences in Chinese stepfamilies can help guide family educators, practitioners, and poli…\n\n## 一般 PolySplat: Workload-Regime-Aware Rasterization for 3D Gaussian Splatting\n- 作者: Longzan Luo, Bin Cui, Xupeng Miao\n- 期刊: arXiv | 发表: 2026-12-11\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Rasterization dictates the interactive budget of 3D Gaussian Splatting (3DGS). However, the comparative speed of modern CUDA rasterizers is typically evaluated on a narrow canonical benchmark, masking severe regime-dependent performance reversals. This limited scope hides three critical kernel-level…\n\n## 一般 Self-similar quantum behavior in zigzag-edged graphene Sierpinski gaskets\n- 作者: Xiaotian Yang, Qi Yao, Weiqing Zhou\n- 期刊: arXiv | 发表: 2026-12-11\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: In this work, we construct graphene Sierpinski gasket (G-SG) fractals with zigzag-edged pores using a bottom-up self-similar iteration scheme. Within a tight-binding framework, we investigate the electronic structure, quantum transport, and plasmonic response of the quantum electron gas in G-SG. Our…\n\n## 一般 [Electro-Optic Modulation in an Indium Tin Oxide-Integrated Silicon Nitride Photonic Platform](https://doi.org/10.1021/acsphotonics.6c01917)\n- 作者: Min Cheol Kang, Minsik Kong, Soobin An\n- 期刊: ACS Photonics | 发表: 2026-12-12\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Silicon nitride (SiN) photonics is a low-loss platform for telecommunications, sensing, and optical phased arrays, but its insulating nature makes electro-optic phase modulation challenging. Indium tin oxide (ITO) is attractive for this purpose because its near-infrared optical constants can be tune…\n\n## 一般 [Motivation for physical activity in adults receiving care from a federally qualified health center: a mixed methods-grounded theory study](https://doi.org/10.1186/s12875-026-03649-z)\n- 作者: Ashley R. Turner, Heather Coats, Paul F. Cook\n- 期刊: BMC Family Practice | 发表: 2026-12-12\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Background Physical activity is vital to maintaining and improving physical and mental health. Despite its numerous benefits, a large percentage of adults remain inactive. Adults from lower-income populations have higher rates of chronic disease and poorer health outcomes than more affluent adults, …\n\n## 一般 [Baseline Transcriptomic Profiling Identifies Predictive Biomarkers of Azathioprine Response in Moderate-to-Severe Atopic Dermatitis](https://doi.org/10.1007/s13555-026-02016-1)\n- 作者: Chung-Han Chen, Chii‐Shyan Wang, Ko‐Jen Li\n- 期刊: Dermatology and Therapy | 发表: 2026-12-13\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Azathioprine (AZA) is an established, cost-effective systemic immunosuppressant for moderate-to-severe atopic dermatitis (AD), but therapeutic efficacy displays marked interindividual variability. Robust molecular biomarkers that predict clinical responsiveness prior to treatment initiation are lack…\n\n## 一般 [Dual-depth-plane augmented reality 3D display using integral imaging and holographic combiner](https://doi.org/10.1016/j.optlastec.2026.117444)\n- 作者: Pin‐Hui Li, Xue-Rui Wen, Lin-Bo Zhang\n- 期刊: Optics & Laser Technology | 发表: 2026-12-13\n- 技术分类: 显示光学 | 机构类别: \n\n## 一般 [Simultaneous degradation of transmembrane and intracellular checkpoint proteins potentiates cancer immunotherapy](https://doi.org/10.1038/s41467-026-80382-2)\n- 作者: Lei Cao, Qian‐Fang Meng, Yuanwei Pan\n- 期刊: Nature Communications | 发表: 2026-12-13\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Immune checkpoint blockade treatment has revolutionized cancer therapy, yet response rates and durability remain limited by primary and acquired resistance. A major contributing factor is the recycling of intracellular checkpoint proteins to plasma membranes, which rapidly restores immunosuppressive…\n\n## 一般 [Sporting Cultures in Comparative Diffusion: Athletic Identity Configurations Among Mexican and United States Athletes in a Fireball Extreme Challenge™](https://doi.org/10.1177/01937235261513604)\n- 作者: Pablo Tadeo Ríos-Gallardo, Pedro Jaime Gotoo-Vázquez, Samantha Medina\n- 期刊: Journal of Sport and Social Issues | 发表: 2026-12-13\n- 技术分类: 封装/模组 | 机构类别: \n- 摘要: Coeducational team sports (disciplines in which male and female athletes compete simultaneously by sex assigned at birth, while remaining open to athletes of any gender identity) constitute a structurally rare and sociologically underexamined class of sporting forms. Drawing on glocalization theory …\n\n## 一般 Impact of Device Position within the Silicon Active Area on Self-Heating and Thermal Coupling in FD-SOI Transistors\n- 作者: Nika Sahebghalam, Martin Vanbrabant, L Lucci\n- 期刊: Digital Access to Libraries (Université catholique de Louvain (UCL), l'Université de Namur (UNamur) and the Université Saint-Louis (USL-B)) | 发表: 2026-12-25\n- 技术分类: 封装/模组 | 机构类别: \n- 摘要: This work investigates self-heating (SH) and thermal coupling (TC) in fully depleted silicon-on-insulator (FD-SOI) transistors, focusing on their location within the silicon active area (SAA). The gate resistance thermometry technique [1] is used to extract thermal resistance, and the resulting temp…\n\n【行业新闻】\n\n显示行业日报 | 2026-12-14\n今日 10 篇论文 · 4 条新闻\n\n今日新闻聚焦OLED材料与终端应用：Noctiluca的OLED材料获中国OLEDoS厂商首单并进入试产，LG Display将展示人形机器人用“Real Face Display”并获CES 2027创新奖。同时，LG Display显示器用OLED最大客户由LG电子变为华硕，客户多元化推动出货量预计翻倍。\n\n行业新闻\n\n1. Noctiluca的NCEIL-4 OLED材料将在中国OLED微显示器制造商进入试产\n   OLED-Info · 2026-12-13\n   波兰OLED材料开发商Noctiluca获得其NCEIL-4材料的首个订单，客户为中国OLED微显示器（OLEDoS）制造商，将用于VR和AR设备的试产。客户同时订购了与NCEIL-4配套的电子传输层材料NCETL-01，Noctiluca称其材料使客户器件寿命较参考叠层提高一倍以上。\n   https://www.oled-info.com/noctilucas-nceil-4-oled-material-enter-pilot-production-chinese-oled\n\n2. LG Display将在CES展示“机器人脸”显示器\n   The Elec · 2026-12-14\n   LG Display宣布将在CES 2027首次公开用于人形机器人的“Real Face Display”，该产品可表现表情与视线，并获得CES 2027机器人领域创新奖。该显示器应用于人形机器人面部，旨在突破现有机器人用曲面屏在表情和信息表达上的局限。\n   https://www.thelec.kr/news/articleView.html?idxno=66749\n\n3. OLED-Info新上线：OLED音频简报，几分钟了解最新OLED新闻\n   OLED-Info · 2026-12-14\n   OLED-Info网站新增OLED Audio Brief音频简报，每周一和周四早晨更新，免费版约两分钟且无需登录，Pro订阅版覆盖更多内容、时长可达约五分钟。用户可在侧边栏OLED-Info Pro框中找到播放器。\n   https://www.oled-info.com/new-oled-info-oled-audio-brief-latest-oled-news-few-minutes\n\n4. LGD显示器最大客户由LG电子变为华硕\n   The Elec · 2026-12-14\n   LG Display显示器用OLED最大客户由LG电子变为台湾华硕，今年华硕占比约37%，LG电子约30%，去年分别为43%和44%。随着台湾和中国大陆显示器厂商扩大OLED产品线，LG Display对关联公司的依赖降低，今年显示器用OLED出货量预计接近去年的两倍。\n   https://www.thelec.kr/news/articleView.html?idxno=66771\n"
+}
