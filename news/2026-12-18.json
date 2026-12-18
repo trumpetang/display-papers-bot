@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T03:21:58Z",
+  "digest": {
+    "overview": "今日条目集中在OLED与MicroLED的材料、器件效率及终端应用进展。多条新闻涉及OLED材料与封装结构优化，以及MicroLED在红光效率和深紫外通信上的技术突破。终端方面，AI眼镜光学模组与高亮度OLED游戏显示器成为CES 2027的展示重点。",
+    "papers": [],
+    "news": [
+      {
+        "id": "url:f66511ef0b9ad573",
+        "kind": "news",
+        "title_zh": "Lumens Bios与Soft-EPi目标2027年实现红光InGaN microLED 30% EQE，模拟显示可达24%",
+        "summary_zh": "韩国Lumens Bios及其子公司Soft-EPi表示已开发出可将红光InGaN microLED外量子效率（EQE）提升至20%以上的外延与芯片设计技术。该公司基于自身模拟显示EQE最高可达24%，但未公布实际器件的测量结果。新设计结合了优化的外延生长工艺、分布式布拉格反射镜（DBR）和侧壁钝化，计划2027年在小尺寸芯片上演示并目标EQE达30%。",
+        "why": "若该技术路线得到实测验证，将有助于推动单片全彩microLED的商业化，降低对红光转移方案的依赖。",
+        "tags": [
+          "MicroLED",
+          "红光InGaN",
+          "外量子效率",
+          "外延工艺"
+        ]
+      },
+      {
+        "id": "url:9763e7498c3bf44a",
+        "kind": "news",
+        "title_zh": "NICT演示2.1 Gbps深紫外microLED无线链路，发射端无需外部光学元件",
+        "summary_zh": "日本国立信息通信技术研究所（NICT）的研究人员演示了使用深紫外（DUV）microLED作为发射器的2.1 Gbps光无线链路，发射端未使用透镜或其他外部光学元件。研究人员在LED出光表面直接刻蚀了菲涅尔波带片，将发射角从117°收窄至14°，并将光输出功率从3.8 mW提升至7.8 mW。",
+        "why": "该方案表明microLED在光通信领域具备集成化潜力，可能拓展microLED在无线数据传输场景的应用。",
+        "tags": [
+          "MicroLED",
+          "深紫外",
+          "光无线通信",
+          "菲涅尔波带片"
+        ]
+      },
+      {
+        "id": "url:6408373d06aaf775",
+        "kind": "news",
+        "title_zh": "LetinAR将在CES 2027展示3.5 mm厚AI眼镜光学模组，采用OLED微显示器",
+        "summary_zh": "韩国AR光学开发商LetinAR宣布将在CES 2027展示其面向AI眼镜的新光学模组Letinus，该模组采用OLED微显示器通过仅3.5 mm厚的聚合物透镜向双眼提供全彩图像。模组每眼重8克，设计用于整机重量50克以下的眼镜，视场角25度，图像亮度最高500 nits，透镜透过率90%。",
+        "why": "超薄全彩光学模组有助于降低AI眼镜的重量与厚度，可能推动OLED微显示器在消费级AR设备中的渗透。",
+        "tags": [
+          "OLED微显示器",
+          "AI眼镜",
+          "AR光学",
+          "CES 2027"
+        ]
+      },
+      {
+        "id": "url:1979aa40792bd0d4",
+        "kind": "news",
+        "title_zh": "P&H Tech将于2027年向新面板厂商供应OLED覆盖层材料，预计营收翻倍",
+        "summary_zh": "韩国OLED材料厂商P&H Tech表示将于2027年开始向一家未具名的新OLED面板厂商供应高折射率覆盖层（CPL）材料。该公司预计供应放量后营收将大致翻倍，此前已连续三年下滑。为准备新供应，公司正在龙仁总部增设升华提纯产线，总投资约450万美元，大部分用于研发与分析设备。",
+        "why": "CPL材料供应格局可能随新客户导入而变化，高折射率覆盖层作为提升OLED出光效率的关键材料，其需求有望随面板产能扩张而增长。",
+        "tags": [
+          "OLED材料",
+          "覆盖层",
+          "供应链",
+          "P&H Tech"
+        ]
+      },
+      {
+        "id": "url:ae3350e33583ebf7",
+        "kind": "news",
+        "title_zh": "爆料：三星2027年OLED电视产品线新增7系列、哑光8系列",
+        "summary_zh": "摘要信息有限，请见原文。",
+        "why": "摘要信息有限，请见原文。",
+        "tags": [
+          "OLED电视",
+          "三星",
+          "产品线"
+        ]
+      },
+      {
+        "id": "url:da63bc351327107c",
+        "kind": "news",
+        "title_zh": "Material Science牵头630万美元韩国项目，与LG Display共同开发下一代蓝光OLED发光材料",
+        "summary_zh": "韩国OLED材料厂商Material Science被选为政府支持项目的牵头方，将开发下一代蓝光OLED发光材料，韩国政府将提供约630万美元支持。项目目标是降低韩国OLED面板厂商对进口蓝光发光材料的依赖，并为新材料商业化量产做准备，Material Science将与LG Display及多所韩国大学共同开发新材料与OLED器件。",
+        "why": "该项目聚焦蓝光OLED材料国产化，若取得进展可能缓解韩国面板厂商对进口蓝光材料的依赖，并影响蓝光材料供应链格局。",
+        "tags": [
+          "蓝光OLED",
+          "发光材料",
+          "LG Display",
+          "国产化"
+        ]
+      },
+      {
+        "id": "url:bdfce159ee7fb373",
+        "kind": "news",
+        "title_zh": "LG将在CES 2027发布最亮45英寸5K2K OLED游戏显示器，采用1,700 nit串联WOLED面板",
+        "summary_zh": "LG电子将在CES 2027发布第三代45英寸5K2K OLED游戏显示器UltraGear evo GX9（45GX950C），采用峰值亮度最高1,700 nits的串联WOLED面板。LG称这是迄今最亮的GX9显示器，较采用1,300 nit WOLED面板的第一代45英寸GX9提升30%。",
+        "why": "串联WOLED面板向更大尺寸游戏显示器扩展，可能推动高亮度OLED在高端显示器市场的渗透。",
+        "tags": [
+          "WOLED",
+          "串联结构",
+          "游戏显示器",
+          "CES 2027"
+        ]
+      },
+      {
+        "id": "url:0177b95dccb42fab",
+        "kind": "news",
+        "title_zh": "维信诺开发新型OLED封装结构，显示功耗降低近7%",
+        "summary_zh": "维信诺研究人员开发了一种新型薄膜封装（TFE）结构，可使更多光线从OLED显示器中射出。在全彩器件中，与标准封装相比，新结构在相同亮度下将白色图像的功耗降低了6.8%。该结构使用柔性OLED生产中已有的PE-CVD和喷墨打印设备制造，通过在叠层中加入低折射率薄层来减少界面反射造成的光损失。",
+        "why": "该封装结构在不改变现有产线设备的前提下降低功耗，可能为柔性OLED面板的能效优化提供可量产的工艺路径。",
+        "tags": [
+          "OLED封装",
+          "薄膜封装",
+          "功耗",
+          "维信诺"
+        ]
+      }
+    ],
+    "trends": [
+      "OLED材料与器件结构优化成为多条新闻的共同主题，包括覆盖层材料、蓝光发光材料和薄膜封装结构。",
+      "MicroLED技术进展集中在效率提升与新型应用，涉及红光InGaN外量子效率和深紫外光无线通信。",
+      "CES 2027成为多家厂商展示终端产品的节点，涵盖AI眼镜光学模组和高亮度OLED游戏显示器。"
+    ]
+  },
+  "items": [
+    {
+      "id": "url:f66511ef0b9ad573",
+      "kind": "news",
+      "title": "Lumens Bios and Soft-EPi target 30% EQE for red InGaN microLEDs in 2027, after simulations show up to 24%",
+      "abstract": "Korea-based Lumens Bios and its subsidiary Soft-EPi say that they have developed epitaxy and chip design technologies that can bring the external quantum efficiency (EQE) of red InGaN microLEDs to over 20%. The figure is based on the company's own simulations, which show an EQE of up to 24%. Lumens Bios did not publish measured results from actual devices. The new design combines an optimized epitaxial growth process with a distributed Bragg reflector (DBR) and sidewall passivation. In 2027 Lumens Bios plans to demonstrate the technology in small chips, and it is targeting an EQE of 30%. Its long-term goal is to commercialize monolithic full-color microLEDs, in which the red, green and blue emitters are all made from InGaN on a single wafer.",
+      "url": "https://www.microled-info.com/lumens-bios-and-soft-epi-target-30-eqe-red-ingan-microleds-2027-after",
+      "source": "MicroLED-Info",
+      "published": "2026-12-17T11:55:39Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:9763e7498c3bf44a",
+      "kind": "news",
+      "title": "NICT demonstrates a 2.1 Gbps deep-UV microLED wireless link, without any external optics at the transmitter",
+      "abstract": "Researchers from Japan's National Institute of Information and Communications Technology (NICT) have demonstrated a 2.1 Gbps optical wireless link that uses a deep-ultraviolet (DUV) microLED as its transmitter, without any lenses or other external optics on the transmitter side. The researchers say that this is the first time that an optics-free DUV microLED transmitter has passed 1 Gbps. The researchers etched a Fresnel zone plate, a pattern of fine concentric rings that works as a flat lens, directly into the surface through which the light exits the LED. This narrowed the emission angle from 117° to 14°, and also doubled the optical output power, from 3.8 mW to 7.8 mW. As more light reaches the receiver, the peak signal-to-noise ratio increased from about 10 dB to 35 dB, and the data rate was about 4.5 times higher than that of an identical microLED with a flat surface (469 Mbps).",
+      "url": "https://www.microled-info.com/nict-demonstrates-21-gbps-deep-uv-microled-wireless-link-without-any-external",
+      "source": "MicroLED-Info",
+      "published": "2026-12-17T11:35:12Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:6408373d06aaf775",
+      "kind": "news",
+      "title": "LetinAR to demonstrate 3.5 mm thick AI glasses optics with OLED microdisplays at CES 2027",
+      "abstract": "Korea-based AR optics developer LetinAR announced that it will demonstrate Letinus, its new optical module for AI glasses, at CES 2027. The module uses OLED microdisplays to deliver full-color images to both eyes, through polymer lenses that are only 3.5 mm thick. LetinAR says that these are the world's thinnest and lightest binocular full-color optics for AI glasses. The module weighs 8 grams per eye, and is designed for complete glasses that weigh 50 grams or less. It has a 25-degree field of view and an image brightness of up to 500 nits, and the lenses have a transmittance of 90%. LetinAR did not disclose the supplier of the OLED microdisplays used in Letinus. The company's FrontiAR modules, which offer a wider field of view (36 or 45 degrees) but use thicker lenses (6 to 7.5 mm), are based on Sony's OLED microdisplays.",
+      "url": "https://www.oled-info.com/letinar-demonstrate-35-mm-thick-ai-glasses-optics-oled-microdisplays-ces-2027",
+      "source": "OLED-Info",
+      "published": "2026-12-17T09:00:04Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:1979aa40792bd0d4",
+      "kind": "news",
+      "title": "P&H Tech to supply its OLED capping layer material to a new panel maker in 2027, expects its revenues to double",
+      "abstract": "Korea-based OLED material maker P&H Tech says that it will start supplying its high-refractive-index capping layer (CPL) material to a new OLED panel maker in 2027. P&H Tech did not name the customer. The company expects its revenues to roughly double once this supply ramps up, after three years of decline. The capping layer is deposited on top of the OLED's cathode, and improves the device's efficiency by helping more light to exit the display. High-refractive-index CPL is P&H Tech's main product, used in smartphones, smartwatches and automotive displays. To prepare for the new supply, the company is adding a sublimation purification line at its headquarters in Yongin. It will invest around $4.5 million in total, most of it in research and analysis equipment.",
+      "url": "https://www.oled-info.com/ph-tech-supply-its-oled-capping-layer-material-new-panel-maker-2027-expects-its",
+      "source": "OLED-Info",
+      "published": "2026-12-17T04:00:03Z",
+      "authors": [],
+      "score": 4
+    },
+    {
+      "id": "url:ae3350e33583ebf7",
+      "kind": "news",
+      "title": "Leak: Samsung's 2027 OLED TV lineup brings new 7-series, matte 8-series",
+      "abstract": "New OLED panels, too?",
+      "url": "https://www.flatpanelshd.com/news.php?subaction=showfull&id=1797501503",
+      "source": "FlatpanelsHD",
+      "published": "2026-12-17T10:30:00Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:da63bc351327107c",
+      "kind": "news",
+      "title": "Material Science to lead a $6.3 million Korean project to develop next-generation blue OLED emitters, with LG Display",
+      "abstract": "Korea-based OLED material maker Material Science has been selected to lead a government-backed project to develop next-generation blue OLED emitter materials . The Korean government will support the project with about $6.3 million. The goal is to reduce the reliance of Korea's OLED panel makers on imported blue emitters, and to prepare the new materials for commercial production. Material Science will develop the new materials and OLED devices together with LG Display and several Korean universities. LG Display takes part as the intended customer for the materials, and it is also a shareholder in Material Science, with a 7.9% stake. A second part of the project includes Chemtros and two other Korean companies, which will work on deuterium raw materials, catalysts and production processes.",
+      "url": "https://www.oled-info.com/material-science-lead-63-million-korean-project-develop-next-generation-blue",
+      "source": "OLED-Info",
+      "published": "2026-12-17T11:55:31Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:bdfce159ee7fb373",
+      "kind": "news",
+      "title": "LG to unveil its brightest 45-inch 5K2K OLED gaming monitor at CES 2027, with a 1,700-nit tandem WOLED panel",
+      "abstract": "LG Electronics will unveil its third-generation 45-inch 5K2K OLED gaming monitor, the UltraGear evo GX9 (45GX950C), at CES 2027. The new monitor uses a tandem WOLED panel that reaches a peak brightness of up to 1,700 nits, which LG says makes it the brightest GX9 monitor to date. This is a 30% increase over the first-generation 45-inch GX9, which uses a 1,300-nit WOLED panel that LG Display started producing in 2025 . LG's earlier 45-inch 5K2K monitors, including the 2026 model (45GX950B), are based on WOLED panels with micro lens arrays (MLA). LG already adopted tandem WOLED in its smaller 39-inch 5K2K monitor in 2026.",
+      "url": "https://www.oled-info.com/lg-unveil-its-brightest-45-inch-5k2k-oled-gaming-monitor-ces-2027-1700-nit",
+      "source": "OLED-Info",
+      "published": "2026-12-17T11:35:23Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:0177b95dccb42fab",
+      "kind": "news",
+      "title": "Visionox develops a new OLED encapsulation structure that cuts display power consumption by almost 7%",
+      "abstract": "Researchers from Visionox developed a new thin-film encapsulation (TFE) structure that lets more light exit the OLED display. In a full-color device, the new structure reduced the power consumption of a white image by 6.8% at the same brightness, compared to a standard encapsulation. Visionox's structure is made with the PE-CVD and inkjet printing equipment already used to produce flexible OLEDs. The encapsulation protects the OLED materials from moisture and oxygen, and is usually made from two inorganic layers with an inkjet-printed polymer layer between them. The problem is that these layers have different refractive indices, so some of the light is reflected back at the interfaces and gets trapped inside the device. Visionox's researchers added thin layers with a low refractive index to the stack. When such a layer is thin enough (less than a quarter of the light's wavelength), light that would otherwise be reflected can pass through it, an effect known as optical tunneling.",
+      "url": "https://www.oled-info.com/visionox-develops-new-oled-encapsulation-structure-cuts-display-power",
+      "source": "OLED-Info",
+      "published": "2026-12-17T08:00:03Z",
+      "authors": [],
+      "score": 3
+    }
+  ],
+  "errors": [],
+  "plain": "显示行业日报 | 2026-12-18\n今日 33 篇论文 · 8 条新闻\n\n【论文日报】\n\n# 显示面板论文日报 2026-12-18\n\n- 检索机构关键词: 88 个 | 时间窗口: 2026-12-15 ~ 2026-12-18 | 新增论文: 33 篇\n\n## 一般 Generalized Difference-in-Differences: Honest DiD on Two Axes, and Its Regularization Counterpart\n- 作者: Keunkwan Ryu\n- 期刊: arXiv | 发表: 2026-12-15\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Difference-in-differences rests on parallel trends, which the data cannot confirm. Honest DiD relaxes the assumption rather than imposing it exactly: it allows parallel trends to fail by up to a bounded multiple of the pre-treatment deviation the design displays, and reports the largest multiple tha…\n\n## 一般 [Increased Gendered Appearance in Toddler Girls with Autism Spectrum Disorder via Video Coding](https://doi.org/10.1007/s10508-026-03615-x)\n- 作者: Sylvie Goldman, Lida Ehteshami, Molly Martin\n- 期刊: Archives of Sexual Behavior | 发表: 2026-12-15\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [The Case for Machine Cognition](https://doi.org/10.48550/arxiv.2612.25135)\n- 作者: Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz\n- 期刊: arXiv | 发表: 2026-12-15\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with …\n\n## 一般 [Topologically twisted index for ABJM theory at finite $N$](https://doi.org/10.48550/arxiv.2612.24878)\n- 作者: Federico Faedo, Kimyeong Lee, Jun Nian\n- 期刊: arXiv | 发表: 2026-12-15\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: We study the topologically twisted index of three-dimensional ABJM theory at finite rank and Chern-Simons level $k=1$. The construction builds on the Bethe Ansatz formulation of the index and is carried out using two alternative methods, both relying on algebraic geometry techniques. The first appro…\n\n## 一般 [Unified Relational Graph Learning for Molecular Representation under Property Cliffs](https://doi.org/10.1109/tpami.2026.3762926)\n- 作者: Yaqing Wang, Yingjie Tan, Hansi Yang\n- 期刊: IEEE Transactions on Pattern Analysis and Machine Intelligence | 发表: 2026-12-15\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Molecular representation learning typically relies on a smoothness bias, assuming that structurally similar molecules exhibit similar properties and should be embedded nearby. This assumption is frequently violated by property cliffs, where matched molecular pairs differ by minor structural edits ye…\n\n## 一般 [Vertically integrated ceramic-packaged lithium-ion thin-film battery for on-chip integration with control and display modules](https://doi.org/10.1016/j.jpowsour.2026.242259)\n- 作者: Meng Meng, Renli Fu, Weinuo Mu\n- 期刊: Journal of Power Sources | 发表: 2026-12-15\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [ncgl-data: data for Molecule-to-Film Discovery of Hosts for n-Type Charge-Generation Layers in Tandem OLEDs](https://doi.org/10.5281/zenodo.25243133)\n- 作者: Jaehoon Kim, Jaesun Kim, J.H. You\n- 期刊: Zenodo (CERN European Organization for Nuclear Research) | 发表: 2026-12-15\n- 技术分类: OLED | 机构类别: \n- 摘要: Data accompanying \"Molecule-to-Film Discovery of Hosts for n-Type Charge-Generation Layers in Tandem OLEDs\". 1_pool: rule-generated phenanthroline-derived pool and k-means sampling of the initial 5,000 molecules2_dft_dataset: DFT labels (IE, EA, reorganization energy, Li gap-state level) of the 6,60…\n\n## 一般 [A broadband dual-polarized ME dipole array antenna with enhanced isolation and wide-angle beam scanning for 6G IBFD-MIMO applications](https://doi.org/10.1038/s41598-026-81125-5)\n- 作者: Jun-Hyeon Kang, MyeongJun Kang, Junmo Choi\n- 期刊: Scientific Reports | 发表: 2026-12-16\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: In-band full-duplex (IBFD)-based 6G communication systems require antennas capable of supporting high isolation, wide bandwidth, and adaptive spatial coverage in the upper mid-band spectrum. However, simultaneously achieving high isolation, wide bandwidth, and wide-angle beam-scanning capability rem…\n\n## 一般 [Baseline neuronal phenotypes are associated with donor-specific responses to cariprazine, a partial dopamine D3/D2 receptor agonist, in neurons derived from patients with Huntington's disease](https://doi.org/10.64898/2026.12.14.774080)\n- 作者: Anna Anoir Abbas, Idris János Jimoh, Iván Fejes\n- 期刊: bioRxiv (Cold Spring Harbor Laboratory) | 发表: 2026-12-16\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Huntington's disease (HD) is a progressive neurodegenerative disorder with limited therapeutic options. Cariprazine (CAR), a dopamine D3/D2 receptor partial agonist, has shown promising symptomatic effects in small off-label studies in HD; however, its cellular effects in HD and the extent of interi…\n\n## 一般 Comet: Growing Full-Body Motion from Egocentric Observations\n- 作者: Chaitanya Patel, Mathis Petrovich, Davis Rempe\n- 期刊: arXiv | 发表: 2026-12-16\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, but the wearer's hands and body are observed only intermittently. Image-based detections introduce additional uncertainty, as errors like jitter can propagate into the reconstructe…\n\n## 一般 [Convergent Neuromodulatory Signalling Through the α3 Na+/K+-ATPase Stabilises Motor Network Activity](https://doi.org/10.64898/2026.12.14.773881)\n- 作者: Struan J. Nisbet, Michael Haverstock, Matthew James Broadhead\n- 期刊: bioRxiv (Cold Spring Harbor Laboratory) | 发表: 2026-12-16\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Motor networks of the spinal cord are sensitive to neuromodulatory inputs which can fine tune and adapt motor output. Neuromodulators act via a range of membrane proteins, typically receptors and ion channels, to alter neuronal properties and firing. However, it is less clear if these neuromodulator…\n\n## 一般 [Coordination-regulated 5p states of indium single-atom catalysts for bifunctional oxygen electrocatalysis in lithium–oxygen batteries: A first-principles study](https://doi.org/10.1016/j.est.2026.126241)\n- 作者: Yasi Liu, Mingwei Wu, Dingran Duan\n- 期刊: Journal of Energy Storage | 发表: 2026-12-16\n- 技术分类: 封装/模组 | 机构类别: \n\n## 一般 [DGER: a 4K@96 fps video super-resolution accelerator using a lightweight network and booth-8 optimized multipliers](https://doi.org/10.1007/s00530-026-02815-8)\n- 作者: Songjun Jiang, Ziyang Hu, Dihu Chen\n- 期刊: Multimedia Systems | 发表: 2026-12-16\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Delineating cellular niches and pancreatic β-cell maturation by expanded knock-in targeting in zebrafish](https://doi.org/10.1093/genetics/iyag366)\n- 作者: Jiarui Mi, Yan Wang, Agnese Kocere\n- 期刊: Genetics | 发表: 2026-12-16\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Zebrafish have significant plasticity and regenerative capacity of insulin-producing β-cells, and to fully explore these features precise gene-editing approaches are needed. Here, we modified our knock-in strategy to generate zebrafish lines, with dual cell labelling and lineage tracing functions, t…\n\n## 一般 [Engineered extracellular vesicles as nanoscale controllers enhance the cellular immunity of IL-15-armored CLDN18.2 CAR-T cells](https://doi.org/10.3389/fbioe.2026.2017029)\n- 作者: Zhanping Li, Jinghua Zhu, Ke Si\n- 期刊: Frontiers in Bioengineering and Biotechnology | 发表: 2026-12-16\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Introduction Chimeric antigen receptor T (CAR-T) cell therapy has shown remarkable efficacy in hematologic malignancies, however, its effectiveness against solid tumors remains limited by the immunosuppressive tumor microenvironment (TME). Methods To address this challenge, we developed an engineere…\n\n## 一般 [Enhanced mode purity of circularly polarized OAM beams of holographic metasurfaces by sinusoidal azimuthal amplitude envelope modulation](https://doi.org/10.1088/1361-6463/aecf9b)\n- 作者: Rong Shu, Jia‐Lin Li, Lei Xia\n- 期刊: Journal of Physics D Applied Physics | 发表: 2026-12-16\n- 技术分类: 显示光学 | 机构类别: \n- 摘要: Orbital angular momentum (OAM) multiplexing exploits the orthogonality of spatial modes to transmit multiple signals simultaneously. High mode purity at the transmitting antenna is therefore critical to suppress inter-channel interference. In the design of a holographic metasurface, deviations of th…\n\n## 一般 [FOS binding sites shape evolution of human activity-dependent gene programs](https://doi.org/10.1038/s41586-026-11432-4)\n- 作者: Ava C. Carter, Gabriel T. Koreman, Jillian E Petrocelli\n- 期刊: Nature | 发表: 2026-12-16\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Understanding the molecular underpinnings of human brain evolution is critical to explaining how remarkable cognitive and social capabilities evolved in humans. Compared to other primates, humans have evolved a heightened ability to learn during an extended postnatal developmental period 1 . During …\n\n## 一般 [High-power continuous-wave room temperature 3.8 μm quantum cascade lasers with single-facet optical emission exceeding 1.8 W](https://doi.org/10.1016/j.optlastec.2026.117455)\n- 作者: Chao Wang, Guo Yuan, Yang Cheng\n- 期刊: Optics & Laser Technology | 发表: 2026-12-16\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Human Perceptions of Empathy Displayed by Large Language Models: A Scoping Review](https://doi.org/10.1080/10447318.2026.2768672)\n- 作者: Taohui Li, Tongquan Zhou, Yao Zhang\n- 期刊: International Journal of Human-Computer Interaction | 发表: 2026-12-16\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Empathy is increasingly attributed to large language models (LLMs), yet how it has been studied and perceived remains unclear. This scoping review synthesized 125 studies published between January 2023 and February 2026, examining conceptualizations, methods, and human perceptions of LLM-displayed e…\n\n## 一般 [Learning-based optimization of multiplexed volume-grating recording angles for color-uniform waveguide-based AR glasses](https://doi.org/10.1364/oe.618186)\n- 作者: Zih Fan Chen, Yuan-Yen Liang, Chi Sun\n- 期刊: Optics Express | 发表: 2026-12-16\n- 技术分类: 显示光学 | 机构类别: \n- 摘要: This study presents a gradient-descent learning-assisted framework for optimizing recording angles of multiple volume reflective gratings in a waveguide incorporating volume holographic optical elements (VHOEs) as combiners for developing full-color augmented-reality (AR) displays. By integrating co…\n\n## 一般 [Lignin‐Programmed Surface Engineering of Aramid Nanofibers for Efficient Photo‐Thermal Conversion and Tactile Recognition](https://doi.org/10.1002/adfm.80318)\n- 作者: Zhihao Duan, Yibo Zhang, Zhiwei Xu\n- 期刊: Advanced Functional Materials | 发表: 2026-12-16\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Surface functionalization of super tough and stable aramid nanofibers (ANFs) is highly demand in areas of wearable intelligent device and energy management, but hard to achieve due to their intrinsic surface inertness. Herein, we propose a lignin‐programmed surface engineering strategy to achieve st…\n\n## 一般 [ML-IAM v1.0: emulating Integrated Assessment Models with Machine Learning](https://doi.org/10.5194/gmd-19-11999-2026)\n- 作者: Yen Shin, Changyoon Lee, Eunsu Kim\n- 期刊: Geoscientific model development | 发表: 2026-12-16\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Integrated Assessment Models (IAMs) are the standard tools for projecting emissions and energy systems under diverse socioeconomic and technological scenarios. However, their computational intensity limits accessibility and application scope. We present ML-IAM v1.0, to our knowledge the first superv…\n\n## 一般 Molecule-to-film discovery of hosts for n-type charge-generation layers in tandem OLEDs\n- 作者: Jaehoon Kim, Jaesun Kim, J.H. You\n- 期刊: arXiv | 发表: 2026-12-16\n- 技术分类: OLED | 机构类别: \n- 摘要: Tandem organic light-emitting diodes (OLEDs) achieve higher luminance at a given current density by stacking emitting units in series and linking them via charge generation junctions. The n-type charge-generation layer (n-CGL) injects electrons into one unit, and the p-type charge-generation layer (…\n\n## 一般 [Narrative, shaping, and relief: a sociology of the body study of the pain experience of terminally ill cancer patients](https://doi.org/10.3389/fpubh.2026.2018384)\n- 作者: Jing Wang, Yunting Zhao\n- 期刊: Frontiers in Public Health | 发表: 2026-12-16\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Introduction Pain is the most common and distressing symptom among terminally ill cancer patients. Much existing scholarship reduces pain to a physiological sign to be controlled via pharmaceutical adjustment, while the lived experience of pain and its underlying social mechanisms remain understudie…\n\n## 一般 [Narrow SWIR Emission From InAs/InP/ZnS Quantum Dots Synthesized With In(I) Halide](https://doi.org/10.1002/adom.72182)\n- 作者: Oleksandra Yeromina, Siddhant Basel, Majed Ibrahim\n- 期刊: Advanced Optical Materials | 发表: 2026-12-16\n- 技术分类: QLED/QD | 机构类别: \n- 摘要: InAs quantum dots (QDs) have emerged as promising near and short‐wave infrared emitters for various applications in optoelectronics and biological imaging. To achieve narrow and intense photoluminescence, the precise engineering of their core/shell structure is required and interfacial oxidation, oc…\n\n## 一般 [Patients with severe Alzheimer's disease display immediate cognitive gains and depressive symptom reduction following surgical lymphatic-venous anastomoses](https://doi.org/10.1177/13872877261515380)\n- 作者: Xinyu Gong, Renpeng Fang, Hongrui Lu\n- 期刊: Journal of Alzheimer s Disease | 发表: 2026-12-16\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Background Effective treatment options for Alzheimer's disease (AD) remain limited. Lymphatic-venous anastomosis (LVA) is a surgical approach aiming at cerebral waste clearance enhancement. Initial reports have hinted at a possible immediate effect of this surgical intervention. Objective This singl…\n\n## 一般 [Se Alloying-Induced Enhancement of Hole Transport and Photovoltaic Performance in PbS Quantum Dot Solar Cells](https://doi.org/10.1007/s11814-026-00921-x)\n- 作者: Kyungil Ko, Hong Gu Kang, Yongwoo Jeon\n- 期刊: Korean Journal of Chemical Engineering | 发表: 2026-12-16\n- 技术分类: QLED/QD | 机构类别: \n\n## 一般 [Stoichiometric responses and homeostasis of invasive versus native species along the Henan section of the South-to-North water diversion project](https://doi.org/10.3389/fpls.2026.1997573)\n- 作者: Mingjie Yu, Mengnan Yi, Lu Tian\n- 期刊: Frontiers in Plant Science | 发表: 2026-12-16\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Plant invasions can profoundly alter carbon (C), nitrogen (N), and phosphorus (P) cycling in recipient ecosystems, yet whether invaders and co-occurring natives differ in organ-specific stoichiometry and stoichiometric homeostasis remains poorly resolved. Here, we investigated the invasive Erigeron …\n\n## 一般 [Strain-controlled localization and stabilization of solitons in square waveguide arrays](https://doi.org/10.1364/ol.622454)\n- 作者: Pengcheng Liu, Qingyun Zhao, Yang Lingzhen\n- 期刊: Optics Letters | 发表: 2026-12-16\n- 技术分类: 显示光学 | 机构类别: \n- 摘要: We study strain-controlled localization of unstaggered and staggered modes in square waveguide arrays. We find that increasing strain narrows the linear spectrum and enhances the localization of both types of linear modes. With focusing Kerr nonlinearity, we obtain soliton families that bifurcate fr…\n\n## 一般 [To live by yourself or connected with your neighbors: regulatory mechanisms underlying wound-induced regeneration in plants](https://doi.org/10.1093/plphys/kiag923)\n- 作者: Momoko Ikeuchi, Eri Odaira, Yuki Doll\n- 期刊: PLANT PHYSIOLOGY | 发表: 2026-12-16\n- 技术分类: 封装/模组 | 机构类别: \n- 摘要: Plants display distinct regenerative responses upon tissue injury, depending on the developmental contexts and environmental conditions. Upon local amputation of the root or shoot apical meristems, the remaining portion of the proliferative tissues reconstruct the functional meristems. When non-meri…\n\n## 一般 [Water‐Mediated Halide‐Selective Coupling in Zeolite‐Confined Lead Halide Quantum Dots With Narrow Emission Bandwidths](https://doi.org/10.1002/adfm.80291)\n- 作者: Joon Young Kim, Kyu In Shim, Tae‐Yong An\n- 期刊: Advanced Functional Materials | 发表: 2026-12-16\n- 技术分类: QLED/QD | 机构类别: \n- 摘要: All‐inorganic cesium lead halide nanocrystals offer narrow, color‐tunable emission, but their moisture sensitivity limits practical applications. Encapsulation within microporous zeolites improves stability, yet the identity of the confined species and the origin of their hydration‐induced luminesce…\n\n## 一般 [Design and synthesis of α-bromo-2-chlorophenylacetic acid-based thiosemicarbazones as tyrosinase inhibitors with antimelanogenic activity: integrated kinetic, cellular, 3D-QSAR, molecular docking, MD, and ADMET studies](https://doi.org/10.1039/d6ra08993c)\n- 作者: Hammad Khan, Usama Raza, Ajmal Khan\n- 期刊: RSC Advances | 发表: 2027-01-01\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Tyrosinase is a copper-containing oxidase that catalyzes the rate-limiting steps of melanogenesis and remains a promising target for treating hyperpigmentation disease. Herein, we synthesized α-bromo-2-chlorophenylacetic acid-derived thiosemicarbazones (1d-18d) in good yields (79-87%). In vitro eval…\n\n## 一般 [Nanozyme-enhanced colorimetric sensing platform for the rapid detection of heavy metal ions in water](https://doi.org/10.1039/d6ra11025h)\n- 作者: Muhammad Sher, Saman Munir, Arooj Fatima\n- 期刊: RSC Advances | 发表: 2027-01-01\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: The toxicity of the heavy metal ions that contaminate water makes it necessary to detect them on-site as quickly as possible. In this study, a colorimetric platform based on a nanozyme is developed for the sensitive detection and preliminary screening of environmentally important metal ions such as …\n\n【行业新闻】\n\n显示行业日报 | 2026-12-18\n今日 33 篇论文 · 8 条新闻\n\n今日条目集中在OLED与MicroLED的材料、器件效率及终端应用进展。多条新闻涉及OLED材料与封装结构优化，以及MicroLED在红光效率和深紫外通信上的技术突破。终端方面，AI眼镜光学模组与高亮度OLED游戏显示器成为CES 2027的展示重点。\n\n行业新闻\n\n1. Lumens Bios与Soft-EPi目标2027年实现红光InGaN microLED 30% EQE，模拟显示可达24%\n   MicroLED-Info · 2026-12-17\n   韩国Lumens Bios及其子公司Soft-EPi表示已开发出可将红光InGaN microLED外量子效率（EQE）提升至20%以上的外延与芯片设计技术。该公司基于自身模拟显示EQE最高可达24%，但未公布实际器件的测量结果。新设计结合了优化的外延生长工艺、分布式布拉格反射镜（DBR）和侧壁钝化，计划2027年在小尺寸芯片上演示并目标EQE达30%。\n   https://www.microled-info.com/lumens-bios-and-soft-epi-target-30-eqe-red-ingan-microleds-2027-after\n\n2. NICT演示2.1 Gbps深紫外microLED无线链路，发射端无需外部光学元件\n   MicroLED-Info · 2026-12-17\n   日本国立信息通信技术研究所（NICT）的研究人员演示了使用深紫外（DUV）microLED作为发射器的2.1 Gbps光无线链路，发射端未使用透镜或其他外部光学元件。研究人员在LED出光表面直接刻蚀了菲涅尔波带片，将发射角从117°收窄至14°，并将光输出功率从3.8 mW提升至7.8 mW。\n   https://www.microled-info.com/nict-demonstrates-21-gbps-deep-uv-microled-wireless-link-without-any-external\n\n3. LetinAR将在CES 2027展示3.5 mm厚AI眼镜光学模组，采用OLED微显示器\n   OLED-Info · 2026-12-17\n   韩国AR光学开发商LetinAR宣布将在CES 2027展示其面向AI眼镜的新光学模组Letinus，该模组采用OLED微显示器通过仅3.5 mm厚的聚合物透镜向双眼提供全彩图像。模组每眼重8克，设计用于整机重量50克以下的眼镜，视场角25度，图像亮度最高500 nits，透镜透过率90%。\n   https://www.oled-info.com/letinar-demonstrate-35-mm-thick-ai-glasses-optics-oled-microdisplays-ces-2027\n\n4. P&H Tech将于2027年向新面板厂商供应OLED覆盖层材料，预计营收翻倍\n   OLED-Info · 2026-12-17\n   韩国OLED材料厂商P&H Tech表示将于2027年开始向一家未具名的新OLED面板厂商供应高折射率覆盖层（CPL）材料。该公司预计供应放量后营收将大致翻倍，此前已连续三年下滑。为准备新供应，公司正在龙仁总部增设升华提纯产线，总投资约450万美元，大部分用于研发与分析设备。\n   https://www.oled-info.com/ph-tech-supply-its-oled-capping-layer-material-new-panel-maker-2027-expects-its\n\n5. 爆料：三星2027年OLED电视产品线新增7系列、哑光8系列\n   FlatpanelsHD · 2026-12-17\n   摘要信息有限，请见原文。\n   https://www.flatpanelshd.com/news.php?subaction=showfull&id=1797501503\n\n6. Material Science牵头630万美元韩国项目，与LG Display共同开发下一代蓝光OLED发光材料\n   OLED-Info · 2026-12-17\n   韩国OLED材料厂商Material Science被选为政府支持项目的牵头方，将开发下一代蓝光OLED发光材料，韩国政府将提供约630万美元支持。项目目标是降低韩国OLED面板厂商对进口蓝光发光材料的依赖，并为新材料商业化量产做准备，Material Science将与LG Display及多所韩国大学共同开发新材料与OLED器件。\n   https://www.oled-info.com/material-science-lead-63-million-korean-project-develop-next-generation-blue\n\n7. LG将在CES 2027发布最亮45英寸5K2K OLED游戏显示器，采用1,700 nit串联WOLED面板\n   OLED-Info · 2026-12-17\n   LG电子将在CES 2027发布第三代45英寸5K2K OLED游戏显示器UltraGear evo GX9（45GX950C），采用峰值亮度最高1,700 nits的串联WOLED面板。LG称这是迄今最亮的GX9显示器，较采用1,300 nit WOLED面板的第一代45英寸GX9提升30%。\n   https://www.oled-info.com/lg-unveil-its-brightest-45-inch-5k2k-oled-gaming-monitor-ces-2027-1700-nit\n\n8. 维信诺开发新型OLED封装结构，显示功耗降低近7%\n   OLED-Info · 2026-12-17\n   维信诺研究人员开发了一种新型薄膜封装（TFE）结构，可使更多光线从OLED显示器中射出。在全彩器件中，与标准封装相比，新结构在相同亮度下将白色图像的功耗降低了6.8%。该结构使用柔性OLED生产中已有的PE-CVD和喷墨打印设备制造，通过在叠层中加入低折射率薄层来减少界面反射造成的光损失。\n   https://www.oled-info.com/visionox-develops-new-oled-encapsulation-structure-cuts-display-power\n"
+}
