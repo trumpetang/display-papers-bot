@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T03:18:23Z",
+  "digest": {
+    "overview": "今日仅有一条新闻：三星显示 QD-OLED 通过 UL Solutions 的“Quantum Chroma”色彩性能验证，TV 用面板色彩体积达基准的 120%，显示器用面板超过 110%。该验证覆盖色彩亮度、色彩体积、色彩一致性和色彩均匀度四项指标。",
+    "papers": [],
+    "news": [
+      {
+        "id": "url:c2a2b268bc34411d",
+        "kind": "news",
+        "title_zh": "三星 QD-OLED 通过美国 UL 色彩性能验证",
+        "summary_zh": "三星显示的 QD-OLED 通过了全球认证机构 UL Solutions 的色彩性能验证，TV 用面板色彩体积达基准的 120%，显示器用面板超过 110%。该验证的“Quantum Chroma”项目涵盖色彩亮度、色彩体积、色彩一致性和色彩均匀度四项指标，三星显示称 TV 与显示器用 QD-OLED 均满足全部标准。",
+        "why": "QD-OLED 获得第三方色彩性能认证，有助于强化其在高端 TV 与显示器面板市场的差异化卖点。",
+        "tags": [
+          "QD-OLED",
+          "色彩性能",
+          "第三方认证",
+          "三星显示"
+        ]
+      }
+    ],
+    "trends": [
+      "QD-OLED 色彩性能成为关注重点",
+      "第三方认证机构参与显示面板性能验证",
+      "TV 与显示器面板并行推进 QD-OLED 应用"
+    ]
+  },
+  "items": [
+    {
+      "id": "url:c2a2b268bc34411d",
+      "kind": "news",
+      "title": "삼성 QD-OLED, 美 UL 컬러 성능 검증 통과",
+      "abstract": "삼성디스플레이의 퀀텀닷 유기발광다이오드(QD-OLED)가 글로벌 인증기관 UL 솔루션즈의 컬러 성능 검증을 통과했다. TV용 패널은 기준 대비 120%, 모니터용 패널은 110% 이상의 컬러 볼륨을 기록했다.삼성디스플레이는 21일 TV, 모니터용 QD-OLED가 UL 솔루션즈의 '퀀텀 크로마' 검증에서 4개 평가 항목의 기준을 모두 충족했다고 밝혔다. 평가 항목은 컬러 휘도, 컬러 볼륨, 색 일관성, 색 균일도다.컬러 볼륨은 디스플레이가 다양한 밝기에서 표현할 수 있는 색상의 범위를 뜻한다. 이번 평가에서는 디지털 영화 색 영역 표",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67103",
+      "source": "The Elec",
+      "published": "2026-12-21T09:41:21Z",
+      "authors": [],
+      "score": 8
+    }
+  ],
+  "errors": [],
+  "plain": "显示行业日报 | 2026-12-21\n今日 10 篇论文 · 1 条新闻\n\n【论文日报】\n\n# 显示面板论文日报 2026-12-21\n\n- 检索机构关键词: 88 个 | 时间窗口: 2026-12-18 ~ 2026-12-21 | 新增论文: 10 篇\n\n## 一般 [Electrochemical‐Kinetics‐Regulated CoNi‐LDH With H‐Vacancy Related Local Environments for Coupled H + and NH 4 + Storage](https://doi.org/10.1002/smll.77270)\n- 作者: Yuran Gao, Xiangyu Chen, Gaofei Xiao\n- 期刊: Small | 发表: 2026-12-18\n- 技术分类: 封装/模组 | 机构类别: \n- 摘要: Aqueous ammonium-ion batteries (AIBs) have emerged as promising energy-storage systems, yet reversible NH4 + storage in layered electrode materials remains limited by sluggish solid-state kinetics and insufficient understanding of the coupled ion storage and structural evolution processes. Herein, a…\n\n## 一般 [Four decades of river morphological evolution in the Pearl River Basin: Persistent stability revealed by long-term satellite observations](https://doi.org/10.1016/j.rsase.2026.102400)\n- 作者: Z.L. Yang, Rongjian Lin, Zikang Li\n- 期刊: Remote Sensing Applications: Society and Environment | 发表: 2026-12-18\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Microwave pyrolysis of sewage sludge: Directional enhancement mechanism for promoting aromatization and carbon defect formation](https://doi.org/10.1016/j.jaap.2026.108346)\n- 作者: Lei Ren, Fang Liu, Yirou Zhou\n- 期刊: Journal of Analytical and Applied Pyrolysis | 发表: 2026-12-18\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Moment-to-moment expression of a neural signature of deceased-related attention predicts grief trajectories one year later in suicide bereavement](https://doi.org/10.1016/j.psychres.2026.117718)\n- 作者: Chichi Chang, Christina A. Michel, J. John Mann\n- 期刊: Psychiatry Research | 发表: 2026-12-18\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Untargeted plasma metabolomic profiling of cognitive impairment in an elderly Latino community-based cohort](https://doi.org/10.64898/2026.12.17.26370803)\n- 作者: Lisa Blackmer‐Raynolds, Yu Yu, Yufan Gong\n- 期刊: medRxiv | 发表: 2026-12-18\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: INTRODUCTION: Latino Americans have a 1.5-fold increased risk of developing dementia compared to non-Hispanic Whites, making them one of the most at-risk demographic groups within the United States. However, they remain underrepresented in dementia research, limiting our ability to identify potentia…\n\n## 一般 [Analysis and calibration method for large viewing angle in light field display](https://doi.org/10.1016/j.optlastec.2026.117497)\n- 作者: Yi-Hang Li, Yi‐Jian Liu, Pin‐Hui Li\n- 期刊: Optics & Laser Technology | 发表: 2026-12-19\n- 技术分类: 显示光学 | 机构类别: \n\n## 一般 [Manufacturable Two‐Dimensional Photonic Crystal Enabled by Nano‐Injection Molding for Highly Sensitive Biosensing](https://doi.org/10.1002/smll.77083)\n- 作者: C. F. Hsieh, Devesh Barshilia, Hsun-Yuan Li\n- 期刊: Small | 发表: 2026-12-19\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Photonic crystals (PhCs) that use artificial nanostructures to manipulate light offer significant advantages in optical sensing, super‐resolution imaging, and biochemical analysis. However, PhC‐based sensors typically require expensive and complex fabrication techniques, hindering their practical ap…\n\n## 一般 [Synergistic absorption and non-radiative energy transfer: A modular strategy for high-performance green polymer dyes in pixel fabrication](https://doi.org/10.1016/j.dyepig.2026.114455)\n- 作者: Bo Yu, Xiuxiu Qiao, Mengmeng Li\n- 期刊: Dyes and Pigments | 发表: 2026-12-19\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Valorization of agricultural date palm waste in PVC functional composites for modern building applications: Physicochemical, mechanical, and thermal degradation profiling](https://doi.org/10.1016/j.indcrop.2026.125029)\n- 作者: Abbes Ouaar, Maroua Chettah, Hamida Boussehel\n- 期刊: Industrial Crops and Products | 发表: 2026-12-19\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: The valorization of abundant agricultural waste into functional bio-based building materials is a critical pathway toward sustainable civil engineering and green construction. This study investigates the potential of raw date palm fibers (DPF) as functional bio-fillers in a polyvinyl chloride (PVC) …\n\n## 一般 [Annuloselectivity in Cascade Borylation for Synthesis of 1,4-BN-Doped Polycyclic Aromatic Hydrocarbons and Their Photochemical Property Prediction: DFT Study](https://doi.org/10.1021/acs.joc.6c02390)\n- 作者: Xinyue Qi, Hanqing Ma, Xinyao Li\n- 期刊: The Journal of Organic Chemistry | 发表: 2026-12-21\n- 技术分类: OLED | 机构类别: \n- 摘要: 1,4-BN-doped polycyclic aromatic hydrocarbons (PAHs) are promising narrowband emitters for organic light-emitting diodes (OLEDs), while the mechanism of their cascade borylation and the origin of their annuloselectivity remain unclear. Herein, our DFT calculation studies demonstrate three pathways a…\n\n【行业新闻】\n\n显示行业日报 | 2026-12-21\n今日 10 篇论文 · 1 条新闻\n\n今日仅有一条新闻：三星显示 QD-OLED 通过 UL Solutions 的“Quantum Chroma”色彩性能验证，TV 用面板色彩体积达基准的 120%，显示器用面板超过 110%。该验证覆盖色彩亮度、色彩体积、色彩一致性和色彩均匀度四项指标。\n\n行业新闻\n\n1. 三星 QD-OLED 通过美国 UL 色彩性能验证\n   The Elec · 2026-12-21\n   三星显示的 QD-OLED 通过了全球认证机构 UL Solutions 的色彩性能验证，TV 用面板色彩体积达基准的 120%，显示器用面板超过 110%。该验证的“Quantum Chroma”项目涵盖色彩亮度、色彩体积、色彩一致性和色彩均匀度四项指标，三星显示称 TV 与显示器用 QD-OLED 均满足全部标准。\n   https://www.thelec.kr/news/articleView.html?idxno=67103\n"
+}
