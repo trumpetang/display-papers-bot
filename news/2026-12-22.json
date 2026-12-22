@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T04:57:30Z",
+  "digest": {
+    "overview": "今日显示行业动态集中在OLED与MicroLED两大方向：LG Display推出亮度提升140%的97英寸OLED TV面板，Samsung Display的QD-OLED面板通过UL QuantumChroma色彩验证；MicroLED方面，福州大学开发出70°C无压镍镀键合工艺，三星启动MicroLED智能手表显示测试，MicroLED产业协会成员增至近60家。此外，BOE的OLED业务仍面临盈利与苹果供应链挑战，韩国企业启动钙钛矿显示材料研发。",
+    "papers": [],
+    "news": [
+      {
+        "id": "url:47cd9861b15d78aa",
+        "kind": "news",
+        "title_zh": "LG Display将97英寸OLED亮度提升140%",
+        "summary_zh": "LG Display宣布将在CES 2027上公开2027年款97英寸OLED TV面板，其屏幕亮度较现有产品提升140%，色彩再现力也得到改善。该公司在设计及生产过程中应用人工智能转型（AX），改善了成本与良率。",
+        "why": "该产品有望强化OLED TV在大尺寸高端市场的亮度竞争力，并推动AI制造在面板生产中的降本增效。",
+        "tags": [
+          "OLED",
+          "TV面板",
+          "亮度提升",
+          "AI制造"
+        ]
+      },
+      {
+        "id": "url:eb54d898132bb249",
+        "kind": "news",
+        "title_zh": "Samsung Display的QD-OLED面板通过UL QuantumChroma色彩验证",
+        "summary_zh": "Samsung Display宣布其QD-OLED TV及显示器面板通过了UL Solutions的QuantumChroma验证，在色彩亮度、色体积、色彩一致性和色彩均匀性四个方面均超出标准要求。其中QD-OLED TV面板色体积达到DCI-P3基准的至少120%，显示器面板至少110%，屏幕中心与其他位置的色差为4.0 Δu*v*或以下。",
+        "why": "该验证为QD-OLED在高端TV和显示器市场的色彩性能提供了第三方背书，有助于增强其与竞品的技术差异化。",
+        "tags": [
+          "QD-OLED",
+          "色彩验证",
+          "UL",
+          "显示器"
+        ]
+      },
+      {
+        "id": "url:a99462a33f3a9031",
+        "kind": "news",
+        "title_zh": "福州大学研究人员在70°C镍镀液中无压键合microLED与TFT背板",
+        "summary_zh": "福州大学及中国福建光电信息科技创新实验室的研究人员开发了一种在镍镀液中自形成电互连的microLED键合工艺，该工艺在70°C和大气压下工作，无需键合设备，可容忍最大±5 µm的芯片对准偏差。研究人员用该工艺制造了有源矩阵microLED显示器，像素良率达99.5%，亮度为22,250 nits。",
+        "why": "该低温无压键合工艺有望降低microLED显示制造的设备门槛与对准精度要求，提升量产可行性。",
+        "tags": [
+          "MicroLED",
+          "TFT背板",
+          "键合工艺",
+          "有源矩阵"
+        ]
+      },
+      {
+        "id": "url:aef1bf0d8cca2833",
+        "kind": "news",
+        "title_zh": "三星开始测试microLED智能手表显示，Samsung Display试产线进入试运行",
+        "summary_zh": "三星电子MX业务正在测试Samsung Display制造的microLED智能手表显示样品，以评估microLED能否替代当前智能手表使用的OLED显示。Samsung Display今年已完成可穿戴microLED试产线建设，目前该产线处于试运行阶段，正在验证工艺稳定性并提升良率。",
+        "why": "若microLED成功导入智能手表，将推动可穿戴显示技术升级，并带动microLED产业链在中小尺寸领域的成熟。",
+        "tags": [
+          "MicroLED",
+          "智能手表",
+          "可穿戴显示",
+          "试产线"
+        ]
+      },
+      {
+        "id": "url:55bac8c7e3e9af7b",
+        "kind": "news",
+        "title_zh": "聚焦BOE：中国显示巨头、8.6代OLED押注及进入苹果供应链的漫漫长路",
+        "summary_zh": "BOE是全球最大显示制造商，2025年出货约1.5亿片柔性AMOLED面板，按出货量计为全球第二大OLED制造商，也是唯一向苹果iPhone供应OLED显示的中国企业。BOE在不到十年内建成了三条6代柔性OLED产线和一条8.6代IT OLED产线，投资远超250亿美元，但其OLED业务仍在亏损，与苹果的合作因质量问题屡次中断，利润仍主要来自LCD。",
+        "why": "BOE的OLED规模化扩张与盈利困境反映了中国面板企业在高端OLED供应链中面临的良率与客户认证挑战。",
+        "tags": [
+          "BOE",
+          "OLED",
+          "苹果供应链",
+          "8.6代线"
+        ]
+      },
+      {
+        "id": "url:bdd7bf94cba7f727",
+        "kind": "news",
+        "title_zh": "Toprun Total Solution开发钙钛矿显示材料",
+        "summary_zh": "Toprun Total Solution通过子公司Toprun Material Solution参与“钙钛矿混合显示”项目，该项目入选韩国中小风险企业部“2026年生态创新型深科技挑战项目”本研课题。在总共206个项目团队中仅有5个团队最终入选，Toprun Material Solution参与的项目最多可获得200亿韩元政府研发经费支持。",
+        "why": "钙钛矿显示材料研发获得政府资金支持，有望为下一代显示技术提供新材料路径。",
+        "tags": [
+          "钙钛矿",
+          "显示材料",
+          "韩国研发",
+          "深科技"
+        ]
+      },
+      {
+        "id": "url:6cfee8b73895cf6f",
+        "kind": "news",
+        "title_zh": "MicroLED产业协会迎来新成员：InZiv、Lam Research、Lumus和WaveLord",
+        "summary_zh": "MicroLED产业协会（MIA）宣布新增InZiv、Lam Research、Lumus和WaveLord四家成员，协会成员数量已从2026年初的约30家增至近60家。新成员覆盖从外延片、芯片到生产设备、检测和AR光学等多个microLED供应链环节。",
+        "why": "协会成员规模扩大反映出microLED供应链参与度提升，有助于加速技术协同与产业化进程。",
+        "tags": [
+          "MicroLED",
+          "产业协会",
+          "供应链",
+          "AR光学"
+        ]
+      }
+    ],
+    "trends": [
+      "OLED亮度与色彩性能持续提升，LG Display与Samsung Display分别通过亮度提升和色彩验证强化高端TV及显示器竞争力。",
+      "MicroLED产业化进程加速，涵盖键合工艺突破、智能手表应用测试及产业协会成员扩张。",
+      "显示企业加大研发与产线投入，BOE推进8.6代OLED产线，韩国企业启动钙钛矿显示材料项目。"
+    ]
+  },
+  "items": [
+    {
+      "id": "url:47cd9861b15d78aa",
+      "kind": "news",
+      "title": "LG디스플레이, 97인치 OLED 밝기 140% 높였다",
+      "abstract": "LG디스플레이가 기존보다 밝기를 140% 높인 97인치 유기발광다이오드(OLED) TV 패널을 내놓는다. 설계와 생산 과정에 인공지능 전환(AX)을 적용해 원가와 수율도 개선했다.LG디스플레이는 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 2027년형 97인치 OLED TV 패널을 공개한다고 22일 밝혔다.97인치는 LG디스플레이가 양산하는 OLED TV 패널 가운데 가장 큰 크기다. 신제품은 기존 제품보다 화면 밝기를 140% 높였다. 색 재현력도 개선했다.액정표시장치(LCD)보다 얇고 가벼운 OLED 특성을 활용해",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67190",
+      "source": "The Elec",
+      "published": "2026-12-22T10:00:00Z",
+      "authors": [],
+      "score": 8
+    },
+    {
+      "id": "url:eb54d898132bb249",
+      "kind": "news",
+      "title": "Samsung Display's QD-OLED panels pass UL's QuantumChroma color verification",
+      "abstract": "Samsung Display announced that its QD-OLED TV and monitor panels have passed UL Solutions' QuantumChroma verification. The program evaluates four aspects of color performance: color luminance (the brightness of the individual red, green and blue colors), color volume, color consistency and color uniformity. UL found that the QD-OLED panels exceeded the required standards in all four categories. UL measured color volume against a reference based on the DCI-P3 color gamut, set at 100%. QD-OLED TV panels reached at least 120%, and monitor panels at least 110%. The color difference between the center of the screen and other locations was 4.0 Δu*v* or less, which meets the European Broadcasting Union (EBU) color uniformity requirements for broadcast monitors.",
+      "url": "https://www.oled-info.com/samsung-displays-qd-oled-panels-pass-uls-quantumchroma-color-verification",
+      "source": "OLED-Info",
+      "published": "2026-12-21T06:57:02Z",
+      "authors": [],
+      "score": 7
+    },
+    {
+      "id": "url:a99462a33f3a9031",
+      "kind": "news",
+      "title": "Fuzhou University researchers bond microLEDs to a TFT backplane in a 70 °C nickel plating bath, with no pressure",
+      "abstract": "Researchers from China's Fuzhou University and the Fujian Science and Technology Innovation Laboratory for Optoelectronic Information of China have developed a microLED bonding process in which the electrical interconnections form by themselves, in a nickel plating bath. The process works at 70 °C and atmospheric pressure, does not require bonding equipment, and tolerates chip misalignment of up to ±5 µm. The researchers used it to make an active-matrix microLED display with a pixel yield of 99.5% and a brightness of 22,250 nits. The researchers first grew nickel bumps on the pads of a TFT backplane, and patterned small structures next to them that hold the chips in place. The electrodes of the microLED chips (15 x 30 µm in size) were coated with a thin nickel layer, and the chips were transferred by laser to a temporary carrier at a pitch of 222 µm. The chips were then placed over the bumps on the backplane, without bonding them, and the backplane was immersed in an electroless nickel plating solution at 70 °C. Electroless plating deposits metal by a chemical reaction rather than by an electric current, and only on surfaces that are already metallized. Nickel grew from the chip electrodes and from the bumps towards each other until they joined, creating the interconnections.",
+      "url": "https://www.microled-info.com/fuzhou-university-researchers-bond-microleds-tft-backplane-70-c-nickel-plating",
+      "source": "MicroLED-Info",
+      "published": "2026-12-21T15:39:35Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:aef1bf0d8cca2833",
+      "kind": "news",
+      "title": "Samsung starts testing microLED smartwatch displays, as Samsung Display's pilot line enters trial operation",
+      "abstract": "Samsung Electronics' Mobile eXperience (MX) business is testing microLED smartwatch display samples made by Samsung Display , according to a report from Korea. The goal is to check whether microLEDs can replace the OLED displays used in Samsung's smartwatches today. Samsung Display has reportedly finished building its wearable microLED pilot line this year, and the line is now in trial operation as the company verifies its process stability and works to raise the yield ahead of a possible move to mass production. In May, we reported that SDC had started to build the pilot line within its A2 complex in Asan, to handle the transfer, bonding, inspection and repair steps, using externally produced epiwafers.",
+      "url": "https://www.microled-info.com/samsung-starts-testing-microled-smartwatch-displays-samsung-displays-pilot-line",
+      "source": "MicroLED-Info",
+      "published": "2026-12-21T07:36:49Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:55bac8c7e3e9af7b",
+      "kind": "news",
+      "title": "Spotlight on BOE - China's display giant, its 8.6-Gen OLED bet, and the long road into Apple's supply chain",
+      "abstract": "BOE Technology Group is the world's largest display maker, and China's largest OLED producer by revenue and volume. It shipped around 150 million flexible AMOLED panels in 2025, which makes it the second-largest OLED maker in the world by volume, after Samsung Display - and the only Chinese company that supplies OLED displays to Apple's iPhones. BOE's OLED story is a story of scale. In less than ten years it built three 6-Gen flexible OLED fabs and an 8.6-Gen IT OLED line, an investment of well over $25 billion, most of it together with local governments. What it has not achieved yet is the other half of the business: its OLED operations still lose money, its relationship with Apple has been interrupted again and again by quality problems, and the profit that pays for all of this still comes from LCD. In this Spotlight we look at how BOE got here, what it can produce today, where each of its OLED businesses stands, what the numbers say, and what we expect over the next three to five years - including the reported talks to acquire Visionox, which could change the structure of China's OLED industry.",
+      "url": "https://www.oled-info.com/spotlight-boe-chinas-display-giant-its-86-gen-oled-bet-and-long-road-apples",
+      "source": "OLED-Info",
+      "published": "2026-12-21T04:00:03Z",
+      "authors": [],
+      "score": 5
+    },
+    {
+      "id": "url:bdd7bf94cba7f727",
+      "kind": "news",
+      "title": "탑런토탈솔루션, 페로브스카이트 디스플레이 소재 개발",
+      "abstract": "탑런토탈솔루션이 자회사를 통해 차세대 디스플레이용 페로브스카이트 소재를 개발한다.탑런토탈솔루션은 자회사 탑런머티리얼솔루션이 공동연구개발기관으로 참여하는 '페로브스카이트 하이브리드 디스플레이' 프로젝트가 중소벤처기업부의 '2026년 생태계혁신형 딥테크 챌린지 프로젝트' 본연구 과제로 선정됐다고 22일 밝혔다.이번 과제는 총 206개 프로젝트팀 가운데 5개 팀이 최종 선정됐다. 탑런머티리얼솔루션이 참여하는 비전 파운드리 프로젝트는 최대 200억원의 정부 연구개발비를 지원받을 수 있다.에스엔디스플레이가 과제를 주관하고 삼성디스플레이와 서",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67193",
+      "source": "The Elec",
+      "published": "2026-12-22T09:13:57Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:6cfee8b73895cf6f",
+      "kind": "news",
+      "title": "The MicroLED Association welcomes its latest members: InZiv, Lam Research, Lumus and WaveLord",
+      "abstract": "The MicroLED Industry Association (MIA) welcomes its newest members: InZiv, Lam Research, Lumus and WaveLord. The association now has close to 60 members, up from around 30 in early 2026. The new members cover several parts of the microLED supply chain, from epiwafers and chips to production equipment, inspection and AR optics. The MIA aims to accelerate the adoption of microLED technologies, bringing together companies, researchers and organizations active in the MicroLED industry and providing an ideal forum for solving common technology issues, fostering cooperation and sharing relevant information, resources and tools.",
+      "url": "https://www.microled-info.com/microled-association-welcomes-its-latest-members-inziv-lam-research-lumus-and",
+      "source": "MicroLED-Info",
+      "published": "2026-12-21T04:00:00Z",
+      "authors": [],
+      "score": 6
+    }
+  ],
+  "errors": [],
+  "plain": "显示行业日报 | 2026-12-22\n今日 5 篇论文 · 7 条新闻\n\n【论文日报】\n\n# 显示面板论文日报 2026-12-22\n\n- 检索机构关键词: 88 个 | 时间窗口: 2026-12-19 ~ 2026-12-22 | 新增论文: 5 篇\n\n## 一般 [Contrasting effects of maternal natural killer cell receptor genotypes on preeclampsia risk in Ugandan women](https://doi.org/10.1038/s41467-026-80490-z)\n- 作者: Katherine M Kichula, Jyothi Jayaraman, James A. Traherne\n- 期刊: Nature Communications | 发表: 2026-12-20\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Maternal immune recognition of fetal extravillous trophoblasts is essential for placental development. This interaction is modulated by maternal natural killer cells expressing KIRs that bind HLA-C. KIRs and HLA-C are polymorphic, and KIRs display diversity in gene content and copy number. The KIR-A…\n\n## 一般 [Diameter parity in unlabeled trees](https://doi.org/10.5281/zenodo.25434990)\n- 作者: Chenxi Shan\n- 期刊: Zenodo (CERN European Organization for Nuclear Research) | 发表: 2026-12-20\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: An unlabeled unrooted tree has one center if its diameter is even and two centers if its diameter is odd. We prove Walsh's conjecture that these two classes have asymptotically equal size among trees on n vertices. More precisely, if ρ is the radius of convergence of the rooted-tree generating funct…\n\n## 一般 [Intracellular Optical Gene Regulation with Subcellular Precision in User‐Selected Single Living Cells](https://doi.org/10.1002/advs.79240)\n- 作者: Seolyeong Jeong, Un Yang, Byunghwa Kang\n- 期刊: Advanced Science | 发表: 2026-12-20\n- 技术分类: 显示光学 | 机构类别: \n- 摘要: Precise manipulation of individual living cells requires intracellular biointerfaces capable of regulating gene functions with high spatial and temporal precision while minimizing cellular perturbation. Here, we present an optically addressable nanowire waveguide platform that enables intracellular …\n\n## 一般 [Synergistic codoping engineering driven blue emissions in CsPbBr3 perovskite quantum dots for femtosecond-processed display applications](https://doi.org/10.1016/j.optlastec.2026.117475)\n- 作者: Yujie Cheng, Zewen Su, Wangyang Hu\n- 期刊: Optics & Laser Technology | 发表: 2026-12-20\n- 技术分类: QLED/QD | 机构类别: \n\n## 一般 [Transscholaring on Xiaohongshu: multilingual and multimodal scholarly communication as mediated discourse](https://doi.org/10.1016/j.dcm.2026.101084)\n- 作者: Xinyi Wang, Jiayi Lin, Chin‐Hsi Lin\n- 期刊: Discourse, Context & Media | 发表: 2026-12-20\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: As scholarly communication extends beyond journals and conferences onto social-media platforms, knowledge is reshaped through multilingual, multimodal, and platform-specific practices. Studies have examined both public scholarly communication and digital translanguaging, but their intersection in bi…\n\n【行业新闻】\n\n显示行业日报 | 2026-12-22\n今日 5 篇论文 · 7 条新闻\n\n今日显示行业动态集中在OLED与MicroLED两大方向：LG Display推出亮度提升140%的97英寸OLED TV面板，Samsung Display的QD-OLED面板通过UL QuantumChroma色彩验证；MicroLED方面，福州大学开发出70°C无压镍镀键合工艺，三星启动MicroLED智能手表显示测试，MicroLED产业协会成员增至近60家。此外，BOE的OLED业务仍面临盈利与苹果供应链挑战，韩国企业启动钙钛矿显示材料研发。\n\n行业新闻\n\n1. LG Display将97英寸OLED亮度提升140%\n   The Elec · 2026-12-22\n   LG Display宣布将在CES 2027上公开2027年款97英寸OLED TV面板，其屏幕亮度较现有产品提升140%，色彩再现力也得到改善。该公司在设计及生产过程中应用人工智能转型（AX），改善了成本与良率。\n   https://www.thelec.kr/news/articleView.html?idxno=67190\n\n2. Samsung Display的QD-OLED面板通过UL QuantumChroma色彩验证\n   OLED-Info · 2026-12-21\n   Samsung Display宣布其QD-OLED TV及显示器面板通过了UL Solutions的QuantumChroma验证，在色彩亮度、色体积、色彩一致性和色彩均匀性四个方面均超出标准要求。其中QD-OLED TV面板色体积达到DCI-P3基准的至少120%，显示器面板至少110%，屏幕中心与其他位置的色差为4.0 Δu*v*或以下。\n   https://www.oled-info.com/samsung-displays-qd-oled-panels-pass-uls-quantumchroma-color-verification\n\n3. 福州大学研究人员在70°C镍镀液中无压键合microLED与TFT背板\n   MicroLED-Info · 2026-12-21\n   福州大学及中国福建光电信息科技创新实验室的研究人员开发了一种在镍镀液中自形成电互连的microLED键合工艺，该工艺在70°C和大气压下工作，无需键合设备，可容忍最大±5 µm的芯片对准偏差。研究人员用该工艺制造了有源矩阵microLED显示器，像素良率达99.5%，亮度为22,250 nits。\n   https://www.microled-info.com/fuzhou-university-researchers-bond-microleds-tft-backplane-70-c-nickel-plating\n\n4. 三星开始测试microLED智能手表显示，Samsung Display试产线进入试运行\n   MicroLED-Info · 2026-12-21\n   三星电子MX业务正在测试Samsung Display制造的microLED智能手表显示样品，以评估microLED能否替代当前智能手表使用的OLED显示。Samsung Display今年已完成可穿戴microLED试产线建设，目前该产线处于试运行阶段，正在验证工艺稳定性并提升良率。\n   https://www.microled-info.com/samsung-starts-testing-microled-smartwatch-displays-samsung-displays-pilot-line\n\n5. 聚焦BOE：中国显示巨头、8.6代OLED押注及进入苹果供应链的漫漫长路\n   OLED-Info · 2026-12-21\n   BOE是全球最大显示制造商，2025年出货约1.5亿片柔性AMOLED面板，按出货量计为全球第二大OLED制造商，也是唯一向苹果iPhone供应OLED显示的中国企业。BOE在不到十年内建成了三条6代柔性OLED产线和一条8.6代IT OLED产线，投资远超250亿美元，但其OLED业务仍在亏损，与苹果的合作因质量问题屡次中断，利润仍主要来自LCD。\n   https://www.oled-info.com/spotlight-boe-chinas-display-giant-its-86-gen-oled-bet-and-long-road-apples\n\n6. Toprun Total Solution开发钙钛矿显示材料\n   The Elec · 2026-12-22\n   Toprun Total Solution通过子公司Toprun Material Solution参与“钙钛矿混合显示”项目，该项目入选韩国中小风险企业部“2026年生态创新型深科技挑战项目”本研课题。在总共206个项目团队中仅有5个团队最终入选，Toprun Material Solution参与的项目最多可获得200亿韩元政府研发经费支持。\n   https://www.thelec.kr/news/articleView.html?idxno=67193\n\n7. MicroLED产业协会迎来新成员：InZiv、Lam Research、Lumus和WaveLord\n   MicroLED-Info · 2026-12-21\n   MicroLED产业协会（MIA）宣布新增InZiv、Lam Research、Lumus和WaveLord四家成员，协会成员数量已从2026年初的约30家增至近60家。新成员覆盖从外延片、芯片到生产设备、检测和AR光学等多个microLED供应链环节。\n   https://www.microled-info.com/microled-association-welcomes-its-latest-members-inziv-lam-research-lumus-and\n"
+}
