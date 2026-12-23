@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T04:10:37Z",
+  "digest": {
+    "overview": "今日显示行业动态集中在OLED电视面板的大尺寸化与亮度提升，三星显示和LG Display分别推出83英寸QD-OLED和升级97英寸OLED产品。同时，三星电子大幅缩减对中国CSOT的智能手机OLED订单，转向三星显示，显示供应链策略调整。此外，KT投资成立800亿韩元基金，投向半导体和显示技术领域。",
+    "papers": [],
+    "news": [
+      {
+        "id": "url:b591f0615925b1a3",
+        "kind": "news",
+        "title_zh": "2027年QD-OLED电视面板亮度达5200尼特，并扩展至83英寸",
+        "summary_zh": "2027年QD-OLED电视面板亮度将达到5200尼特，并新增83英寸尺寸。该报道提及LG Display。",
+        "why": "QD-OLED亮度和尺寸的提升将加剧高端电视面板竞争，推动超大型电视市场发展。",
+        "tags": [
+          "QD-OLED",
+          "电视面板",
+          "亮度",
+          "大尺寸"
+        ]
+      },
+      {
+        "id": "url:924b706bf878dddb",
+        "kind": "news",
+        "title_zh": "三星显示将QD-OLED扩展至83英寸",
+        "summary_zh": "三星显示首次推出83英寸QD-OLED，使TV用QD-OLED产品线从55、65、77英寸扩展至4种尺寸。2027年型QD-OLED亮度也有所提高，并将在CES 2027上公开。",
+        "why": "三星显示通过增加83英寸产品瞄准超大型TV市场，将强化其在高端电视面板领域的竞争力。",
+        "tags": [
+          "QD-OLED",
+          "三星显示",
+          "83英寸",
+          "CES 2027"
+        ]
+      },
+      {
+        "id": "url:0911874105412df0",
+        "kind": "news",
+        "title_zh": "三星电子大幅缩减对中国CSOT的OLED订单，三星显示松一口气",
+        "summary_zh": "三星电子将向中国TCL CSOT下达的明年智能手机用OLED供应量缩减至200万~300万张，远低于今年3月约1500万张的订单。三星显示明年仍将供应Galaxy A5系列所需的大部分OLED。",
+        "why": "三星电子减少对CSOT的依赖，将巩固三星显示在智能手机OLED供应链中的地位，并影响中国面板厂的订单份额。",
+        "tags": [
+          "OLED",
+          "三星电子",
+          "CSOT",
+          "供应链"
+        ]
+      },
+      {
+        "id": "url:45e365fe77235187",
+        "kind": "news",
+        "title_zh": "LG Display升级97英寸OLED，承诺推出更实惠且更大的OLED电视",
+        "summary_zh": "LG Display升级了97英寸OLED产品，并表示这是“迈向主流采用的重要一步”。公司承诺将提供更实惠且尺寸更大的OLED电视。",
+        "why": "LG Display通过升级大尺寸OLED并强调可负担性，有望推动OLED电视向主流市场渗透。",
+        "tags": [
+          "OLED",
+          "LG Display",
+          "97英寸",
+          "电视"
+        ]
+      },
+      {
+        "id": "url:53a296ce86f4bca0",
+        "kind": "news",
+        "title_zh": "KT投资成立800亿韩元基金，投资半导体和显示领域",
+        "summary_zh": "KT集团的风险投资公司KT Investment成立了800亿韩元的“KT科学技术创新投资组合”，将投资AI半导体和显示相关企业。该基金由新韩资产运用管理的科学技术创新基金作为锚定出资方参与，KT、KT Cloud和新韩风险投资也共同参与。",
+        "why": "该基金将为半导体和显示技术企业提供资金支持，可能促进相关产业链的创新与发展。",
+        "tags": [
+          "投资",
+          "半导体",
+          "显示",
+          "KT"
+        ]
+      }
+    ],
+    "trends": [
+      "OLED电视面板向更大尺寸和更高亮度发展",
+      "三星电子调整智能手机OLED供应链，减少对中国CSOT的依赖",
+      "产业资本加大对半导体和显示技术的投资"
+    ]
+  },
+  "items": [
+    {
+      "id": "url:b591f0615925b1a3",
+      "kind": "news",
+      "title": "2027 QD-OLED TV panel hits 5200 nits, expands to 83\"",
+      "abstract": "Your move, LG Display",
+      "url": "https://www.flatpanelshd.com/news.php?subaction=showfull&id=1797994471",
+      "source": "FlatpanelsHD",
+      "published": "2026-12-23T02:10:00Z",
+      "authors": [],
+      "score": 9
+    },
+    {
+      "id": "url:924b706bf878dddb",
+      "kind": "news",
+      "title": "삼성D, QD-OLED 83인치로 키웠다",
+      "abstract": "삼성디스플레이가 83인치 퀀텀닷(QD)-유기발광다이오드(OLED)를 처음 내놓는다. 기존 55, 65, 77인치에 83인치를 추가했다. 초대형 TV 시장을 겨냥한 제품이다.삼성디스플레이는 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 83인치 QD-OLED를 포함한 2027년형 신제품을 공개한다고 23일 밝혔다.83인치 제품이 추가되면서 TV용 QD-OLED 라인업은 4종으로 늘어난다. 크기는 55, 65, 77, 83인치다. 83인치 QD-OLED 출시는 이번이 처음이다.밝기도 높였다. 2027년형 QD-OLED의 최",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67284",
+      "source": "The Elec",
+      "published": "2026-12-23T10:24:01Z",
+      "authors": [],
+      "score": 7
+    },
+    {
+      "id": "url:0911874105412df0",
+      "kind": "news",
+      "title": "삼성전자, 中CSOT OLED 발주 대폭 축소…삼성D 한숨 돌렸다",
+      "abstract": "삼성전자가 중국 TCL CSOT에 배정했던 스마트폰용 유기발광다이오드(OLED) 물량을 대폭 줄인 것으로 파악됐다. 삼성디스플레이는 내년에도 갤럭시A5 시리즈용 OLED 대부분을 공급한다.22일 업계에 따르면 TCL CSOT의 내년 삼성전자 스마트폰용 OLED 공급량은 200만~300만장 수준이다. 공급 대상은 올해 출시된 갤럭시A57과 내년 출시 예정인 갤럭시A58이다. 삼성전자 모바일경험(MX)사업부가 지난 3월 갤럭시A57 등에 쓸 OLED 약 1500만장을 TCL CSOT에 발주한 것과 비교하면 크게 줄었다. <본지 3월 1",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67197",
+      "source": "The Elec",
+      "published": "2026-12-23T10:23:13Z",
+      "authors": [],
+      "score": 4
+    },
+    {
+      "id": "url:45e365fe77235187",
+      "kind": "news",
+      "title": "LG Display upgrades 97\" OLED, promises more affordable and even larger OLED TVs",
+      "abstract": "&lsquo;Major step toward the mainstream adoption&rsquo;, it said",
+      "url": "https://www.flatpanelshd.com/news.php?subaction=showfull&id=1797925551",
+      "source": "FlatpanelsHD",
+      "published": "2026-12-22T11:40:00Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:53a296ce86f4bca0",
+      "kind": "news",
+      "title": "KT인베스트먼트, 800억원 펀드 결성…반도체·디스플레이 투자",
+      "abstract": "KT그룹의 벤처캐피탈(VC) KT인베스트먼트가 800억원 펀드를 결성했다. 인공지능(AI) 반도체와 디스플레이 관련 기업에 투자한다.KT인베스트먼트는 23일 '케이티과학기술혁신투자조합'을 결성했다고 밝혔다. KT인베스트먼트는 지난 8월 '2026년 과학기술혁신펀드' 출자사업에서 반도체·디스플레이 분야 위탁운용사(GP)로 선정됐다. 신한자산운용이 운용하는 과학기술혁신펀드가 앵커 출자자로 참여했다. KT와 KT클라우드, 신한벤처투자도 함께한다.주요 투자 대상은 AI 반도체를 비롯한 첨단 반도체와 관련 장비·소프트웨어, 디스플레이 기술을",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67289",
+      "source": "The Elec",
+      "published": "2026-12-23T10:40:19Z",
+      "authors": [],
+      "score": 3
+    }
+  ],
+  "errors": [
+    "RSS OLED-Info: 403 Client Error: Forbidden for url: https://www.oled-info.com/rss.xml",
+    "RSS MicroLED-Info: 403 Client Error: Forbidden for url: https://www.microled-info.com/rss.xml"
+  ],
+  "plain": "显示行业日报 | 2026-12-23\n今日 24 篇论文 · 5 条新闻\n\n【论文日报】\n\n# 显示面板论文日报 2026-12-23\n\n- 检索机构关键词: 88 个 | 时间窗口: 2026-12-20 ~ 2026-12-23 | 新增论文: 24 篇\n\n## 一般 [A preliminary study on enhancing inclusion with behavior‐analytic supports in pre‐kindergarten literacy](https://doi.org/10.1111/1471-3802.70201)\n- 作者: Katherine Wheeler, Marcee Troxell, Madeline Fricke\n- 期刊: Journal of Research in Special Educational Needs | 发表: 2026-12-20\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Although federal and state policies promote inclusion, autistic students continue to experience inequities in public education. Autistic students are often placed in general education classrooms without the environmental or instructional supports needed for full participation. Further, teachers are …\n\n## 一般 [Antibiofilm, Antioxidant Activities and Tentative Metabolite Profiling of a Crude Extract from Callyspongia fibrosa-Derived Micrococcus luteus](https://doi.org/10.3390/md24120468)\n- 作者: Muhammad Bilal, Sayed Muhammad Ata Ullah Shah Bukhari, Amjid Ali\n- 期刊: Marine Drugs | 发表: 2026-12-20\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Micrococcus luteus was tentatively identified as a bioactive symbiont, isolated from the marine sponge Callyspongia fibrosa collected from the coastal waters of Karachi. An optimized nutrient–marine broth fermentation at a ratio of 70:30 was used for metabolite production and harvested in ethyl acet…\n\n## 一般 [Beyond the RISC Rate: A Figure of Merit for MR‐TADF Materials and the Path to High‐Efficiency OLEDs Having Small Efficiency Roll‐Off and Improved Stability](https://doi.org/10.1002/advs.79045)\n- 作者: Dongyang Chen, Sugarmaa Altankhuyag, Hui Wang\n- 期刊: Advanced Science | 发表: 2026-12-20\n- 技术分类: OLED | 机构类别: \n- 摘要: The relatively slow kRISC of multi-resonant thermally activated delayed fluorescence (MR-TADF) emitters is perhaps the most critical factor governing the significant efficiency roll-off in organic light-emitting diodes (OLEDs). A recent study identified a figure of merit for TADF materials that capt…\n\n## 一般 [Microstructure and mechanical properties of ultrasonic-frequency pulse TIG welded TA15 alloys fabricated by selective laser melting](https://doi.org/10.1016/j.matlet.2026.142176)\n- 作者: Yaping Wang, Zhijun Wang, Zewu Qi\n- 期刊: Materials Letters | 发表: 2026-12-20\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [On Auxiliary Selection in Daco-Romance Analytic Past: spirito balcanico, materia romanza?](https://doi.org/10.31885/her1.5.032)\n- 作者: Ștefania Costea\n- 期刊: Helsinki Romanian Studies Journal | 发表: 2026-12-20\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: This article investigates the consequences of the parametric shift from head-finality to head-initiality in the verbal domain in Daco-Romance varieties. As argued by typological studies, one of the expected outcomes of the transition to head-initiality is manifested in the grammaticalisation of auxi…\n\n## 一般 [300-mW-class O-band distributed feedback laser array with narrow linewidth and low noise for near-packaged optics/co-packaged optics](https://doi.org/10.1016/j.optlastec.2026.117518)\n- 作者: Pai Peng, Zhenxing Sun, Yue Zhang\n- 期刊: Optics & Laser Technology | 发表: 2026-12-21\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Arcminute Microkelvin Imager Observations at 15.5 GHz of LS I +61°303](https://doi.org/10.3847/2515-5172/aed095)\n- 作者: David A. Green\n- 期刊: Research Notes of the AAS | 发表: 2026-12-21\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Radio monitoring of the binary LS I +61 ∘ 303 at 15.5 GHz with the Arcminute Microkelvin Imager (AMI) is reported. The results from two observing campaigns—of 62 observations over about 3 months in late 2014/early 2015 and 35 observations over about 3 months in late 2015/early 2016—are presented. Th…\n\n## 一般 [Clinical Performance of Viscosity-Change and High-Viscosity Bulk-Fill Resin Composites: A Systematic Review](https://doi.org/10.2341/25-084-lit)\n- 作者: R Zhang, X Fang, X Liu\n- 期刊: Operative Dentistry | 发表: 2026-12-21\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Objective: Viscosity-change bulk-fill resin composites (VBC) exhibit unique rheological behavior during placement and curing. Evidence from systematic reviews comparing VBC with high-viscosity bulk-fill resin composite (HBC) for posterior cavities is limited. Thus, this review compares the clinical …\n\n## 一般 [Electrostatic loss suppression and charge retention in carbon-based triboelectric nanogenerators](https://doi.org/10.1016/j.elstat.2026.104444)\n- 作者: Yasser Vasseghian, Nguyễn Hoàng Ly, Tejraj Malleshappa Aminabhavi\n- 期刊: Journal of Electrostatics | 发表: 2026-12-21\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Hepatocyte YAP1 Deficiency Improves Glucose Tolerance by Suppressing Gluconeogenesis Through PI3K-AKT-FOXO1 Signaling](https://doi.org/10.3390/biomedicines14123052)\n- 作者: Xiaoxue Xiao, Ruoxuan Li, Xiaogang Luo\n- 期刊: Biomedicines | 发表: 2026-12-21\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Background/Objectives: The Hippo signaling molecule Yes-associated protein 1 (YAP1) serves a critical regulatory function in hepatocyte differentiation and proliferation. However, its precise regulatory mechanisms and effects on non-parenchymal liver cells and the liver microenvironment require furt…\n\n## 一般 [Holographic beam-pointing stabilization using a spatial light modulator](https://doi.org/10.1364/oe.619294)\n- 作者: Satoshi Hasegawa, Yoshio Hayasaki\n- 期刊: Optics Express | 发表: 2026-12-21\n- 技术分类: 显示光学 | 机构类别: \n- 摘要: Laser beam intensity and pointing fluctuations degrade the precision of laser processing and are conventionally corrected using separate actuators and control loops. We propose holographic beam stabilization, an alternative method in which a spatial light modulator (SLM) serves as the sole actuator,…\n\n## 一般 [Large-scale star-formation and variability in the Perseus region](https://doi.org/10.1093/mnras/stag2451)\n- 作者: Ernesto Giulio Mustienes-Rando, Aurora Sicilia‐Aguilar, Paula Stella Teixeira\n- 期刊: Monthly Notices of the Royal Astronomical Society | 发表: 2026-12-21\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: We present a study of the young Perseus clusters IC 348 and NGC 1333 using a combination of Gaia DR3 data and variability to explore the structure and star-formation history of the region. Gaia data were used to characterise the kinematic substructure, revealing four distinct populations in Perseus …\n\n## 一般 [Levitated near-field optical traps above waveguides](https://doi.org/10.1364/ol.621372)\n- 作者: Jinsheng Lu\n- 期刊: Optics Letters | 发表: 2026-12-21\n- 技术分类: 显示光学 | 机构类别: \n- 摘要: Evanescent fields of guided modes decay away from a waveguide, so near-field optical traps traditionally hold particles against its surface. Here, we show that an intensity maximum can be lifted off the waveguide surface by superposing two guided modes of different order, each forming a standing wav…\n\n## 一般 [Phosphate–carbonate synergistic protection of mild steel in carbonated magnesium potassium phosphate cement](https://doi.org/10.1016/j.conbuildmat.2026.149295)\n- 作者: Xiang Tingyu, Xiong Xie, Xing Ming\n- 期刊: Construction and Building Materials | 发表: 2026-12-21\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Stacking configuration and composition engineering in ultrathin HfO2-ZrO2 multilayers for enhanced ferroelectricity](https://doi.org/10.1116/6.0005711)\n- 作者: Amanda Mallmann Tonelli, Raphaël Feougier, Nicolas Vaxelaire\n- 期刊: Journal of Vacuum Science & Technology A: Vacuum, Surfaces, and Films | 发表: 2026-12-21\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Engineering of HfO2 and ZrO2 ultra-thin films using atomic layer deposition ALD have aroused great interest for scaled ferroelectric devices in the recent years due to their unprecedented integration possibilities at atomic scale. This study evaluates a multilayer HfO2-ZrO2 ultrathin stack (<6 nm) d…\n\n## 一般 [Structural and evolutionary insights into FcαμR recognition of polymeric immunoglobulins](https://doi.org/10.1038/s41467-026-81373-z)\n- 作者: Mai Zhang, Ruixue Zhang, Yang Wang\n- 期刊: Nature Communications | 发表: 2026-12-21\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Polymeric immunoglobulins (pIg) are central to adaptive immunity in jawed vertebrates. FcαμR is a bispecific receptor for IgM and IgA, but the molecular basis has been unclear. Here we determine cryo-EM structures of mouse FcαμR bound to IgM or IgA and show that FcαμR engages both ligands with a 1:1…\n\n## 一般 [Telomere attrition in systemic sclerosis: connecting fibrosis, autoimmunity, and telomeropathies](https://doi.org/10.1038/s12276-026-01920-y)\n- 作者: Katja Lakota, Matija Bajželj, Carol M. Artlett\n- 期刊: Experimental & Molecular Medicine | 发表: 2026-12-21\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Systemic sclerosis (SSc) is a chronic autoimmune disease of unknown etiology characterized by microvascular damage and fibrosis affecting the skin, lungs, and multiple internal organs. Patients with SSc display multiple biological hallmarks of accelerated aging. Telomere shortening, a well-known agi…\n\n## 一般 [The nuclear receptor NURR1 bridges creatine metabolism to liver regeneration](https://doi.org/10.1038/s12276-026-01921-x)\n- 作者: Jiawen Zhou, Aoqi Kang, Mei Xue\n- 期刊: Experimental & Molecular Medicine | 发表: 2026-12-21\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Defective liver regeneration leads to liver failure and contributes to the mortality of patients with chronic liver disease. Hepatocytes undergo both transcriptomic and metabolic reprogramming during liver regeneration, the underlying mechanism of which remains incompletely understood. Here we inves…\n\n## 一般 [Thermal effect-induced image nonuniformity of micro-LEDs for augmented reality displays](https://doi.org/10.1364/oe.622313)\n- 作者: Po‐Sheng Chiu, Cheng-Han Ke, Yuge Huang\n- 期刊: Optics Express | 发表: 2026-12-21\n- 技术分类: Micro-LED | 机构类别: \n- 摘要: Micro light-emitting diodes (μLEDs) are promising light engines for augmented reality (AR) displays, but the thermal effect-induced image nonuniformity could be a serious issue, especially when the average pixel lit (APL) is large. We characterize the optical nonuniformity of a green μLED panel acro…\n\n## 一般 [VRS-LLM: personalized prediction of virtual reality sickness using large language models based on multimodal time-series data](https://doi.org/10.1007/s10055-026-01567-0)\n- 作者: Yoonseon Choi, Dayoung Jeong, Bogoan Kim\n- 期刊: Virtual Reality | 发表: 2026-12-21\n- 技术分类: 显示光学 | 机构类别: \n- 摘要: Virtual reality sickness (VRS) remains a significant barrier to sustained user engagement, necessitating robust predictive modeling. Conventional approaches often rely on multiple sensors for data diversity, yet struggle to incorporate rich contextual information and face challenges in user-specific…\n\n## 一般 [Water proximity, terrain resistance, and mapped connectivity in traditional village cultural landscapes: evidence from western Zhejiang](https://doi.org/10.1080/13467581.2026.2779997)\n- 作者: Yongguo Chen, Ruiqi Zhang, Liang Ye\n- 期刊: Journal of Asian Architecture and Building Engineering | 发表: 2026-12-21\n- 技术分类: LCD | 机构类别: \n- 摘要: Straight-line distance to water can overlook the facilities and connections relevant to conserving traditional villages. We compared Euclidean distance to mapped water (EDW), terrain-weighted least-cost distance (LCD) and mapped road-network distance (NDW) for 242 inventory records in western Zhejia…\n\n## 一般 [miRPNI: A dataset of intramuscular electromyography from Regenerative Peripheral Nerve Interfaces and residual muscles](https://doi.org/10.82901/nemar.nm001592)\n- 作者: Chinwendu Nwokeabia, Olivia Lee, Dylan M Wallace\n- 期刊: UC San Diego | 发表: 2026-12-21\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: This dataset provides intramuscular electromyography (EMG) recorded from four human participants with Regenerative Peripheral Nerve Interfaces (RPNIs) and residual muscles while they mirrored visually displayed hand, wrist, and finger movements with the phantom limb. It contains 42 sessions (about 4…\n\n## 一般 [Asymmetric photoresponse in a native-oxide contact WSe 2 photodiode for a nonlinear in-sensor operator](https://doi.org/10.1039/d6nr03945f)\n- 作者: Ngoc Thanh Duong, Minh Chien Nguyen, Van Dam Do\n- 期刊: Nanoscale | 发表: 2027-01-01\n- 技术分类: 材料/设备 | 机构类别: \n- 摘要: Metal contacts set both the dark current and the functionality of two-dimensional (2D) photodetectors. Here, an ambient annealing at 300 °C converts the surface of a Ni electrode into a few-nanometre NiO interlayer. The oxide grows from 2.9 to 6.5 nm and then saturates, as expected for self-limiting…\n\n## 一般 [Halide perovskite memristors: from material engineering to memristive functions](https://doi.org/10.1039/d6nh00418k)\n- 作者: Sung Su Yoon, Sang Heon Lee, Min Jong Lee\n- 期刊: Nanoscale Horizons | 发表: 2027-01-01\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Halide perovskites have emerged as promising materials for memristive devices owing to their coupled ionic-electronic transport, tunable electronic structures, and strong optoelectronic response. Their mobile ionic defects facilitate resistance modulation under electrical stimulation, while uncontro…\n\n【行业新闻】\n\n显示行业日报 | 2026-12-23\n今日 24 篇论文 · 5 条新闻\n\n今日显示行业动态集中在OLED电视面板的大尺寸化与亮度提升，三星显示和LG Display分别推出83英寸QD-OLED和升级97英寸OLED产品。同时，三星电子大幅缩减对中国CSOT的智能手机OLED订单，转向三星显示，显示供应链策略调整。此外，KT投资成立800亿韩元基金，投向半导体和显示技术领域。\n\n行业新闻\n\n1. 2027年QD-OLED电视面板亮度达5200尼特，并扩展至83英寸\n   FlatpanelsHD · 2026-12-23\n   2027年QD-OLED电视面板亮度将达到5200尼特，并新增83英寸尺寸。该报道提及LG Display。\n   https://www.flatpanelshd.com/news.php?subaction=showfull&id=1797994471\n\n2. 三星显示将QD-OLED扩展至83英寸\n   The Elec · 2026-12-23\n   三星显示首次推出83英寸QD-OLED，使TV用QD-OLED产品线从55、65、77英寸扩展至4种尺寸。2027年型QD-OLED亮度也有所提高，并将在CES 2027上公开。\n   https://www.thelec.kr/news/articleView.html?idxno=67284\n\n3. 三星电子大幅缩减对中国CSOT的OLED订单，三星显示松一口气\n   The Elec · 2026-12-23\n   三星电子将向中国TCL CSOT下达的明年智能手机用OLED供应量缩减至200万~300万张，远低于今年3月约1500万张的订单。三星显示明年仍将供应Galaxy A5系列所需的大部分OLED。\n   https://www.thelec.kr/news/articleView.html?idxno=67197\n\n4. LG Display升级97英寸OLED，承诺推出更实惠且更大的OLED电视\n   FlatpanelsHD · 2026-12-22\n   LG Display升级了97英寸OLED产品，并表示这是“迈向主流采用的重要一步”。公司承诺将提供更实惠且尺寸更大的OLED电视。\n   https://www.flatpanelshd.com/news.php?subaction=showfull&id=1797925551\n\n5. KT投资成立800亿韩元基金，投资半导体和显示领域\n   The Elec · 2026-12-23\n   KT集团的风险投资公司KT Investment成立了800亿韩元的“KT科学技术创新投资组合”，将投资AI半导体和显示相关企业。该基金由新韩资产运用管理的科学技术创新基金作为锚定出资方参与，KT、KT Cloud和新韩风险投资也共同参与。\n   https://www.thelec.kr/news/articleView.html?idxno=67289\n"
+}
