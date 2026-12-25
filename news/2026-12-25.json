@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T04:03:43Z",
+  "digest": {
+    "overview": "今日显示行业动态集中在MicroLED与OLED微显示器的量产进展，以及OLED面板供应链的调整。Goerpixel同时宣布其8英寸microLED和12英寸OLED微显示产线进入量产阶段，厦门大学在红色InGaN microLED效率上取得突破。OLED领域，LG Display通过DRD技术将4K 165Hz OLED TV面板的驱动IC数量减半，BOE获准为2027年iPad Air供应OLED面板，而三星电子大幅削减了对TCL CSOT的OLED订单。",
+    "papers": [],
+    "news": [
+      {
+        "id": "url:57b853af3b39c0cc",
+        "kind": "news",
+        "title_zh": "Goerpixel点亮首批2.5微米microLED微显示器，称8英寸产线进入量产阶段",
+        "summary_zh": "Goerpixel于12月24日在济南点亮首批microLED微显示器，其8英寸microLED产线已完成研发验证并进入量产阶段。该微显示器像素间距为2.5微米（约10,000 PPI），绿色亮度超过1000万尼特，红色超过600万尼特，混合键合工艺也已量产。",
+        "why": "2.5微米像素间距和超高亮度微显示器量产，有望推动智能眼镜等近眼显示应用的小型化与高亮度需求。",
+        "tags": [
+          "MicroLED",
+          "微显示器",
+          "量产",
+          "智能眼镜"
+        ]
+      },
+      {
+        "id": "url:1cfec0bbcd8daa98",
+        "kind": "news",
+        "title_zh": "徕卡新款旗舰测距双筒望远镜采用红色microLED微显示器",
+        "summary_zh": "徕卡运动光学推出Geovid Max 10x42旗舰测距狩猎双筒望远镜，采用640x480分辨率的红色有源矩阵microLED微显示器。该产品2026年9月发布，现于美国上市，售价3,999美元，可叠加显示距离、射击修正、命中概率、风数据和指南针等信息。",
+        "why": "红色microLED微显示器进入高端户外光学产品，显示其在强光与黄昏环境下信息叠加显示的商用潜力。",
+        "tags": [
+          "MicroLED",
+          "微显示器",
+          "户外光学",
+          "商用"
+        ]
+      },
+      {
+        "id": "url:eb3b47ea0e26e14e",
+        "kind": "news",
+        "title_zh": "LG Display详解如何将4K 165Hz OLED TV面板的驱动IC数量减半",
+        "summary_zh": "LG Display工程师在论文中解释了如何在大尺寸4K 165Hz OLED TV中通过双倍速率驱动（DRD）将驱动IC数量减半，并避免像素充电不足和驱动IC过热问题。以65英寸面板为例，驱动IC数量从16颗减少到8颗。",
+        "why": "DRD技术首次用于OLED TV面板，有望降低大尺寸OLED电视的驱动IC成本，提升成本竞争力。",
+        "tags": [
+          "OLED",
+          "驱动IC",
+          "DRD",
+          "电视面板"
+        ]
+      },
+      {
+        "id": "url:927e386907c0daa3",
+        "kind": "news",
+        "title_zh": "Goerpixel点亮首批OLED微显示器，称12英寸产线进入量产阶段",
+        "summary_zh": "Goerpixel于12月24日在济南点亮首批OLED微显示器，其12英寸OLED微显示产线已完成研发验证并进入量产阶段。新微显示器像素密度超过6,000 PPI，峰值亮度超过12,000尼特。",
+        "why": "Goerpixel加入中国OLED微显示产能建设行列，有助于扩大AR/VR近眼显示用高像素密度OLED微显示器的供应。",
+        "tags": [
+          "OLED",
+          "微显示器",
+          "量产",
+          "AR/VR"
+        ]
+      },
+      {
+        "id": "url:f118f41b939cc7b1",
+        "kind": "news",
+        "title_zh": "厦门大学研究人员在红色InGaN microLED中实现25.7%的峰值EQE，且尺寸缩小效率提升",
+        "summary_zh": "厦门大学与厦门未来显示研究院（FDIX）研究人员开发出红色InGaN microLED，在610 nm波长下峰值外量子效率（EQE）达25.7%，高于UCSB的20.8%和Ingantec的超过20%。该器件在芯片尺寸缩小时效率反而提升，研究通过纳米图案蓝宝石衬底和渐变缓冲层等方法实现，成果发表于两篇论文。",
+        "why": "红色InGaN microLED效率随尺寸缩小而提升，对AR微显示器的小像素应用具有重要意义。",
+        "tags": [
+          "MicroLED",
+          "InGaN",
+          "红色",
+          "EQE"
+        ]
+      },
+      {
+        "id": "url:a5c8ff657562c73d",
+        "kind": "news",
+        "title_zh": "三星SDI的OLED材料供应商烟台杰美化学获准IPO，拟募资约7800万美元",
+        "summary_zh": "中国OLED材料中间体供应商烟台杰美化学获监管批准在北京证券交易所上市，计划募资约7800万美元用于扩产。其客户包括三星SDI、Qnity、出光兴产、SFC、默克、LG化学和DS Neolux等主要OLED材料厂商，据Sigmaintell数据其2025年全球市场份额约18%。",
+        "why": "OLED材料中间体供应商上市扩产，有助于增强上游材料供应能力，但市场份额从2024年的约23%降至2025年的约18%值得关注。",
+        "tags": [
+          "OLED材料",
+          "IPO",
+          "供应链",
+          "中间体"
+        ]
+      },
+      {
+        "id": "url:ee2cdeca5783c5d4",
+        "kind": "news",
+        "title_zh": "BOE据报获苹果批准为2027年iPad Air供应OLED面板，但并非来自其8.6代线",
+        "summary_zh": "据韩国报道，苹果已批准BOE为2027年iPad Air供应OLED面板，量产已在BOE重庆6代B12线启动，这是BOE首次进入苹果iPad OLED供应链。BOE原计划使用成都8.6代B16线，但因良率仍低而暂时落空，其提出的在B12生产面板、B16组装模组的方案也被苹果拒绝。",
+        "why": "BOE首次进入苹果iPad OLED供应链，但8.6代线良率问题显示其高世代OLED产线爬坡仍面临挑战。",
+        "tags": [
+          "OLED",
+          "BOE",
+          "苹果",
+          "iPad"
+        ]
+      },
+      {
+        "id": "url:7296828c56126880",
+        "kind": "news",
+        "title_zh": "三星电子据报大幅削减对TCL CSOT的OLED订单，2027年Galaxy A5系列面板主要由三星显示供应",
+        "summary_zh": "据韩国报道，三星电子大幅削减了原计划从TCL CSOT采购的OLED面板量，TCL CSOT预计2027年仅供应200-300万片，用于Galaxy A57及其继任者Galaxy A58。三星计划2027年生产约2000万部相关手机（A57约570万部、A58约1420万部），若仅三星显示和TCL CSOT供货，三星显示份额将达85-90%。",
+        "why": "三星电子削减对TCL CSOT的OLED订单，显示其供应链策略调整，可能影响TCL CSOT在三星中低端手机OLED面板中的份额。",
+        "tags": [
+          "OLED",
+          "三星电子",
+          "TCL CSOT",
+          "供应链"
+        ]
+      }
+    ],
+    "trends": [
+      "MicroLED与OLED微显示器加速走向量产，Goerpixel同时推进8英寸microLED和12英寸OLED微显示产线，徕卡也将红色microLED微显示器用于商用产品。",
+      "OLED面板供应链持续调整：BOE首次进入苹果iPad OLED供应链，三星电子大幅削减对TCL CSOT的OLED订单，LG Display通过DRD减少驱动IC数量以降低成本。",
+      "红色microLED效率与微显示性能成为关注重点，厦门大学红色InGaN microLED实现25.7%峰值EQE且尺寸缩小效率提升。"
+    ]
+  },
+  "items": [
+    {
+      "id": "url:57b853af3b39c0cc",
+      "kind": "news",
+      "title": "Goerpixel lights up its first 2.5-micron microLED microdisplays, says its 8-inch production line is entering mass production",
+      "abstract": "China-based microdisplay developer Goerpixel has lit up its first microLED microdisplays, at an event in Jinan, China, on December 24. The company, an affiliate of AR and VR device maker Goertek, says that its 8-inch microLED line has completed R&D verification and is now entering the mass production stage. The microdisplays have a pixel pitch of 2.5 microns, which is equal to a pixel density of around 10,000 PPI. Goerpixel says that they reach a brightness of over 10 million nits for green and over 6 million nits for red. The company says it has also brought its hybrid bonding process to mass production, and that it offers several package types, for smaller display modules in smart glasses.",
+      "url": "https://www.microled-info.com/goerpixel-lights-its-first-25-micron-microled-microdisplays-says-its-8-inch",
+      "source": "MicroLED-Info",
+      "published": "2026-12-24T11:57:31Z",
+      "authors": [],
+      "score": 10
+    },
+    {
+      "id": "url:1cfec0bbcd8daa98",
+      "kind": "news",
+      "title": "Leica's new flagship rangefinding binoculars use a red microLED microdisplay",
+      "abstract": "Germany-based Leica Sport Optics has launched the Geovid Max 10x42, its new flagship rangefinding hunting binoculars, which use a red active-matrix microLED microdisplay with a resolution of 640x480. Leica announced the binoculars in September 2026, and they are now available in the US for $3,999. The microLED display shows information over the view, including the distance to the target, the shot correction, the hit probability, wind data and a compass. Users can choose what to show and how to arrange it, using Leica's app. The display has five brightness levels, and can also adjust automatically using an ambient light sensor. Leica says that the information is easy to read both in bright sunlight and at dusk, but did not disclose the display's brightness.",
+      "url": "https://www.microled-info.com/leicas-new-flagship-rangefinding-binoculars-use-red-microled-microdisplay",
+      "source": "MicroLED-Info",
+      "published": "2026-12-24T13:11:04Z",
+      "authors": [],
+      "score": 9
+    },
+    {
+      "id": "url:eb3b47ea0e26e14e",
+      "kind": "news",
+      "title": "LG Display details how it halves the number of driver ICs in its 4K 165Hz OLED TV panels",
+      "abstract": "Last year we reported that LG Display planned to halve the number of display driver ICs in its OLED TV panels from 2026, to lower their cost. In a recent research paper, LG Display's engineers explain how this can be done in large 4K 165Hz OLED TVs. Their new pixel design avoids the two main problems of this method: pixels that do not charge fully, and driver ICs that run too hot. The method is called double rate driving (DRD). The driver ICs send data at twice the speed, so each of their outputs can serve two columns of sub-pixels instead of one. A 65-inch panel, for example, needs 8 driver ICs instead of 16. DRD has been common in LCDs for many years, but it was not used in OLED TVs until LG Display adopted it. For more on LG Display's OLED TV technology, its costs and its plans, see our LG Display Spotlight article .",
+      "url": "https://www.oled-info.com/lg-display-details-how-it-halves-number-driver-ics-its-4k-165hz-oled-tv-panels",
+      "source": "OLED-Info",
+      "published": "2026-12-24T10:02:39Z",
+      "authors": [],
+      "score": 8
+    },
+    {
+      "id": "url:927e386907c0daa3",
+      "kind": "news",
+      "title": "Goerpixel lights up its first OLED microdisplays, says its 12-inch production line is entering mass production",
+      "abstract": "China-based microdisplay developer Goerpixel has lit up its first OLED microdisplays, at an event in Jinan, China, on December 24. The company, an affiliate of AR and VR device maker Goertek, says that its 12-inch OLED microdisplay line has completed R&D verification and is now entering the mass production stage. According to Goerpixel, the new microdisplays offer a pixel density of over 6,000 PPI and a peak brightness of over 12,000 nits. The company joins several other producers in China that are building up OLED microdisplay capacity .",
+      "url": "https://www.oled-info.com/goerpixel-lights-its-first-oled-microdisplays-says-its-12-inch-production-line",
+      "source": "OLED-Info",
+      "published": "2026-12-25T04:00:06Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:f118f41b939cc7b1",
+      "kind": "news",
+      "title": "Xiamen University researchers reach a peak EQE of 25.7% in red InGaN microLEDs that become more efficient as they shrink",
+      "abstract": "Researchers from China's Xiamen University and the Future Display Institute of Xiamen (FDIX) have developed red InGaN microLEDs that reach a peak external quantum efficiency (EQE) of 25.7%, at 610 nm. This is higher than the 20.8% that UCSB researchers reported in October (at 619 nm) and Ingantec's result of over 20% from September. Most microLEDs lose efficiency as the chips get smaller, but the new devices become more efficient, which is important for the small pixels of AR microdisplays. The work was published in two papers. In the first, the researchers grew the LEDs on nanopatterned sapphire substrates, which reduces the stress in the GaN layers and lets more indium into the light-emitting layers. This shifts the emission further into the red: the devices reach up to 650 nm, with an EQE of over 10% near 640 nm. In the second paper, the researchers used a buffer layer with a gradually increasing indium content to reduce defects, and a distributed Bragg reflector (DBR) to extract more light. The peak EQE of these 615 nm devices rises from 13.2% in 30-micron chips to 21.5% in 2.5-micron chips.",
+      "url": "https://www.microled-info.com/xiamen-university-researchers-reach-peak-eqe-257-red-ingan-microleds-become",
+      "source": "MicroLED-Info",
+      "published": "2026-12-24T05:26:18Z",
+      "authors": [],
+      "score": 7
+    },
+    {
+      "id": "url:a5c8ff657562c73d",
+      "kind": "news",
+      "title": "Yantai Gem Chemicals, an OLED material supplier to Samsung SDI, is cleared to raise about $78 million in its IPO",
+      "abstract": "China-based Yantai Gem Chemicals , a leading supplier of intermediates for OLED materials, has received regulatory approval to go public on the Beijing Stock Exchange. It plans to raise about $78 million, to expand its production. Its parent company, Valiant , first announced its plan to spin off and list the company in 2023. The approval was granted in October and is valid for a year, but Yantai Gem has not announced a price or a listing date yet. Yantai Gem makes OLED intermediates and pre-sublimation materials, which its customers process and purify into the final materials used in OLED panels. These customers include most of the leading OLED material makers: Samsung SDI, Qnity (formerly part of DuPont), Idemitsu Kosan, SFC, Merck, LG Chem and DS Neolux. According to Sigmaintell, Yantai Gem held around 18% of the global market for such materials in 2025, down from around 23% in 2024. To see which panel makers the final materials go to, see our OLED-Info Pro report on OLED stack materials .",
+      "url": "https://www.oled-info.com/yantai-gem-chemicals-oled-material-supplier-samsung-sdi-cleared-raise-about-78",
+      "source": "OLED-Info",
+      "published": "2026-12-24T10:30:08Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:ee2cdeca5783c5d4",
+      "kind": "news",
+      "title": "BOE reportedly wins Apple's approval to supply OLED panels for the 2027 iPad Air, but not from its 8.6-Gen line",
+      "abstract": "Earlier this month we reported that BOE started producing 11-inch OLED panels for Apple's 2027 iPad Air before it received Apple's final approval. According to a new report from Korea, this gamble has paid off: Apple has now approved BOE's panels, and mass production has started at BOE's 6-Gen B12 line in Chongqing . BOE already makes OLED panels for some iPhones, but this is the first time that it enters Apple's iPad OLED supply chain. BOE also wanted to use its newer 8.6-Gen B16 line in Chengdu for the iPad Air, but this plan has fallen through for now, as the yields at B16 are still low. BOE later offered to produce the panels at B12 and assemble the display modules at B16, and Apple rejected this as well. For more on the B16 line and on BOE's long road into Apple's supply chain, see our overview of all 8.6-Gen OLED lines and our BOE Spotlight article .",
+      "url": "https://www.oled-info.com/boe-reportedly-wins-apples-approval-supply-oled-panels-2027-ipad-air-not-its-86",
+      "source": "OLED-Info",
+      "published": "2026-12-24T08:07:53Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:7296828c56126880",
+      "kind": "news",
+      "title": "Samsung Electronics reportedly slashes its OLED orders from TCL CSOT, Samsung Display to supply most Galaxy A5 panels in 2027",
+      "abstract": "In March 2026 we reported that Samsung Electronics ordered 15 million OLED panels from TCL CSOT , for its Galaxy A57 and Fan Edition (FE) smartphones. According to a new report from Korea, Samsung has now sharply cut the volume that it planned to buy. TCL CSOT is expected to supply only 2-3 million panels in 2027, and Samsung Display will continue to make most of the OLED displays for the Galaxy A5 series. TCL CSOT's panels will be used in the Galaxy A57 and in its successor, the Galaxy A58, which is planned for 2027. Samsung plans to produce around 20 million of these phones in 2027 (5.7 million A57 and 14.2 million A58). Assuming that Samsung Display and TCL CSOT are the only suppliers, Samsung Display's share will be 85-90%. For more on the two companies, see our Spotlight articles on TCL CSOT and Samsung Display .",
+      "url": "https://www.oled-info.com/samsung-electronics-reportedly-slashes-its-oled-orders-tcl-csot-samsung-display",
+      "source": "OLED-Info",
+      "published": "2026-12-24T01:21:25Z",
+      "authors": [],
+      "score": 3
+    }
+  ],
+  "errors": [],
+  "plain": "显示行业日报 | 2026-12-25\n今日 9 篇论文 · 8 条新闻\n\n【论文日报】\n\n# 显示面板论文日报 2026-12-25\n\n- 检索机构关键词: 88 个 | 时间窗口: 2026-12-22 ~ 2026-12-25 | 新增论文: 9 篇\n- ⚠️ 检索失败批次 3 个(限流), 建议检查执行日志\n\n## 一般 [Holography in flipped AdS/ℤ: another approach to dS holography](https://doi.org/10.1007/jhep12(2026)250)\n- 作者: Bin Chen, Zezhou Hu, Xin‐Cheng Mao\n- 期刊: Journal of High Energy Physics | 发表: 2026-12-22\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Motivated by the subtleties in the conventional dS/CFT correspondence, we explore analytic continuation as a constructive route to de Sitter holography. We show that quantum field theories in de Sitter space and in a spacetime that we call flipped AdS/ℤ (fAdS) are related by analytic continuation. W…\n\n## 一般 [Spin control and tunnel-sign engineering in vertically-stacked germanium quantum dots](https://doi.org/10.48550/arxiv.2612.36731)\n- 作者: Biel Martinez, Yann‐Michel Niquet, José Carlos Abadillo-Uriel\n- 期刊: arXiv | 发表: 2026-12-22\n- 技术分类: QLED/QD | 机构类别: \n- 摘要: Ge double quantum wells have been proposed as a route to unlocking quantum dot stacking along the third spatial dimension. However, independent electrostatic control of the two wells is difficult to achieve, as both are controlled by the same gate layout deposited on top. This makes the choice of de…\n\n## 一般 [Bidirectionally photo-responsive 2D PtSe2/nanocellulose for flexible and green optoelectronic synapses](https://doi.org/10.1016/j.mattod.2026.103607)\n- 作者: Youngsang Ko, Md Golam Kaium, Sang Sub Han\n- 期刊: Materials Today | 发表: 2026-12-23\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Chip-Scale Highly Nonlinear Engine for Optical Coherence Tomography](https://doi.org/10.1021/acsphotonics.6c01432)\n- 作者: Wenchao Liao, Bitao Shen, Ruoao Yang\n- 期刊: ACS Photonics | 发表: 2026-12-23\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Chip-scale integration of optical coherence tomography (OCT) represents an emerging frontier for advancing this technology. Innovations in broadband laser sources have been pivotal in propelling the evolution of OCT. Here, we introduce a highly nonlinear aluminum-gallium-arsenide-on-insulator (AlGaA…\n\n## 一般 [Diagnostic Approach to Cutaneous Manifestations of Myeloid Neoplasms: Transcending “Leukemia Cutis”](https://doi.org/10.1111/cup.70276)\n- 作者: Sam Sadigh, Annette S. Kim\n- 期刊: Journal of Cutaneous Pathology | 发表: 2026-12-23\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Clonal hematopoietic processes, including acute and chronic myeloid neoplasms, produce a broad spectrum of cutaneous manifestations that fail to be sufficiently encapsulated by the historical term, leukemia cutis. These cutaneous lesions are often clonally related to the underlying bone marrow proce…\n\n## 一般 [Effect of Yoga on Heart Rate Variability and Indicators of Arterial Stiffness in Adults: Systematic Review and Meta-Analysis](https://doi.org/10.1249/esm.0000000000000077)\n- 作者: Alexis Thrower, Caitlin A. Cheruka, Brianne Nichols\n- 期刊: Exercise Sport and Movement | 发表: 2026-12-23\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Context: A rigorous quantitative review of yoga’s effects on indicators of heart rate variability (HRV) and arterial stiffness remains lacking. Objective: The purpose of this review was to estimate the effects of yoga interventions on measures of HRV and arterial stiffness. Design: A systematic revi…\n\n## 一般 Holographic Casimir Energy: An Area Formula and O(N) Correspondence\n- 作者: Rong-Xin Miao\n- 期刊: arXiv | 发表: 2026-12-23\n- 技术分类: 显示光学 | 机构类别: \n- 摘要: We find that, like entanglement and Rényi entropy, the Casimir energy can be derived from the area of a hypersurface in AdS/CFT. Furthermore, we prove that minimal-tension AdS/BCFT and the weak-coupling limit of the normal $O(N)$ model yield identical normalized log partition functions and asymptoti…\n\n## 一般 [Integration Across Primary Liver Tumors Identifies Clinically Relevant Molecular Subtypes of Hepatocellular Carcinoma (HCC)](https://doi.org/10.1158/0008-5472.can-26-1831)\n- 作者: Renumathy Dhanasekaran, Mauro A. A. Castro, Bahar Tercan\n- 期刊: Cancer Research | 发表: 2026-12-23\n- 技术分类: 封装/模组 | 机构类别: \n- 摘要: Hepatocellular carcinoma (HCC) remains molecularly unclassified in routine care, and existing subtyping frameworks lack reproducibility, and omit the HCC–cholangiocarcinoma (CCA) continuum. By integrating somatic mutations, copy-number alterations, mRNA, lncRNA, and DNA methylation datatypes from TC…\n\n## 一般 [Photobiomodulation therapy utilizing red organic light-emitting diodes for accelerated epidermal wound repair](https://doi.org/10.1039/d6tb01832g)\n- 作者: Peng-fei Gan, Jing-Jing Shen, Shuang‐Qiao Sun\n- 期刊: Journal of Materials Chemistry B | 发表: 2027-01-01\n- 技术分类: 封装/模组 | 机构类别: \n- 摘要: Photobiomodulation therapy (PBMT) is a promising non-invasive strategy for accelerating skin wound healing. However, traditional PBMT is often hindered by non-uniform light distribution and localized thermal effects. Also, current phototherapy investigations based on organic light-emitting diode (OL…\n\n【行业新闻】\n\n显示行业日报 | 2026-12-25\n今日 9 篇论文 · 8 条新闻\n\n今日显示行业动态集中在MicroLED与OLED微显示器的量产进展，以及OLED面板供应链的调整。Goerpixel同时宣布其8英寸microLED和12英寸OLED微显示产线进入量产阶段，厦门大学在红色InGaN microLED效率上取得突破。OLED领域，LG Display通过DRD技术将4K 165Hz OLED TV面板的驱动IC数量减半，BOE获准为2027年iPad Air供应OLED面板，而三星电子大幅削减了对TCL CSOT的OLED订单。\n\n行业新闻\n\n1. Goerpixel点亮首批2.5微米microLED微显示器，称8英寸产线进入量产阶段\n   MicroLED-Info · 2026-12-24\n   Goerpixel于12月24日在济南点亮首批microLED微显示器，其8英寸microLED产线已完成研发验证并进入量产阶段。该微显示器像素间距为2.5微米（约10,000 PPI），绿色亮度超过1000万尼特，红色超过600万尼特，混合键合工艺也已量产。\n   https://www.microled-info.com/goerpixel-lights-its-first-25-micron-microled-microdisplays-says-its-8-inch\n\n2. 徕卡新款旗舰测距双筒望远镜采用红色microLED微显示器\n   MicroLED-Info · 2026-12-24\n   徕卡运动光学推出Geovid Max 10x42旗舰测距狩猎双筒望远镜，采用640x480分辨率的红色有源矩阵microLED微显示器。该产品2026年9月发布，现于美国上市，售价3,999美元，可叠加显示距离、射击修正、命中概率、风数据和指南针等信息。\n   https://www.microled-info.com/leicas-new-flagship-rangefinding-binoculars-use-red-microled-microdisplay\n\n3. LG Display详解如何将4K 165Hz OLED TV面板的驱动IC数量减半\n   OLED-Info · 2026-12-24\n   LG Display工程师在论文中解释了如何在大尺寸4K 165Hz OLED TV中通过双倍速率驱动（DRD）将驱动IC数量减半，并避免像素充电不足和驱动IC过热问题。以65英寸面板为例，驱动IC数量从16颗减少到8颗。\n   https://www.oled-info.com/lg-display-details-how-it-halves-number-driver-ics-its-4k-165hz-oled-tv-panels\n\n4. Goerpixel点亮首批OLED微显示器，称12英寸产线进入量产阶段\n   OLED-Info · 2026-12-25\n   Goerpixel于12月24日在济南点亮首批OLED微显示器，其12英寸OLED微显示产线已完成研发验证并进入量产阶段。新微显示器像素密度超过6,000 PPI，峰值亮度超过12,000尼特。\n   https://www.oled-info.com/goerpixel-lights-its-first-oled-microdisplays-says-its-12-inch-production-line\n\n5. 厦门大学研究人员在红色InGaN microLED中实现25.7%的峰值EQE，且尺寸缩小效率提升\n   MicroLED-Info · 2026-12-24\n   厦门大学与厦门未来显示研究院（FDIX）研究人员开发出红色InGaN microLED，在610 nm波长下峰值外量子效率（EQE）达25.7%，高于UCSB的20.8%和Ingantec的超过20%。该器件在芯片尺寸缩小时效率反而提升，研究通过纳米图案蓝宝石衬底和渐变缓冲层等方法实现，成果发表于两篇论文。\n   https://www.microled-info.com/xiamen-university-researchers-reach-peak-eqe-257-red-ingan-microleds-become\n\n6. 三星SDI的OLED材料供应商烟台杰美化学获准IPO，拟募资约7800万美元\n   OLED-Info · 2026-12-24\n   中国OLED材料中间体供应商烟台杰美化学获监管批准在北京证券交易所上市，计划募资约7800万美元用于扩产。其客户包括三星SDI、Qnity、出光兴产、SFC、默克、LG化学和DS Neolux等主要OLED材料厂商，据Sigmaintell数据其2025年全球市场份额约18%。\n   https://www.oled-info.com/yantai-gem-chemicals-oled-material-supplier-samsung-sdi-cleared-raise-about-78\n\n7. BOE据报获苹果批准为2027年iPad Air供应OLED面板，但并非来自其8.6代线\n   OLED-Info · 2026-12-24\n   据韩国报道，苹果已批准BOE为2027年iPad Air供应OLED面板，量产已在BOE重庆6代B12线启动，这是BOE首次进入苹果iPad OLED供应链。BOE原计划使用成都8.6代B16线，但因良率仍低而暂时落空，其提出的在B12生产面板、B16组装模组的方案也被苹果拒绝。\n   https://www.oled-info.com/boe-reportedly-wins-apples-approval-supply-oled-panels-2027-ipad-air-not-its-86\n\n8. 三星电子据报大幅削减对TCL CSOT的OLED订单，2027年Galaxy A5系列面板主要由三星显示供应\n   OLED-Info · 2026-12-24\n   据韩国报道，三星电子大幅削减了原计划从TCL CSOT采购的OLED面板量，TCL CSOT预计2027年仅供应200-300万片，用于Galaxy A57及其继任者Galaxy A58。三星计划2027年生产约2000万部相关手机（A57约570万部、A58约1420万部），若仅三星显示和TCL CSOT供货，三星显示份额将达85-90%。\n   https://www.oled-info.com/samsung-electronics-reportedly-slashes-its-oled-orders-tcl-csot-samsung-display\n"
+}
