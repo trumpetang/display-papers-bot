@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T04:00:01Z",
+  "digest": {
+    "overview": "今日三条新闻均围绕三星显示将在CES 2027展示的QD-OLED显示器面板展开，重点包括刷新率突破1000Hz、5K分辨率以及可切换刷新率模式。这些面板覆盖电竞、游戏和办公等场景，显示QD-OLED正加速向高刷新率与高分辨率方向扩展。",
+    "papers": [],
+    "news": [
+      {
+        "id": "url:986fea3c4babaf4c",
+        "kind": "news",
+        "title_zh": "三星显示公开可切换画质与速度的QD-OLED",
+        "summary_zh": "三星显示开发了可依据游戏类型分三档切换屏幕分辨率与刷新率的OLED显示器面板，并称这是首次将该技术应用于OLED显示器。三星显示宣布将于CES 2027公开采用“三重模式”的31.5英寸QD-OLED面板，搭载该模式的微星显示器支持4K（3840×2160）。",
+        "why": "该技术使单一QD-OLED显示器可兼顾画质与响应速度，有望推动电竞与游戏显示器面板的差异化竞争。",
+        "tags": [
+          "QD-OLED",
+          "显示器面板",
+          "刷新率",
+          "CES 2027"
+        ]
+      },
+      {
+        "id": "url:44a41da768aee83f",
+        "kind": "news",
+        "title_zh": "三星显示将在CES 2027首次公开1,100Hz OLED显示器面板及5K QD-OLED",
+        "summary_zh": "三星显示宣布将在CES 2027展示多款QD-OLED显示器面板，其中27英寸面板刷新率达1,100Hz，三星称其为首款支持如此高刷新率的OLED面板。此前最快的OLED显示器为LG Display面板实现的720Hz；三星显示还将展示31.5英寸5K面板、31.5英寸三重刷新率模式4K游戏面板、24.5英寸560Hz电竞面板和49英寸超宽办公面板。",
+        "why": "1,100Hz面板将OLED显示器刷新率上限从720Hz大幅提升，可能加剧高端电竞显示器面板的规格竞争。",
+        "tags": [
+          "QD-OLED",
+          "刷新率",
+          "5K",
+          "CES 2027"
+        ]
+      },
+      {
+        "id": "url:9bdb4d619a130f9e",
+        "kind": "news",
+        "title_zh": "2027年QD-OLED显示器面板最高将达5K或1100Hz",
+        "summary_zh": "报道称2027年QD-OLED显示器面板将最高达到5K分辨率或1100Hz刷新率。该面板被称为首款突破1000Hz门槛的OLED。",
+        "why": "若该规格落地，将推动QD-OLED显示器向超高刷新率与高分辨率两端扩展，影响高端显示器面板的产品规划。",
+        "tags": [
+          "QD-OLED",
+          "刷新率",
+          "5K",
+          "显示器面板"
+        ]
+      }
+    ],
+    "trends": [
+      "QD-OLED显示器面板刷新率持续提升，并出现突破1000Hz的规划",
+      "QD-OLED显示器面板向5K等高分辨率扩展",
+      "三星显示在CES 2027集中展示多尺寸、多场景QD-OLED显示器面板"
+    ]
+  },
+  "items": [
+    {
+      "id": "url:986fea3c4babaf4c",
+      "kind": "news",
+      "title": "삼성D, 화질·속도 골라 쓰는 QD-OLED 공개",
+      "abstract": "삼성디스플레이가 화면 해상도와 주사율을 게임 장르에 따라 세 단계로 바꿀 수 있는 유기발광다이오드(OLED) 모니터용 패널을 개발했다. 화질을 중시하는 게임부터 순간적인 반응 속도가 중요한 게임까지 하나의 모니터로 즐길 수 있도록 한 것이다. OLED 모니터에 이 같은 기술을 적용한 것은 처음이다.삼성디스플레이는 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 '트리플 모드'를 적용한 31.5인치 퀀텀닷(QD)-OLED 패널을 공개한다고 27일 밝혔다. 트리플 모드를 적용한 대만 MSI의 모니터는 4K(3840×2160)",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67413",
+      "source": "The Elec",
+      "published": "2026-12-28T09:24:44Z",
+      "authors": [],
+      "score": 8
+    },
+    {
+      "id": "url:44a41da768aee83f",
+      "kind": "news",
+      "title": "Samsung Display to unveil the first 1,100Hz OLED monitor panel at CES 2027, as well as a 5K QD-OLED",
+      "abstract": "Samsung Display announced that it will unveil several new QD-OLED monitor panels at CES 2027, led by a 27-inch panel that reaches a refresh rate of 1,100Hz. Samsung says that this is the first OLED panel to support such a high refresh rate. Until now, the fastest OLED monitors reached 720Hz, with panels made by LG Display . The company will also show a 31.5-inch 5K panel, a 31.5-inch 4K gaming panel with three refresh rate modes, a 24.5-inch 560Hz panel for esports, and an ultra-wide 49-inch panel for office work. For more on the technology behind these panels, its advantages and its challenges, see our article on the past, present and future of the QD-OLED architecture .",
+      "url": "https://www.oled-info.com/samsung-display-unveil-first-1100hz-oled-monitor-panel-ces-2027-well-5k-qd-oled",
+      "source": "OLED-Info",
+      "published": "2026-12-27T12:16:28Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:9bdb4d619a130f9e",
+      "kind": "news",
+      "title": "2027 QD-OLED monitor panels to hit up to 5K or 1100Hz",
+      "abstract": "First OLED to break the 1000Hz barrier",
+      "url": "https://www.flatpanelshd.com/news.php?subaction=showfull&id=1798348483",
+      "source": "FlatpanelsHD",
+      "published": "2026-12-27T04:21:00Z",
+      "authors": [],
+      "score": 6
+    }
+  ],
+  "errors": [],
+  "plain": "显示行业日报 | 2026-12-28\n今日 6 篇论文 · 3 条新闻\n\n【论文日报】\n\n# 显示面板论文日报 2026-12-28\n\n- 检索机构关键词: 88 个 | 时间窗口: 2026-12-25 ~ 2026-12-28 | 新增论文: 6 篇\n\n## 一般 [LIVERPLAN: A Stage-Adaptive Immersive Visual Analytics Framework for Anatomical Liver Surgical Planning](https://doi.org/10.1109/tvcg.2026.3767991)\n- 作者: Qixuan Liu, Shi Qiu, Xiwen Wu\n- 期刊: IEEE Transactions on Visualization and Computer Graphics | 发表: 2026-12-25\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Anatomical liver resection (ALR) surgery is the most important treatment for liver cancer, yet preoperative planning demands complex, multi-stage clinical reasoning under competing safety constraints. Current 2D desktop tools are not well equipped to support this process, exhibiting three fundamenta…\n\n## 一般 [Conjugation Location-Dependent Stability Shifts in Antibody-Drug Conjugate Mimics Revealed by Collision-Induced Unfolding](https://doi.org/10.1021/jasms.6c00335)\n- 作者: Nicole A. Rivera-Fuentes, Addison E. Bergman, Brandon T. Ruotolo\n- 期刊: Journal of the American Society for Mass Spectrometry | 发表: 2026-12-26\n- 技术分类: 封装/模组 | 机构类别: \n- 摘要: Antibody-drug conjugates (ADCs) represent an emerging class of biotherapeutics that allow the site-specific delivery of bioactive agents. However, ADC production often results in several proteoforms, producing variations in drug-to-antibody ratio (DAR) and site of conjugation. Current analytical too…\n\n## 一般 [Detachable light-induced self-written optical waveguides and optical self-couplings](https://doi.org/10.1117/1.oe.65.12.127106)\n- 作者: M. Ichioka, Tomoya Takizawa, Hayato Kakurai\n- 期刊: Optical Engineering | 发表: 2026-12-26\n- 技术分类: 显示光学 | 机构类别: \n- 摘要: In this study, light-induced self-written (LISW) optical waveguides, incorporating a host–guest self-healing acrylate monomer, were investigated to evaluate their flexibility, reconnectability, and optical properties. Specifically, the influence of the material composition on the waveguide character…\n\n## 一般 [ISG-positive hepatocytes regulate the liver clock during arousal from torpor](https://doi.org/10.1093/nsr/nwag798)\n- 作者: Wenjie Huang, Jiayu Liao, Wenjun Deng\n- 期刊: National Science Review | 发表: 2026-12-26\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Mammalian hibernation is a remarkable physiological adaptation with broad biomedical applications, characterized by repeated torpor-arousal cycles. However, the regulatory mechanisms underlying periodic arousals remain elusive. Here, we employed hibernating bats as a model to dissect the molecular d…\n\n## 一般 [Programming π-Conjugated Molecular Crystals: From Packing to Static, Elastic, and Dynamic Functions](https://doi.org/10.1093/chemle/upag264)\n- 作者: Shotaro Hayashi, Yuto Hino, Keisuke Shimada\n- 期刊: Chemistry Letters | 发表: 2026-12-26\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: π-Conjugated molecular crystals exhibit diverse optical, mechanical, and dynamic functions that emerge from the hierarchical relationship between molecular structure, intermolecular interactions, and crystal packing. This Highlight Review summarizes molecular design strategies for programming such f…\n\n## 一般 [Relative Clause Processing in Chinese](https://doi.org/10.1093/9780197851463.003.1017)\n- 作者: Chin‐Lung Yang\n- 期刊: Oxford University Press eBooks | 发表: 2026-12-26\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Summary Studies of relative clause (RC) processing in Chinese are motivated by the language’s head-final RC structure. Chinese displays a distinctive “mixed-headed” profile: its basic clausal word order is head-initial subject–verb–object, as in English, while its nominal phrases are strictly head-f…\n\n【行业新闻】\n\n显示行业日报 | 2026-12-28\n今日 6 篇论文 · 3 条新闻\n\n今日三条新闻均围绕三星显示将在CES 2027展示的QD-OLED显示器面板展开，重点包括刷新率突破1000Hz、5K分辨率以及可切换刷新率模式。这些面板覆盖电竞、游戏和办公等场景，显示QD-OLED正加速向高刷新率与高分辨率方向扩展。\n\n行业新闻\n\n1. 三星显示公开可切换画质与速度的QD-OLED\n   The Elec · 2026-12-28\n   三星显示开发了可依据游戏类型分三档切换屏幕分辨率与刷新率的OLED显示器面板，并称这是首次将该技术应用于OLED显示器。三星显示宣布将于CES 2027公开采用“三重模式”的31.5英寸QD-OLED面板，搭载该模式的微星显示器支持4K（3840×2160）。\n   https://www.thelec.kr/news/articleView.html?idxno=67413\n\n2. 三星显示将在CES 2027首次公开1,100Hz OLED显示器面板及5K QD-OLED\n   OLED-Info · 2026-12-27\n   三星显示宣布将在CES 2027展示多款QD-OLED显示器面板，其中27英寸面板刷新率达1,100Hz，三星称其为首款支持如此高刷新率的OLED面板。此前最快的OLED显示器为LG Display面板实现的720Hz；三星显示还将展示31.5英寸5K面板、31.5英寸三重刷新率模式4K游戏面板、24.5英寸560Hz电竞面板和49英寸超宽办公面板。\n   https://www.oled-info.com/samsung-display-unveil-first-1100hz-oled-monitor-panel-ces-2027-well-5k-qd-oled\n\n3. 2027年QD-OLED显示器面板最高将达5K或1100Hz\n   FlatpanelsHD · 2026-12-27\n   报道称2027年QD-OLED显示器面板将最高达到5K分辨率或1100Hz刷新率。该面板被称为首款突破1000Hz门槛的OLED。\n   https://www.flatpanelshd.com/news.php?subaction=showfull&id=1798348483\n"
+}
