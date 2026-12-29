@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T05:23:40Z",
+  "digest": {
+    "overview": "今日新闻聚焦MicroLED与OLED技术进展：MicroLED在智能眼镜全彩化、晶圆检测效率上取得突破；OLED领域则关注材料升级、AR用OLEDoS合作以及多原色显示趋势。同时，KDIA预测2027年OLED显示器与笔记本面板市场将增长30%，而整体显示市场持平。",
+    "papers": [],
+    "news": [
+      {
+        "id": "url:faa017d14a6a6727",
+        "kind": "news",
+        "title_zh": "为什么大多数microLED智能眼镜只显示绿色，实现全彩需要什么？",
+        "summary_zh": "目前市场上大多数microLED智能眼镜仅显示绿色，但行业正在推动全彩化。RayNeo发布了0.15 cc全彩microLED光引擎，Goerpixel点亮了首款2.5微米microLED微显示器，厦门大学研究人员报告红色InGaN microLED峰值效率达25.7%。",
+        "why": "全彩microLED微显示技术的突破将推动智能眼镜从单色向全彩升级，拓展AR/VR应用场景。",
+        "tags": [
+          "MicroLED",
+          "智能眼镜",
+          "全彩显示",
+          "微显示"
+        ]
+      },
+      {
+        "id": "url:c585b195a5f18fc8",
+        "kind": "news",
+        "title_zh": "KDIA：2027年OLED显示器与笔记本面板市场将增长30%，而整体显示市场持平",
+        "summary_zh": "韩国显示产业协会（KDIA）预计，2027年显示器和笔记本用OLED面板市场将增长约30%，从33亿美元增至43亿美元；汽车OLED将增长33%，从9亿美元增至12亿美元。整体显示市场预计仅增长0.1%至1296亿美元，折叠手机OLED市场增长4%，智能手机OLED市场2026年下降5.3%至377亿美元，但LTPO等高端OLED增长8.9%至280亿美元。",
+        "why": "OLED在IT和汽车领域的渗透加速，将带动相关面板产业链需求，而高端技术（如LTPO）成为增长亮点。",
+        "tags": [
+          "OLED",
+          "市场预测",
+          "显示器",
+          "笔记本"
+        ]
+      },
+      {
+        "id": "url:05d0a5e7d017a638",
+        "kind": "news",
+        "title_zh": "海目星推出非接触式EL检测系统，11分钟测试整片4英寸microLED晶圆",
+        "summary_zh": "中国激光设备制造商海目星激光科技推出了一款非接触式电致发光（EL）检测系统，可在约11分钟内测试整片4英寸晶圆上的所有microLED芯片。该系统通过外部电极在空气间隙产生电场使芯片发光，无需探针接触，据称是中国首款此类系统。",
+        "why": "非接触式EL检测可提高microLED晶圆测试效率并减少芯片损伤，有助于加速microLED量产进程。",
+        "tags": [
+          "MicroLED",
+          "检测设备",
+          "晶圆测试",
+          "非接触式"
+        ]
+      },
+      {
+        "id": "url:884c43ba2ac0ece7",
+        "kind": "news",
+        "title_zh": "苹果批准三星显示为20周年iPhone开发的下一代OLED材料M17",
+        "summary_zh": "苹果已批准三星显示的下一代OLED材料集M17用于iPhone 20周年模型。M17在绿色发光层应用了磷光敏化荧光（PSF）技术以提高色域，面板量产批准预计在明年5-6月进行。",
+        "why": "苹果对M17材料的批准将推动OLED材料技术升级，并影响三星显示在高端OLED供应链中的地位。",
+        "tags": [
+          "OLED",
+          "材料",
+          "苹果",
+          "三星显示"
+        ]
+      },
+      {
+        "id": "url:7fdc7f41efbd8366",
+        "kind": "news",
+        "title_zh": "多原色显示回归：第四种颜色对OLED显示和材料制造商意味着什么",
+        "summary_zh": "BOE、TCL华星、海信和LG等显示制造商近期推出了增加第四种颜色（青色）的LCD电视或面板，宣称色域超过BT.2020标准。LG将在2027年1月的CES上展示首款此类电视，预计展会上将出现更多多原色显示产品。",
+        "why": "多原色显示趋势可能推动OLED显示、叠层架构及OLED材料制造商的技术创新和产品升级。",
+        "tags": [
+          "多原色显示",
+          "OLED",
+          "LCD",
+          "色域"
+        ]
+      },
+      {
+        "id": "url:95536384256b1bc0",
+        "kind": "news",
+        "title_zh": "三星显示与EverySight共同开发OLEDoS AR眼镜",
+        "summary_zh": "三星显示与AR眼镜专业公司EverySight签署谅解备忘录，共同开发和营销AR眼镜用显示器。双方将结合三星显示的RGB OLEDoS与EverySight的高效图像投射技术“BEAM”，应用于EverySight的日常AR眼镜“Maverick AI”，计划明年上半年公开试制品。",
+        "why": "三星显示首次与AR眼镜企业合作，将推动OLEDoS在AR眼镜中的应用，加速下一代AR显示解决方案商业化。",
+        "tags": [
+          "OLEDoS",
+          "AR眼镜",
+          "三星显示",
+          "合作"
+        ]
+      },
+      {
+        "id": "url:21f7a6e7a2c9daca",
+        "kind": "news",
+        "title_zh": "三星显示重组下一代显示研发，将喷墨打印和QD-EL团队移至显示研究中心",
+        "summary_zh": "三星显示首席技术官Changhee Lee已辞职，经过11月重组，大部分直接向CTO汇报的研发部门现归属于显示研究中心。这些部门开发大尺寸显示下一代技术，包括喷墨打印OLED和QD-EL（电致发光量子点），QD-EL团队现属于中心的过程研究团队。",
+        "why": "研发组织调整可能影响三星显示在喷墨打印OLED和QD-EL等下一代显示技术的推进节奏和资源分配。",
+        "tags": [
+          "三星显示",
+          "研发重组",
+          "喷墨打印",
+          "QD-EL"
+        ]
+      }
+    ],
+    "trends": [
+      "MicroLED技术向全彩化和高效检测方向发展，推动智能眼镜和微显示应用",
+      "OLED市场在IT和汽车领域增长显著，高端技术（如LTPO、PSF）成为差异化关键",
+      "多原色显示和AR用OLEDoS等新型显示方案受到行业关注，产业链合作加强"
+    ]
+  },
+  "items": [
+    {
+      "id": "url:faa017d14a6a6727",
+      "kind": "news",
+      "title": "Why do most microLED smart glasses show only green, and what will it take to get full color?",
+      "abstract": "Most microLED smart glasses on the market show a single color: green. December's news shows how the industry is working to change that. RayNeo unveiled a 0.15 cc full-color microLED light engine for its next AI glasses, Goerpixel lit up its first 2.5-micron microLED microdisplays , and researchers at Xiamen University reported a peak efficiency of 25.7% for red InGaN microLEDs. Here are five questions about these displays, answered with our MicroLED and OLED Microdisplays Market Report and our recent news. Our report's device list now includes over 20 microLED glasses and headsets, from Xiaomi's 2021 Smart Glasses to recent models by Even Realities, Rokid, RayNeo, XGIMI and Lenovo. Most of the commercial models show green only, many of them with JBD's 0.13-inch VGA panel, while full-color models such as the RayNeo X3 Pro are still the minority.",
+      "url": "https://www.microled-info.com/why-do-most-microled-smart-glasses-show-only-green-and-what-will-it-take-get",
+      "source": "MicroLED-Info",
+      "published": "2026-12-28T07:34:17Z",
+      "authors": [],
+      "score": 10
+    },
+    {
+      "id": "url:c585b195a5f18fc8",
+      "kind": "news",
+      "title": "KDIA: OLED monitor and laptop panel market to grow 30% in 2027, while the total display market remains flat",
+      "abstract": "The Korea Display Industry Association (KDIA) expects the OLED panel market for monitors and laptops to grow by about 30% in 2027, from $3.3 billion to $4.3 billion. Automotive OLEDs will grow by 33%, from $900 million to $1.2 billion, according to Omdia data quoted by the association. The display market as a whole will hardly change: the KDIA expects it to reach $129.6 billion in 2027, up only 0.1% from 2026. The foldable phone OLED market will grow much more slowly, by 4%, from $4.7 billion to $4.9 billion. The total smartphone OLED market declined by 5.3% in 2026, to $37.7 billion, but OLEDs with high-end technologies such as LTPO still grew by 8.9%, to $28 billion. Our article on the balance of power in the OLED industry looks at how Korea and China compete in these markets.",
+      "url": "https://www.oled-info.com/kdia-oled-monitor-and-laptop-panel-market-grow-30-2027-while-total-display",
+      "source": "OLED-Info",
+      "published": "2026-12-28T14:42:43Z",
+      "authors": [],
+      "score": 8
+    },
+    {
+      "id": "url:05d0a5e7d017a638",
+      "kind": "news",
+      "title": "Hymson launches a non-contact EL inspection system that tests a full 4-inch microLED wafer in 11 minutes",
+      "abstract": "China-based laser equipment maker Hymson Laser Technology has launched an inspection system that tests all the microLED chips on a wafer without touching them. The system uses non-contact electroluminescence (EL), and Hymson says that it takes about 11 minutes to test a full 4-inch wafer. According to the company, this is the first system of its kind to be developed in China. In a standard EL test, probes touch the electrodes of each chip to light it up, which is slow and can damage the chips. Photoluminescence (PL) inspection is fast and does not touch the chips, but it only detects defects in the light-emitting layer, so it can miss other faults. In Hymson's system, an external electrode creates an electric field across an air gap, and the field makes the chips light up. The electrode does not inject charge carriers into the chips.",
+      "url": "https://www.microled-info.com/hymson-launches-non-contact-el-inspection-system-tests-full-4-inch-microled",
+      "source": "MicroLED-Info",
+      "published": "2026-12-28T13:39:00Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:884c43ba2ac0ece7",
+      "kind": "news",
+      "title": "애플, 20주년 아이폰용 삼성D 차세대 OLED 소재 'M17' 승인",
+      "abstract": "애플이 아이폰 20주년 모델용으로 삼성디스플레이의 차세대 유기발광다이오드(OLED) 재료세트 M17을 승인한 것으로 확인됐다.M17은 녹색 발광층에 인광감광형 형광(PSF) 기술을 적용해 색재현율을 높인 것이 특징이다.29일 업계에 따르면 애플은 최근 아이폰 20주년 모델용 OLED 재료세트 M17의 소재 적용을 승인했다. 패널 양산 승인은 내년 5~6월께 이뤄질 것으로 보인다. OLED는 양산에 앞서 소재 승인과 패널 승인 절차를 거친다. 통상 신규 소재는 완제품 출시 6개월~1년 전에 1차 승인을 받고 완성된 패널은 양산 1~2",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67541",
+      "source": "The Elec",
+      "published": "2026-12-29T14:17:25Z",
+      "authors": [],
+      "score": 5
+    },
+    {
+      "id": "url:7fdc7f41efbd8366",
+      "kind": "news",
+      "title": "Multi-primary displays are back: what a fourth color could mean for OLED displays and material makers",
+      "abstract": "In recent months, several display makers have started to look beyond red, green and blue. BOE, TCL CSOT, Hisense and LG have all unveiled LCD TVs or TV panels that add a fourth color, cyan, and advertise a color gamut that is wider than the BT.2020 standard. LG will show its first such TV at CES 2027 in January, and we expect to see more of these multi-primary displays at the show. The idea is not new. Sharp's Quattron TVs added a yellow subpixel back in 2010, and OLED developers have been suggesting a fourth subpixel for just as long. In this article we look at the history of multi-primary displays, why they are coming back, what the color gamut claims really mean, and what this trend could mean for OLED displays, tandem architectures and OLED material makers.",
+      "url": "https://www.oled-info.com/multi-primary-displays-are-back-what-fourth-color-could-mean-oled-displays-and",
+      "source": "OLED-Info",
+      "published": "2026-12-28T04:00:05Z",
+      "authors": [],
+      "score": 5
+    },
+    {
+      "id": "url:95536384256b1bc0",
+      "kind": "news",
+      "title": "삼성D, 에브리사이트와 올레도스 AR 글라스 개발",
+      "abstract": "삼성디스플레이가 증강현실(AR) 글라스 전문기업 에브리사이트와 차세대 디스플레이 솔루션을 개발한다. 삼성디스플레이는 에브리사이트와 AR 글라스용 디스플레이 공동 개발과 마케팅을 위한 양해각서(MOU)를 체결했다고 29일 밝혔다. AR 글라스 기업과 MOU를 맺은 것은 이번이 처음이다.양사는 삼성디스플레이의 적녹청(RGB) 올레도스(OLEDoS)와 에브리사이트의 고효율 영상 투사 기술인 '빔(BEAM)'을 결합한다. 이를 에브리사이트의 일상용 AR 글라스 '매버릭 AI'에 시험 적용해 내년 상반기 시제품을 공개할 예정이다.에브리사이트",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67498",
+      "source": "The Elec",
+      "published": "2026-12-29T09:10:22Z",
+      "authors": [],
+      "score": 2
+    },
+    {
+      "id": "url:21f7a6e7a2c9daca",
+      "kind": "news",
+      "title": "Samsung Display reorganizes its next-generation display R&D, moving its inkjet printing and QD-EL teams to its display research center",
+      "abstract": "Samsung Display's CTO, Changhee Lee, has stepped down, according to industry sources in Korea. Following a reorganization in November, most of the R&D units that reported directly to the CTO are now part of the company's Display Research Center. These units develop next-generation technologies for large displays, including inkjet-printed OLEDs and QD-EL (emissive quantum dots). The QD-EL team is now part of the center's Process Research Team. Shinae Jun, a quantum dot expert who moved to Samsung Display from Samsung Electronics' SAIT research institute about a year ago, has also stepped down (QuantumDots-Info has more details ). As for inkjet-printed OLEDs, Samsung was reportedly in talks to build a pilot line in October, and our premium article looks at whether inkjet printing is coming back .",
+      "url": "https://www.oled-info.com/samsung-displays-cto-steps-down-company-reorganizes-its-next-generation-display",
+      "source": "OLED-Info",
+      "published": "2026-12-28T05:15:36Z",
+      "authors": [],
+      "score": 2
+    }
+  ],
+  "errors": [],
+  "plain": "显示行业日报 | 2026-12-29\n今日 2 篇论文 · 7 条新闻\n\n【论文日报】\n\n# 显示面板论文日报 2026-12-29\n\n- 检索机构关键词: 88 个 | 时间窗口: 2026-12-26 ~ 2026-12-29 | 新增论文: 2 篇\n\n## 一般 [Mass spectrometry of intact inorganic nanoparticles: Recent progress and future prospects](https://doi.org/10.1002/bkcs.70311)\n- 作者: Dongyeon Ro, Sanghwang Park, Jongcheol Seo\n- 期刊: Bulletin of the Korean Chemical Society | 发表: 2026-12-27\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Particle size, composition, crystal structure, and surface chemistry strongly influence the properties and performance of inorganic nanoparticles. Precise characterization of these factors is therefore important for understanding and controlling nanoparticle behavior. Unlike conventional analytical …\n\n## 一般 [Ultrafast spectroscopy of intraband transitions in colloidal quantum dots](https://doi.org/10.1002/bkcs.70312)\n- 作者: Seok In Lee, Youbin Ahn, Joong Won Shim\n- 期刊: Bulletin of the Korean Chemical Society | 发表: 2026-12-27\n- 技术分类: QLED/QD | 机构类别: \n- 摘要: Colloidal quantum dots (QDs) are widely used in optoelectronic devices, yet the dynamics of electrons within the conduction band (CB) remain far less understood than the interband (band‐gap) transitions that most spectroscopic studies address. In interband‐excited QDs, CB electron relaxation is coup…\n\n【行业新闻】\n\n显示行业日报 | 2026-12-29\n今日 2 篇论文 · 7 条新闻\n\n今日新闻聚焦MicroLED与OLED技术进展：MicroLED在智能眼镜全彩化、晶圆检测效率上取得突破；OLED领域则关注材料升级、AR用OLEDoS合作以及多原色显示趋势。同时，KDIA预测2027年OLED显示器与笔记本面板市场将增长30%，而整体显示市场持平。\n\n行业新闻\n\n1. 为什么大多数microLED智能眼镜只显示绿色，实现全彩需要什么？\n   MicroLED-Info · 2026-12-28\n   目前市场上大多数microLED智能眼镜仅显示绿色，但行业正在推动全彩化。RayNeo发布了0.15 cc全彩microLED光引擎，Goerpixel点亮了首款2.5微米microLED微显示器，厦门大学研究人员报告红色InGaN microLED峰值效率达25.7%。\n   https://www.microled-info.com/why-do-most-microled-smart-glasses-show-only-green-and-what-will-it-take-get\n\n2. KDIA：2027年OLED显示器与笔记本面板市场将增长30%，而整体显示市场持平\n   OLED-Info · 2026-12-28\n   韩国显示产业协会（KDIA）预计，2027年显示器和笔记本用OLED面板市场将增长约30%，从33亿美元增至43亿美元；汽车OLED将增长33%，从9亿美元增至12亿美元。整体显示市场预计仅增长0.1%至1296亿美元，折叠手机OLED市场增长4%，智能手机OLED市场2026年下降5.3%至377亿美元，但LTPO等高端OLED增长8.9%至280亿美元。\n   https://www.oled-info.com/kdia-oled-monitor-and-laptop-panel-market-grow-30-2027-while-total-display\n\n3. 海目星推出非接触式EL检测系统，11分钟测试整片4英寸microLED晶圆\n   MicroLED-Info · 2026-12-28\n   中国激光设备制造商海目星激光科技推出了一款非接触式电致发光（EL）检测系统，可在约11分钟内测试整片4英寸晶圆上的所有microLED芯片。该系统通过外部电极在空气间隙产生电场使芯片发光，无需探针接触，据称是中国首款此类系统。\n   https://www.microled-info.com/hymson-launches-non-contact-el-inspection-system-tests-full-4-inch-microled\n\n4. 苹果批准三星显示为20周年iPhone开发的下一代OLED材料M17\n   The Elec · 2026-12-29\n   苹果已批准三星显示的下一代OLED材料集M17用于iPhone 20周年模型。M17在绿色发光层应用了磷光敏化荧光（PSF）技术以提高色域，面板量产批准预计在明年5-6月进行。\n   https://www.thelec.kr/news/articleView.html?idxno=67541\n\n5. 多原色显示回归：第四种颜色对OLED显示和材料制造商意味着什么\n   OLED-Info · 2026-12-28\n   BOE、TCL华星、海信和LG等显示制造商近期推出了增加第四种颜色（青色）的LCD电视或面板，宣称色域超过BT.2020标准。LG将在2027年1月的CES上展示首款此类电视，预计展会上将出现更多多原色显示产品。\n   https://www.oled-info.com/multi-primary-displays-are-back-what-fourth-color-could-mean-oled-displays-and\n\n6. 三星显示与EverySight共同开发OLEDoS AR眼镜\n   The Elec · 2026-12-29\n   三星显示与AR眼镜专业公司EverySight签署谅解备忘录，共同开发和营销AR眼镜用显示器。双方将结合三星显示的RGB OLEDoS与EverySight的高效图像投射技术“BEAM”，应用于EverySight的日常AR眼镜“Maverick AI”，计划明年上半年公开试制品。\n   https://www.thelec.kr/news/articleView.html?idxno=67498\n\n7. 三星显示重组下一代显示研发，将喷墨打印和QD-EL团队移至显示研究中心\n   OLED-Info · 2026-12-28\n   三星显示首席技术官Changhee Lee已辞职，经过11月重组，大部分直接向CTO汇报的研发部门现归属于显示研究中心。这些部门开发大尺寸显示下一代技术，包括喷墨打印OLED和QD-EL（电致发光量子点），QD-EL团队现属于中心的过程研究团队。\n   https://www.oled-info.com/samsung-displays-cto-steps-down-company-reorganizes-its-next-generation-display\n"
+}
