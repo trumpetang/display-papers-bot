@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T04:18:38Z",
+  "digest": {
+    "overview": "今日显示行业动态集中在OLED技术扩展与产业链投资：三星显示与Everysight合作开发AR用OLED微显示方案，三星电子推出49英寸360Hz OLED游戏显示器，同时韩国显示产业协会预计2027年全球显示市场规模与2026年基本持平。此外，设备与材料端也有新进展，包括YAS接近获得BOE OLED蒸镀设备订单，以及Noctiluca融资建设自有OLED器件实验室。",
+    "papers": [],
+    "news": [
+      {
+        "id": "url:5a7dc9f86da957a4",
+        "kind": "news",
+        "title_zh": "三星显示与Everysight合作，将其直接发光OLED微显示器引入AR眼镜",
+        "summary_zh": "三星显示与AR眼镜及光学开发商Everysight签署MOU，将联合开发和销售用于AR眼镜的显示方案，该方案结合三星的直接发光OLED微显示器（RGB OLEDoS）与Everysight的投影光学。双方将在Everysight新款Maverick AI智能眼镜上测试该方案，并计划于2027年上半年展示原型机。",
+        "why": "这是三星显示首次与AR眼镜公司达成此类协议，若项目成功，三星可能取代索尼成为Everysight的OLED微显示器供应商，影响AR眼镜显示供应链格局。",
+        "tags": [
+          "OLED微显示",
+          "AR眼镜",
+          "三星显示",
+          "供应链"
+        ]
+      },
+      {
+        "id": "url:3684d0b050195466",
+        "kind": "news",
+        "title_zh": "OLED Library持续扩充，OLED-Info Pro客户现可访问超过280份文档",
+        "summary_zh": "OLED-Info Pro的OLED Library文档库自9月上次更新以来新增18份文档，并加入OLED Leaders系列文章，目前收录超过280份文档。最新上传包括Universal Display投资者演示、Fraunhofer IPMS关于OLED微显示器的两份文档、Coherent的LineBeam激光系统数据表以及Hirata公司手册。",
+        "why": "该文档库的扩充为OLED产业链企业提供了更丰富的技术资料与市场信息，有助于行业研究与决策。",
+        "tags": [
+          "OLED",
+          "行业资料",
+          "文档库"
+        ]
+      },
+      {
+        "id": "url:fa32c42b1d631900",
+        "kind": "news",
+        "title_zh": "YAS即将获得中国BOE价值300亿韩元的OLED设备订单",
+        "summary_zh": "YAS被选为中国BOE合肥中大型OLED中试线蒸镀机改造项目的供应商，项目包括改造现有蒸镀机和新增一台蒸镀腔体，规模约300亿韩元。双方即将签署正式供应合同，设备将用于BOE子公司合肥京东方卓印科技的研发线。",
+        "why": "该订单表明BOE正在推进中大型喷墨OLED量产技术研发，将带动OLED蒸镀设备需求，并可能影响中大型OLED面板的产业化进程。",
+        "tags": [
+          "OLED设备",
+          "蒸镀机",
+          "BOE",
+          "中大型OLED"
+        ]
+      },
+      {
+        "id": "url:57304c0e47cd583f",
+        "kind": "news",
+        "title_zh": "三星电子发布49英寸360Hz OLED显示器",
+        "summary_zh": "三星电子宣布将在2027年1月4日美国拉斯维加斯“The First Look”活动上发布2027款Odyssey游戏显示器共6款，尺寸从32英寸到57英寸。其中49英寸Odyssey OLED G9支持双QHD（5120×1440）分辨率和360Hz刷新率，并可在需要快速画面切换的游戏场景下降至双HD（2560×720）分辨率。",
+        "why": "该产品是全球首款在49英寸屏幕上同时实现双QHD分辨率和360Hz刷新率的OLED游戏显示器，将推动高端游戏显示器市场向更高刷新率和大尺寸发展。",
+        "tags": [
+          "OLED显示器",
+          "游戏显示器",
+          "三星电子",
+          "高刷新率"
+        ]
+      },
+      {
+        "id": "url:d850e25e065a1458",
+        "kind": "news",
+        "title_zh": "韩国显示产业协会：明年全球显示市场规模与今年相似",
+        "summary_zh": "韩国显示产业协会在“2026年十大关键词看2027年显示展望”报告中预测，2027年全球显示市场规模为1296亿美元，较2026年预测值1295亿美元仅增长约0.1%。高端产品需求增加以及IT、车载等新市场扩大，但中低端产品出货减少，导致整体规模基本持平。",
+        "why": "该预测显示全球显示市场增长放缓，产业链企业需关注高端化和新应用市场以寻求增长机会。",
+        "tags": [
+          "显示市场",
+          "市场预测",
+          "韩国显示产业协会"
+        ]
+      },
+      {
+        "id": "url:0ebc3329ea9eaf7c",
+        "kind": "news",
+        "title_zh": "Noctiluca融资至多480万美元，在波兰建设自有OLED器件实验室",
+        "summary_zh": "波兰OLED材料开发商Noctiluca签署新一轮融资协议，最高融资480万美元，投资方为NCBR Investment Fund和IGS Investment。首阶段投资约240万美元将在2027年1月25日股东批准后到位，并有权在2028年底前再投资同等金额。资金将用于在波兰建设自有PVD系统以测试OLED器件，并加强物理与工程团队。",
+        "why": "该融资将增强Noctiluca的OLED材料研发与测试能力，并为其参与欧盟资助项目提供配套资金，有助于推动欧洲OLED材料产业链发展。",
+        "tags": [
+          "OLED材料",
+          "融资",
+          "PVD",
+          "波兰"
+        ]
+      }
+    ],
+    "trends": [
+      "OLED技术向AR微显示、游戏显示器等高端应用扩展",
+      "显示产业链设备与材料投资活跃，包括蒸镀设备订单和OLED材料实验室建设",
+      "全球显示市场规模增长放缓，高端化与新兴应用成为关注重点"
+    ]
+  },
+  "items": [
+    {
+      "id": "url:5a7dc9f86da957a4",
+      "kind": "news",
+      "title": "Samsung Display partners with Everysight to bring its direct-emission OLED microdisplays to AR glasses",
+      "abstract": "Samsung Display announced that it has signed an MOU with Everysight, a developer of AR glasses and optics, to jointly develop and market a display solution for AR glasses. The solution will combine Samsung's direct-emission OLED microdisplays (which the company calls RGB OLEDoS) with Everysight's projection optics. This is Samsung Display's first such agreement with an AR glasses company. The companies will test the solution on Everysight's new Maverick AI smart glasses, and plan to unveil a prototype in the first half of 2027. According to Everysight's specifications, the Maverick AI uses a Sony OLED microdisplay, so Samsung could replace Sony as the display supplier if the project succeeds, although the announcement does not mention this. For more on the role of OLEDs in this market, see our article on the VR and AR markets, and what they mean for OLED microdisplay makers .",
+      "url": "https://www.oled-info.com/samsung-display-partners-everysight-bring-its-direct-emission-oled",
+      "source": "OLED-Info",
+      "published": "2026-12-29T05:24:58Z",
+      "authors": [],
+      "score": 10
+    },
+    {
+      "id": "url:3684d0b050195466",
+      "kind": "news",
+      "title": "The OLED Library keeps growing, OLED-Info Pro customers now have access to over 280 documents",
+      "abstract": "The OLED industry moves fast, and keeping track of every new presentation, datasheet and company report can be a challenge. That's why we created the OLED Library , part of OLED-Info Pro, where you'll find a growing collection of brochures, catalogs, technical documents and corporate reports from leading companies across the OLED ecosystem. We keep adding new documents to the Library. Since our last update in September we uploaded 18 new documents and added the articles of our OLED Leaders series, and the Library now holds over 280 documents. The latest uploads include: Universal Display – investor presentation (October 2026) Fraunhofer IPMS – two documents on OLED microdisplays: a high-brightness 0.62-inch SXGA display, and backplanes and evaluation kits Coherent – datasheet of its LineBeam laser systems, used to anneal polysilicon backplanes for OLEDs and LCDs Hirata – company brochure, and a company presentation that includes its contract manufacturing of OLED deposition equipment Canon Anelva – corporate profile, and a catalog of vacuum components INFICON – catalog of thin film deposition control products Fujifilm – group overview, including its display materials for LCDs and OLEDs Shin-Etsu Chemical – annual report (2026) Tosoh – corporate report (2024) Hoya – corporate profile, including its photomasks for flat panel displays SmartKem – investor presentation (May 2025), on its organic TFT materials for the backplanes of microLED and OLED displays Dongwoo Fine-Chem – com",
+      "url": "https://www.oled-info.com/oled-library-keeps-growing-oled-info-pro-customers-now-have-access-over-280",
+      "source": "OLED-Info",
+      "published": "2026-12-30T04:00:06Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:fa32c42b1d631900",
+      "kind": "news",
+      "title": "야스, 中 BOE OLED 장비 300억 수주 눈앞",
+      "abstract": "야스가 중국 BOE로부터 신규 유기발광다이오드(OLED) 증착장비 수주를 앞두고 있다.30일 업계에 따르면 야스는 중국 BOE의 허페이 중대형 OLED 파일럿라인 증착기 개조 사업자로 선정됐다. 기존 증착기 개조와 신규 증착 챔버 1대 추가 공급을 포함해 300억원 안팎의 규모로 알려졌다. 양사는 정식 공급계약 체결을 앞두고 있다.장비가 들어가는 곳은 BOE 자회사인 허페이 징둥팡줘인과기의 연구개발(R&D) 라인이다. BOE가 TV, 모니터 등 중대형 잉크젯 OLED 양산 기술을 확보하기 위해 2016년 설립한 법인이다. 이듬해 1",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67594",
+      "source": "The Elec",
+      "published": "2026-12-30T10:37:06Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:57304c0e47cd583f",
+      "kind": "news",
+      "title": "삼성전자, 49인치 360Hz OLED 모니터 공개",
+      "abstract": "삼성전자가 세계 최초로 49인치 화면에서 듀얼 QHD 해상도와 360헤르츠(Hz) 주사율을 동시에 구현한 유기발광다이오드(OLED) 게이밍 모니터를 공개한다. 삼성전자는 내년 1월 4일(현지시간) 미국 라스베이거스에서 열리는 '더 퍼스트룩' 행사에서 2027년형 오디세이 게이밍 모니터 6종을 공개한다고 밝혔다. 화면 크기는 32인치부터 57인치다.49인치 오디세이 OLED G9은 듀얼 QHD(5120×1440) 해상도와 360Hz 주사율을 지원한다. 빠른 화면 전환이 필요한 게임에서는 듀얼 HD(2560×720) 해상도로 낮추는 대",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67593",
+      "source": "The Elec",
+      "published": "2026-12-30T10:28:02Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:d850e25e065a1458",
+      "kind": "news",
+      "title": "디스플레이협회 \"내년 글로벌 디스플레이 시장 규모 전년과 유사\"",
+      "abstract": "내년 글로벌 디스플레이 시장 규모가 올해와 비슷한 수준에 머물 것이라는 전망이 나왔다. 하이엔드 제품 수요가 늘고 IT, 차량용 등 신규 시장이 확대되지만 중저가 제품 출하가 감소하기 때문이다.28일 한국디스플레이산업협회는 산학연 전문가 의견을 수렴한 '2026년 10대 키워드로 짚어본 2027년 디스플레이 전망'에서 내년 글로벌 디스플레이 시장 규모가 1296억달러일 것으로 전망했다. 올해 전망치(1295억달러) 대비 약 0.1% 증가하는 데 그칠 것으로 내다본 것이다.품목별로 성장 폭은 차이를 보일 전망이다. 협회는 시장조사업체",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67474",
+      "source": "The Elec",
+      "published": "2026-12-29T23:31:53Z",
+      "authors": [],
+      "score": 3
+    },
+    {
+      "id": "url:0ebc3329ea9eaf7c",
+      "kind": "news",
+      "title": "Noctiluca raises up to $4.8 million to build its own OLED device lab in Poland",
+      "abstract": "Poland-based OLED material developer Noctiluca has signed an investment agreement for a new funding round of up to $4.8 million. The investors are the NCBR Investment Fund, which was created by Poland's National Centre for Research and Development to co-invest in technology companies, and deep-tech fund IGS Investment. They will invest around $2.4 million in the first stage, once Noctiluca's shareholders approve the deal at a meeting on January 25, and have the option to invest the same amount again by the end of 2028. Noctiluca says that the round is focused on building its own PVD (physical vapor deposition) system in Poland, for testing OLED devices, and on strengthening its physics and engineering team. The money will also serve as the company's own contribution to its numerous EU-funded projects, which will carry it forward for at least two years. The round comes shortly after Noctiluca received its first order for materials that will be used to produce displays, and after a quarter of record revenue.",
+      "url": "https://www.oled-info.com/noctiluca-raise-48-million-build-its-own-oled-device-lab-poland",
+      "source": "OLED-Info",
+      "published": "2026-12-29T13:20:09Z",
+      "authors": [],
+      "score": 3
+    }
+  ],
+  "errors": [
+    "RSS FlatpanelsHD: 403 Client Error: Forbidden for url: https://www.flatpanelshd.com/rss/news.xml"
+  ],
+  "plain": "显示行业日报 | 2026-12-30\n今日 16 篇论文 · 6 条新闻\n\n【论文日报】\n\n# 显示面板论文日报 2026-12-30\n\n- 检索机构关键词: 88 个 | 时间窗口: 2026-12-27 ~ 2026-12-30 | 新增论文: 16 篇\n\n## 一般 [Natural co-precursor dependent photophysical and photothermal responses of tea-saponin derived carbon quantum dots for NIR-assisted bacterial inactivation](https://doi.org/10.1016/j.surfin.2026.111752)\n- 作者: Wenyuan Li, Yaling Sun, Ying Wen\n- 期刊: Surfaces and Interfaces | 发表: 2026-12-27\n- 技术分类: QLED/QD | 机构类别: \n\n## 一般 [A Syntactic-Typological Survey of Wu Chinese](https://doi.org/10.1093/9780197851463.003.1146)\n- 作者: Xuping Li\n- 期刊: Oxford University Press eBooks | 发表: 2026-12-28\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Wu Chinese, spoken primarily in Shanghai, Zhejiang, and southern Jiangsu, occupies a pivotal transitional position between northern and southern Sinitic languages. This article provides a survey of the syntactic properties of Wu Chinese, examining its typological features within the framework of Gre…\n\n## 一般 [Accelerating Transient Hole Establishment via Cooperative Interfacial Regulation for High-Speed Quantum Dot Light-Emitting Diodes](https://doi.org/10.1021/acsami.6c21929)\n- 作者: Dadi Tian, Yitong Huang, Ziyao Wang\n- 期刊: ACS Applied Materials & Interfaces | 发表: 2026-12-28\n- 技术分类: QLED/QD | 机构类别: \n- 摘要: Colloidal quantum dots (QDs) combine size-tunable, narrow-band emission with solution processability, rendering quantum dot light-emitting diodes (QLEDs) promising candidates for visible-light communication and optical interconnects. However, with typical photoluminescence lifetimes of 10-20 ns, a f…\n\n## 一般 [Colorimetric and Electrochemical Dual‐Mode Detection of Lead Ions Based on Isolated Ni−N 4 Sites](https://doi.org/10.1002/smll.77287)\n- 作者: Yingkun Shi, Yanli Zhang, Yi Qiang Shen\n- 期刊: Small | 发表: 2026-12-28\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Single-atom nanozymes (SAzymes) hold great promise for the fabrication of dual-mode sensing platforms. A ZIF-8-derived nickel SAzyme (NiNC), consisting of atomically dispersed Ni-N4 sites supported by a conductive nitrogen-doped carbon framework, was evaluated for colorimetric and electrochemical de…\n\n## 一般 [Diethylenetriamine-Doped Ti3C2 MXene Quantum Dot Solids with Enhanced Electrical Conductivity for Quantum-Dot Field-Effect Transistors](https://doi.org/10.1021/acsanm.6c04639)\n- 作者: Hong-Jyun Wang, Shih-Hua Tseng, Sonia Sharma\n- 期刊: ACS Applied Nano Materials | 发表: 2026-12-28\n- 技术分类: QLED/QD | 机构类别: \n- 摘要: Solution-processable quantum dots (QDs) are attractive channel materials for low-cost, large-area field-effect transistors (FETs), yet MXene quantum dots (MQDs) have rarely been used in this role because charge transport in MQD solids is limited by quantum confinement, insulating interparticle ligan…\n\n## 一般 [Dual-Armoring of CLL-1 CAR-T Cells with IL-18 and an RQR8 Suicide Switch Enhances Efficacy and Safety in Acute Myeloid Leukemia](https://doi.org/10.21203/rs.3.rs-12107313/v1)\n- 作者: Wenyi Lu, Bing Cao, Mengke Li\n- 期刊: Research Square | 发表: 2026-12-28\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Background C-type lectin-like molecule-1 (CLL-1)-targeted CAR-T cell therapy has demonstrated promising clinical activity in relapsed/refractory acute myeloid leukemia (R/R AML), but its clinical benefit remains constrained by suboptimal response rates and treatment-related toxicities. To address th…\n\n## 一般 [Enhancing Light Extraction and Viewing‐Angle Characteristics of TADF OLEDs via Inverted TiO 2 Nanoparticle‐Embedded PDMS Substrates](https://doi.org/10.1002/aelm.70684)\n- 作者: Kyo-Cheol Kang, Jian Cheng Bi, Jun-Young Park\n- 期刊: Advanced Electronic Materials | 发表: 2026-12-28\n- 技术分类: OLED | 机构类别: \n- 摘要: Current efforts in the field of organic light‐emitting diodes (OLEDs) are primarily focused on achieving high efficiency through substrate engineering. This study incorporated TiO 2 nanoparticles into a polydimethylsiloxane (PDMS) substrate via an inverted fabrication process, thereby alleviating th…\n\n## 一般 [Gardner Fibromas Without APC Alterations Frequently Harbor CTNNB1 Mutations](https://doi.org/10.1097/pas.0000000000002665)\n- 作者: Daniel Schlam, Carlos Jose Suarez, Rose Chami\n- 期刊: The American Journal of Surgical Pathology | 发表: 2026-12-28\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Gardner fibromas (GFs) are benign fibroblastic lesions with a predilection for young patients. About 70% are associated with germline APC mutations, serving as potential sentinel lesions, prompting testing and surveillance in patients and families. Little is known about GFs outside the germline APC …\n\n## 一般 [Interactions between Insomnia symptoms and Obstructive Sleep Apnea](https://doi.org/10.1093/annalsats/aaoag392)\n- 作者: Yanyuan Dai, Yun Li, Elisabeth Roxane M. Heremans\n- 期刊: Annals of the American Thoracic Society | 发表: 2026-12-28\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: STUDY OBJECTIVES: Co-morbid insomnia and sleep apnea (COMISA) is challenging clinically and difficult to treat. However, it remains unclear whether its clinical characteristics reflect the additive effects of insomnia and obstructive sleep apnea (OSA) or whether their coexistence involves a genuine …\n\n## 一般 [Mapping gradients of corticogenesis across the foetal human cortex](https://doi.org/10.1523/jneurosci.0331-26.2026)\n- 作者: Gabriela Epihova, Tereza Cindrová‐Davies, Duncan Edward Astle\n- 期刊: Journal of Neuroscience | 发表: 2026-12-28\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: The diverse regional properties of the adult cortex arise from a sequence of developmental events whose orderly progression and mutual interactions gradually shape cortical organization. Among these, corticogenesis represents the earliest process required for building the prospective cortex. Althoug…\n\n## 一般 [New anti-neuroinflammatory bile acids from biotransformation of lithocholic acid](https://doi.org/10.1016/j.phytol.2026.104300)\n- 作者: Jin Zhou, Rongde Li, Xiaomin Ding\n- 期刊: Phytochemistry Letters | 发表: 2026-12-28\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Peripheral vascular dysfunction in the 5x‐FAD mouse model of Alzheimer's disease](https://doi.org/10.1113/jp289515)\n- 作者: Josiane Fernandes da Silva, Marlie Nochomovitz, Melissa Dennis\n- 期刊: The Journal of Physiology | 发表: 2026-12-28\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Alzheimer's disease (AD) is associated with increased circulating pro-inflammatory cytokines, which can have systemic effects. Inflammation is linked to microvascular dysfunction, characterized by increased contractility and lower endothelium-dependent dilatory responses. However, whether the low-gr…\n\n## 一般 [Pharmacodynamic evaluation of epithelial lining fluid exposures of meropenem, meropenem-vaborbactam, and ceftazidime-avibactam against carbapenem-resistant Enterobacter cloacae](https://doi.org/10.1128/spectrum.00795-26)\n- 作者: Thomas B. Lavoie, Jason M. Pogue, Teresa Sierra\n- 期刊: Microbiology Spectrum | 发表: 2026-12-28\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Carbapenem-resistant Enterobacterales (CRE) are associated with high mortality rates and limited treatment options. We assessed the antibacterial activity of meropenem, meropenem-vaborbactam, and ceftazidime-avibactam humanized epithelial lining fluid (ELF) exposures against CRE. We evaluated two ca…\n\n## 一般 [Reconfigurable Thin‐Film Photodetectors and Their Array‐Level Demonstrations](https://doi.org/10.1002/adom.72261)\n- 作者: Sangin Hahn, Je‐Jun Lee, Jeong Hwan Lee\n- 期刊: Advanced Optical Materials | 发表: 2026-12-28\n- 技术分类: QLED/QD | 机构类别: \n- 摘要: Thin‐film reconfigurable photodetectors based on organic semiconductors, metal‐halide perovskites, and colloidal quantum dots are emerging as programmable sensing elements for next‐generation image sensors. Here, the term reconfiguration is defined as the externally controlled reshaping of the devic…\n\n## 一般 [Spatiotemporal Variations of In-Situ Vp/Vs in the Askja-Kverkfjöll Relay Zone, Iceland, During the 2014 Bárðarbunga Intrusion](https://doi.org/10.22541/essoar.15015048/v1)\n- 作者: Wenxuan Wang, Chunquan Yu, Qianfeng Zhang\n- 期刊: ESS Open Archive | 发表: 2026-12-28\n- 技术分类: 封装/模组 | 机构类别: \n- 摘要: The 2014 Bárðarbunga dike intrusion in Iceland was a major magmatic event that caused significant regional stress perturbations, triggering intense microseismicity in the adjacent Askja-Kverkfjöll relay zone. However, both the behavior of local crustal properties and subsurface fluid systems within …\n\n## 一般 [Time‐Varying Active Flat Optics Driven by a Constant Light Stimulus (Adv. Funct. Mater. 103/2026)](https://doi.org/10.1002/adfm.80209)\n- 作者: Xiao‐Heng Liu, Ze‐Yu Wang, Long‐Yang Wang\n- 期刊: Advanced Functional Materials | 发表: 2026-12-28\n- 技术分类: 显示光学 | 机构类别: \n- 摘要: Time-Varying Flat Optics Under constant light, a hybrid-anchored photoresponsive cholesteric liquid crystal exhibits multi-cycle oscillations in diffraction while preserving its photoencoded wavefronts. Four flat-optical elements and a filmstrip of a beating holographic heart visualize this self-pac…\n\n【行业新闻】\n\n显示行业日报 | 2026-12-30\n今日 16 篇论文 · 6 条新闻\n\n今日显示行业动态集中在OLED技术扩展与产业链投资：三星显示与Everysight合作开发AR用OLED微显示方案，三星电子推出49英寸360Hz OLED游戏显示器，同时韩国显示产业协会预计2027年全球显示市场规模与2026年基本持平。此外，设备与材料端也有新进展，包括YAS接近获得BOE OLED蒸镀设备订单，以及Noctiluca融资建设自有OLED器件实验室。\n\n行业新闻\n\n1. 三星显示与Everysight合作，将其直接发光OLED微显示器引入AR眼镜\n   OLED-Info · 2026-12-29\n   三星显示与AR眼镜及光学开发商Everysight签署MOU，将联合开发和销售用于AR眼镜的显示方案，该方案结合三星的直接发光OLED微显示器（RGB OLEDoS）与Everysight的投影光学。双方将在Everysight新款Maverick AI智能眼镜上测试该方案，并计划于2027年上半年展示原型机。\n   https://www.oled-info.com/samsung-display-partners-everysight-bring-its-direct-emission-oled\n\n2. OLED Library持续扩充，OLED-Info Pro客户现可访问超过280份文档\n   OLED-Info · 2026-12-30\n   OLED-Info Pro的OLED Library文档库自9月上次更新以来新增18份文档，并加入OLED Leaders系列文章，目前收录超过280份文档。最新上传包括Universal Display投资者演示、Fraunhofer IPMS关于OLED微显示器的两份文档、Coherent的LineBeam激光系统数据表以及Hirata公司手册。\n   https://www.oled-info.com/oled-library-keeps-growing-oled-info-pro-customers-now-have-access-over-280\n\n3. YAS即将获得中国BOE价值300亿韩元的OLED设备订单\n   The Elec · 2026-12-30\n   YAS被选为中国BOE合肥中大型OLED中试线蒸镀机改造项目的供应商，项目包括改造现有蒸镀机和新增一台蒸镀腔体，规模约300亿韩元。双方即将签署正式供应合同，设备将用于BOE子公司合肥京东方卓印科技的研发线。\n   https://www.thelec.kr/news/articleView.html?idxno=67594\n\n4. 三星电子发布49英寸360Hz OLED显示器\n   The Elec · 2026-12-30\n   三星电子宣布将在2027年1月4日美国拉斯维加斯“The First Look”活动上发布2027款Odyssey游戏显示器共6款，尺寸从32英寸到57英寸。其中49英寸Odyssey OLED G9支持双QHD（5120×1440）分辨率和360Hz刷新率，并可在需要快速画面切换的游戏场景下降至双HD（2560×720）分辨率。\n   https://www.thelec.kr/news/articleView.html?idxno=67593\n\n5. 韩国显示产业协会：明年全球显示市场规模与今年相似\n   The Elec · 2026-12-29\n   韩国显示产业协会在“2026年十大关键词看2027年显示展望”报告中预测，2027年全球显示市场规模为1296亿美元，较2026年预测值1295亿美元仅增长约0.1%。高端产品需求增加以及IT、车载等新市场扩大，但中低端产品出货减少，导致整体规模基本持平。\n   https://www.thelec.kr/news/articleView.html?idxno=67474\n\n6. Noctiluca融资至多480万美元，在波兰建设自有OLED器件实验室\n   OLED-Info · 2026-12-29\n   波兰OLED材料开发商Noctiluca签署新一轮融资协议，最高融资480万美元，投资方为NCBR Investment Fund和IGS Investment。首阶段投资约240万美元将在2027年1月25日股东批准后到位，并有权在2028年底前再投资同等金额。资金将用于在波兰建设自有PVD系统以测试OLED器件，并加强物理与工程团队。\n   https://www.oled-info.com/noctiluca-raise-48-million-build-its-own-oled-device-lab-poland\n"
+}
