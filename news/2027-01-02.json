@@ -1,0 +1,139 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T04:13:08Z",
+  "digest": {
+    "overview": "今日新闻聚焦显示驱动芯片与OLED材料市场：Chipone申请上海IPO，拟募资约7.5亿美元，用于mini-LED/microLED驱动IC及OLED驱动业务；同时，OLED-Info探讨苹果推动OLED笔记本与折叠设备主流化对材料市场的影响。此外，Leyard披露自2020年以来microLED订单近7.5亿美元，并计划2027年小批量生产玻璃基microLED显示器。",
+    "papers": [],
+    "news": [
+      {
+        "id": "url:aedb63ae167e90ad",
+        "kind": "news",
+        "title_zh": "LED显示驱动芯片制造商Chipone申请7.5亿美元IPO，计划开发新型mini-LED和microLED驱动IC",
+        "summary_zh": "中国Chipone Technology已申请在上海证券交易所上市，希望募集约7.5亿美元，其中最大项目4.62亿美元用于新型显示芯片，包括fine-pitch mini-LED和microLED显示器的驱动与控制器。据TrendForce，Chipone在2025年占据LED显示驱动市场41%的份额，当年销售61亿颗LED驱动与控制器芯片，但价格下降约11%，相关收入下降2%至1.58亿美元。",
+        "why": "若IPO成功，将增强Chipone在mini-LED和microLED驱动IC领域的研发投入，巩固其全球最大LED显示驱动芯片供应商地位。",
+        "tags": [
+          "LED驱动IC",
+          "mini-LED",
+          "microLED",
+          "IPO"
+        ]
+      },
+      {
+        "id": "url:0d33a31cf27ce062",
+        "kind": "news",
+        "title_zh": "如果苹果推动OLED笔记本和折叠设备主流化？OLED材料市场情景分析",
+        "summary_zh": "OLED-Info在OLED堆叠材料市场报告的情景预测中探讨，若苹果将笔记本、平板和折叠设备带入OLED主流，IT面板材料市场将从2025年的2.7亿美元增长至2035年的约15亿美元。报道提及苹果已批准三星显示M17材料组用于20周年iPhone，并批准BOE面板用于预计2027年上半年推出的OLED iPad Air；2027年苹果预计仅iPad就将订购1300万至1350万块OLED面板。",
+        "why": "若苹果推动OLED在IT产品中普及，OLED材料制造商将迎来结构性增长机会，IT面板材料市场有望在2029年超过电视和显示器面板材料市场。",
+        "tags": [
+          "OLED材料",
+          "苹果",
+          "IT面板",
+          "市场预测"
+        ]
+      },
+      {
+        "id": "url:86a6aff95e505af1",
+        "kind": "news",
+        "title_zh": "Leyard自2020年以来获得近7.5亿美元microLED显示器订单，计划2027年推出玻璃基显示器",
+        "summary_zh": "中国LED显示制造商Leyard Optoelectronics表示，2020年至2026年中获得近7.5亿美元的microLED显示器订单，其中2025年订单增长约50%至超过2.55亿美元，2026年上半年超过1.05亿美元。Leyard希望2027年开始小批量生产玻璃基microLED显示器，其订单针对采用COB和MiP技术的拼接显示器。",
+        "why": "Leyard的订单增长和玻璃基microLED计划表明microLED拼接显示需求持续上升，玻璃基技术可能成为下一代microLED显示的重要方向。",
+        "tags": [
+          "microLED",
+          "玻璃基",
+          "拼接显示",
+          "订单"
+        ]
+      },
+      {
+        "id": "url:f8e1d86291096f39",
+        "kind": "news",
+        "title_zh": "显示芯片制造商Chipone申请上海7.5亿美元IPO，计划扩展OLED驱动业务",
+        "summary_zh": "中国显示芯片设计公司Chipone Technology已申请在上海证券交易所上市，希望募集约7.5亿美元，其中约1.44亿美元计划投资于面向智能手机、折叠设备和可穿戴设备的新型OLED显示驱动IC。Chipone在2025年销售7100万颗OLED驱动IC（2023年为3200万颗），相关收入6200万美元，同比增长31%，约占公司营收的8%，客户包括BOE和Visionox。",
+        "why": "Chipone加码OLED驱动IC将增强其在OLED驱动芯片市场的竞争力，可能推动国产OLED驱动芯片供应链的进一步成熟。",
+        "tags": [
+          "OLED驱动IC",
+          "IPO",
+          "Chipone",
+          "显示芯片"
+        ]
+      },
+      {
+        "id": "url:104b213dd799c3b6",
+        "kind": "news",
+        "title_zh": "OLED-Info新推出OLED市场回顾月度视频",
+        "summary_zh": "OLED-Info推出名为OLED Market Recap的月度视频，覆盖当月热门OLED新闻及过去12个月塑造市场的故事，首期覆盖12月并总结2026年全年。免费版时长两分半钟，无需注册即可观看；OLED-Info Pro订阅者可观看六至七分钟的无广告完整版。",
+        "why": "该视频栏目为OLED行业从业者提供更便捷的市场信息获取方式，有助于提升行业信息传播效率。",
+        "tags": [
+          "OLED",
+          "市场回顾",
+          "视频",
+          "行业资讯"
+        ]
+      }
+    ],
+    "trends": [
+      "Chipone IPO同时涉及mini-LED/microLED驱动IC和OLED驱动IC，显示驱动芯片企业正加速布局新型显示技术。",
+      "microLED商业化持续推进：Leyard披露近7.5亿美元订单并计划2027年玻璃基microLED小批量生产，Chipone拟募资开发microLED驱动IC。",
+      "OLED向IT产品（笔记本、平板、折叠设备）渗透的趋势受到关注，苹果相关动态和OLED材料市场预测成为讨论焦点。"
+    ]
+  },
+  "items": [
+    {
+      "id": "url:aedb63ae167e90ad",
+      "kind": "news",
+      "title": "LED display driver maker Chipone files for a $750 million IPO, plans to develop new mini-LED and microLED driver ICs",
+      "abstract": "China-based Chipone Technology, the world's largest supplier of driver ICs for LED displays, has applied to go public on the Shanghai Stock Exchange, and hopes to raise around $750 million. The largest project that the IPO will finance, at $462 million, covers a wide range of new display chips, including drivers and controllers for fine-pitch mini-LED and microLED displays. The exchange accepted the application on December 31, 2026, and there is no price or listing date yet. According to TrendForce, Chipone held 41% of the LED display driver market in 2025, more than three times the share of the second-largest supplier. Its customers include Leyard , Unilumin, Absen and Samsung . The company sold 6.1 billion LED driver and controller chips in 2025, up almost 10% from 2024. But prices fell by around 11%, and so its revenues from these chips dropped 2%, to $158 million.",
+      "url": "https://www.microled-info.com/led-display-driver-maker-chipone-files-750-million-ipo-plans-develop-new-mini",
+      "source": "MicroLED-Info",
+      "published": "2027-01-02T02:32:07Z",
+      "authors": [],
+      "score": 12
+    },
+    {
+      "id": "url:0d33a31cf27ce062",
+      "kind": "news",
+      "title": "What if Apple takes OLED laptops and foldables mainstream? A scenario for the OLED materials market",
+      "abstract": "At the end of December came reports that Apple approved Samsung Display's M17 material set for its 20th-anniversary iPhone, days after reports that it approved BOE's panels for the OLED iPad Air , expected in the first half of 2027. In 2026 Apple launched its first foldable, its first OLED iPad mini and its first OLED laptop, and in 2027 it is expected to order 13 to 13.5 million OLED panels for its iPads alone. What would it mean for OLED material makers if Apple pulls laptops, tablets and foldables into the OLED mainstream? We ran this scenario in the forecast of our OLED stack materials market report , part of OLED-Info Pro . In this scenario, the materials for IT panels (tablets, laptops and RGB monitors) grow from $270 million in 2025 to about $1.5 billion in 2035. They pass the materials for TV and monitor panels (WOLED, QD-OLED and printed) in 2029, and those for bar-type smartphones in 2033. In our base case, IT passes TV and monitors only in 2031, and stays below bar-type smartphones through 2035. The whole market reaches $4.32 billion in 2035, $0.8 billion (23%) more than in the base case.",
+      "url": "https://www.oled-info.com/what-if-apple-takes-oled-laptops-and-foldables-mainstream-scenario-oled",
+      "source": "OLED-Info",
+      "published": "2027-01-01T07:32:38Z",
+      "authors": [],
+      "score": 7
+    },
+    {
+      "id": "url:86a6aff95e505af1",
+      "kind": "news",
+      "title": "Leyard has received almost $750 million in microLED display orders since 2020, plans glass-based displays for 2027",
+      "abstract": "China-based LED display maker Leyard Optoelectronics says that it received orders for microLED displays worth almost $750 million between 2020 and the middle of 2026. Orders grew by around 50% in 2025, to more than $255 million, and passed $105 million in the first half of 2026. Leyard also hopes to start small-volume production of glass-based microLED displays in 2027. The orders are for Leyard's tiled displays, which use chip-on-board (COB) and microLED-in-package (MiP) technologies. The company counts every display with flip-chip LEDs smaller than 100 microns as a microLED display. It takes time for these orders to turn into sales: in 2024, for example, Leyard signed new orders of more than $165 million, and its microLED revenues were more than $120 million.",
+      "url": "https://www.microled-info.com/leyard-has-received-almost-750-million-microled-display-orders-2020-plans-glass",
+      "source": "MicroLED-Info",
+      "published": "2027-01-01T16:42:26Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:f8e1d86291096f39",
+      "kind": "news",
+      "title": "Display chip maker Chipone files for a $750 million IPO in Shanghai, plans to expand its OLED driver business",
+      "abstract": "China-based display chip designer Chipone Technology has applied to go public on the Shanghai Stock Exchange, and hopes to raise around $750 million. It plans to invest about $144 million of this sum in new OLED display driver ICs for smartphones, foldables and wearables. The exchange accepted the application on December 31, 2026, and still has to approve it, so there is no price or listing date yet. Chipone withdrew an earlier application in 2023. Most of Chipone's sales come from LCD and LED display drivers, but its OLED business is growing. The company sold 71 million OLED driver ICs in 2025, up from 32 million in 2023, for use in smartphones and wearables. These chips brought in $62 million in 2025, up 31% from 2024, or about 8% of Chipone's revenues. Its OLED customers include BOE and Visionox . For a wider look at how display companies raise money, see our OLED-Info Pro display industry funding report .",
+      "url": "https://www.oled-info.com/display-chip-maker-chipone-files-750-million-ipo-shanghai-plans-expand-its-oled",
+      "source": "OLED-Info",
+      "published": "2027-01-01T16:42:11Z",
+      "authors": [],
+      "score": 6
+    },
+    {
+      "id": "url:104b213dd799c3b6",
+      "kind": "news",
+      "title": "New on OLED-Info: the OLED Market Recap, a monthly video of the top OLED stories",
+      "abstract": "You can now watch the OLED news in a short video. The OLED Market Recap is a new monthly video that covers the top OLED stories of the month, and then the stories that shaped the market over the last 12 months. The first one covers December, and also sums up the whole of 2026. The free version takes two and a half minutes and covers the top stories of the month. Everybody can watch it, with no need to sign up. OLED-Info Pro subscribers get the full version, which takes six to seven minutes and has no ads: it covers many more stories from the month, and adds the review of the last 12 months. If you are a Pro subscriber, just log in and press play.",
+      "url": "https://www.oled-info.com/new-oled-info-oled-market-recap-monthly-video-top-oled-stories",
+      "source": "OLED-Info",
+      "published": "2027-01-01T15:00:00Z",
+      "authors": [],
+      "score": 3
+    }
+  ],
+  "errors": [],
+  "plain": "显示行业日报 | 2027-01-02\n今日 16 篇论文 · 5 条新闻\n\n【论文日报】\n\n# 显示面板论文日报 2027-01-02\n\n- 检索机构关键词: 88 个 | 时间窗口: 2026-12-30 ~ 2027-01-02 | 新增论文: 16 篇\n\n## 一般 [Dual-channel narrowband reflection filtering enabled by TiO2 semi-ellipsoidal metasurfaces in the visible range](https://doi.org/10.1016/j.optcom.2026.134168)\n- 作者: Jiajia Luo, Bing Wang, Hongyan Yang\n- 期刊: Optics Communications | 发表: 2026-12-30\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Efficient photodegradation of anionic Eosin Yellow using one-pot synthesized cadmium oxide nanoparticles](https://doi.org/10.1016/j.nxmate.2026.104381)\n- 作者: A. Nivetha, Balamurugan Arumugam, Mir Waqas Alam\n- 期刊: Next Materials | 发表: 2026-12-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: A simple and efficient one-pot co-precipitation technique was used to synthesize cadmium oxide nanoparticles (CdO NPs) without the use of surfactants. The prepared CdO NPs were characterized using XRD, FT-IR, UV-DRS, XPS and SEM. The characterization studies confirm a successful preparation with ave…\n\n## 一般 [Fortuity and Finite-Rank Relations on Coincident M5-Branes](https://doi.org/10.48550/arxiv.2612.48991)\n- 作者: Ji-seong Chae\n- 期刊: arXiv | 发表: 2026-12-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: We study finite-rank relations in the \\(Q\\)-cohomology of the six-dimensional \\((2,0)\\) theory on coincident M5-branes. Under standard scalar-ring and sphere Ward assumptions, non-graviton cohomology is supported where branes coincide. On three branes, a charge-20 Ward relation lowers the graviton f…\n\n## 一般 [Succinyl linker-mediated grafting of erythorbyl myristate onto chitosan for the development of an antimicrobial and antioxidant polymeric emulsifier](https://doi.org/10.1016/j.fbio.2026.110877)\n- 作者: Jihoon Kim, Bo Kyung Kim, Pahn‐Shick Chang\n- 期刊: Food Bioscience | 发表: 2026-12-30\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [The evidence for epigenetic age acceleration in neurological disease: a systematic review](https://doi.org/10.1136/jnnp-2026-abn.32)\n- 作者: Ryan Smith, Dorsa Manavi, Niamh Quigley\n- 期刊: Journal of Neurology, Neurosurgery & Psychiatry | 发表: 2026-12-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Background DNA methylation-based epigenetic clocks estimate biological age. Epigenetic age acceleration (EAA), defined as the discrepancy between epigenetic and chronological age, reflects cumulative genetic, environmental, and disease-related influences. This systematic review synthesises evidence …\n\n## 一般 [Which Answers Must Be Kept Exactly?](https://doi.org/10.48550/arxiv.2612.48463)\n- 作者: Ruize Sun, Fengshuo Liu, Ying Liu\n- 期刊: arXiv | 发表: 2026-12-30\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Can a decision rule need an exact answer even when it can report arbitrarily many decimal places? A dense set of centers preserves the infimum of the covering radius. Fix the tolerance instead: in an identifiable Gaussian model one irrational report separates the reference from wrong states by diver…\n\n## 一般 Adaptive Scene Change-Based Loop Closure Detection via a Pyramid- and Heap-Based Dual-Codebook\n- 作者: Kuo‐Liang Chung, Li‐Hsun Huang\n- 期刊: arXiv | 发表: 2026-12-31\n- 技术分类: LCD | 机构类别: \n- 摘要: Loop closure detection (LCD) is a key component in simultaneous localization and mapping (SLAM) systems, as it mitigates drift accumulation and ensures global map consistency. In this paper, we propose an adaptive scene change-based LCD algorithm via a pyramid- and heap-based (PH-based) dual codeboo…\n\n## 一般 [Beijing International Data Exchange Public Listing Census (December 2026)](https://doi.org/10.5281/zenodo.25819441)\n- 作者: Yuan Kang, Yiming Liu\n- 期刊: Zenodo (CERN European Organization for Nuclear Research) | 发表: 2026-12-31\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: This dataset contains a census of 2,950 deduplicated public product-listing records collected from the Beijing International Data Exchange on 30 December 2026 through its public catalogue interface. The package includes the raw JSON, a 2,950-row coded CSV with 31 variables, a coding frame, a data di…\n\n## 一般 Counter-diabatic driving of a guided mode in the presence of a radiation continuum\n- 作者: D. -Y. Ni, S. -Y. Tseng\n- 期刊: arXiv | 发表: 2026-12-31\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Counter-diabatic (CD) driving uses an auxiliary control to keep a system in its instantaneous eigenstate when its parameters are changed rapidly. For a bound state that is coupled to a continuum, the exact CD control would have to cancel the transitions to infinitely many states. Here we show that a…\n\n## 一般 Designing Interleaving Experiments for Online Platforms\n- 作者: Weitao Cheng, Ningyuan Chen, Pin Gao\n- 期刊: arXiv | 发表: 2026-12-31\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: We study interleaving designs as an alternative to standard user-side A/B testing for comparing assortment recommendation algorithms. By merging items from treatment and control assortments into a common display, interleaving leverages within-user comparisons to improve statistical power, but altere…\n\n## 一般 [Facile and Scalable Fabrication of MXene‐NiCo 2 Se 4 Nanocomposites for Nonenzymatic Glucose Sensing](https://doi.org/10.1002/smll.77457)\n- 作者: Hui Li, Xiangyu Cao, 김예형\n- 期刊: Small | 发表: 2026-12-31\n- 技术分类: 封装/模组 | 机构类别: \n- 摘要: Rational design and fine-tuning of electrocatalyst materials are vital for achieving high sensitivity, selectivity, and stability in nonenzymatic electrochemical sensors. Accordingly, we investigated an alternative strategy for synthesizing an MXene-NiCo2Se4 composite through a facile one-step elect…\n\n## 一般 [How coupled environmental and social cues shape pedestrian exit choice behaviour and evacuation dynamics: evidence from controlled evacuation experiments](https://doi.org/10.1016/j.ssci.2026.107631)\n- 作者: Weiheng Xie, Nan Jiang, Hanchen Yu\n- 期刊: Safety Science | 发表: 2026-12-31\n- 技术分类: 其他/跨领域 | 机构类别: \n\n## 一般 [Orbital angular momentum mode light field transformation via a modular cascaded diffractive deep neural network](https://doi.org/10.1016/j.optlaseng.2026.110371)\n- 作者: Qianqian Fu, Hu Zhang, Yufei Chen\n- 期刊: Optics and Lasers in Engineering | 发表: 2026-12-31\n- 技术分类: 显示光学 | 机构类别: \n\n## 一般 [Self-Doped Colloidal Quantum Dots](https://doi.org/10.1021/acs.accounts.6c00738)\n- 作者: Jin Hyeok Lee, So Young Eom, Si Yu Kim\n- 期刊: Accounts of Chemical Research | 发表: 2026-12-31\n- 技术分类: QLED/QD | 机构类别: \n- 摘要: Conspectus Colloidal quantum dots (CQDs) owe much of their success to the bandgap transition, whose energy is tunable from the ultraviolet to the infrared through quantum confinement and the wide range of available compositions. Four decades of research have concentrated almost exclusively on that o…\n\n## 一般 The Preview Gate: Holding Previews of AI-Generated Images Until They Are Approved\n- 作者: Stanley Nwakamma, Lucius Nwakamma, Rita Osi\n- 期刊: arXiv | 发表: 2026-12-31\n- 技术分类: 其他/跨领域 | 机构类别: \n- 摘要: Image generators often show previews while an image is still being made. A check that looks only at the finished image comes too late for a preview that was already shown. We ask which preview an application may show while approval decisions are still arriving. The answer depends on what an approval…\n\n## 一般 [Vacuum pyrolysis coupled with supersonic airflow for the self-separation and purification of waste liquid crystal display panels](https://doi.org/10.1016/j.jclepro.2026.150334)\n- 作者: Ying Shen, Zijun Xin, Chong He\n- 期刊: Journal of Cleaner Production | 发表: 2026-12-31\n- 技术分类: LCD | 机构类别:\n\n【行业新闻】\n\n显示行业日报 | 2027-01-02\n今日 16 篇论文 · 5 条新闻\n\n今日新闻聚焦显示驱动芯片与OLED材料市场：Chipone申请上海IPO，拟募资约7.5亿美元，用于mini-LED/microLED驱动IC及OLED驱动业务；同时，OLED-Info探讨苹果推动OLED笔记本与折叠设备主流化对材料市场的影响。此外，Leyard披露自2020年以来microLED订单近7.5亿美元，并计划2027年小批量生产玻璃基microLED显示器。\n\n行业新闻\n\n1. LED显示驱动芯片制造商Chipone申请7.5亿美元IPO，计划开发新型mini-LED和microLED驱动IC\n   MicroLED-Info · 2027-01-02\n   中国Chipone Technology已申请在上海证券交易所上市，希望募集约7.5亿美元，其中最大项目4.62亿美元用于新型显示芯片，包括fine-pitch mini-LED和microLED显示器的驱动与控制器。据TrendForce，Chipone在2025年占据LED显示驱动市场41%的份额，当年销售61亿颗LED驱动与控制器芯片，但价格下降约11%，相关收入下降2%至1.58亿美元。\n   https://www.microled-info.com/led-display-driver-maker-chipone-files-750-million-ipo-plans-develop-new-mini\n\n2. 如果苹果推动OLED笔记本和折叠设备主流化？OLED材料市场情景分析\n   OLED-Info · 2027-01-01\n   OLED-Info在OLED堆叠材料市场报告的情景预测中探讨，若苹果将笔记本、平板和折叠设备带入OLED主流，IT面板材料市场将从2025年的2.7亿美元增长至2035年的约15亿美元。报道提及苹果已批准三星显示M17材料组用于20周年iPhone，并批准BOE面板用于预计2027年上半年推出的OLED iPad Air；2027年苹果预计仅iPad就将订购1300万至1350万块OLED面板。\n   https://www.oled-info.com/what-if-apple-takes-oled-laptops-and-foldables-mainstream-scenario-oled\n\n3. Leyard自2020年以来获得近7.5亿美元microLED显示器订单，计划2027年推出玻璃基显示器\n   MicroLED-Info · 2027-01-01\n   中国LED显示制造商Leyard Optoelectronics表示，2020年至2026年中获得近7.5亿美元的microLED显示器订单，其中2025年订单增长约50%至超过2.55亿美元，2026年上半年超过1.05亿美元。Leyard希望2027年开始小批量生产玻璃基microLED显示器，其订单针对采用COB和MiP技术的拼接显示器。\n   https://www.microled-info.com/leyard-has-received-almost-750-million-microled-display-orders-2020-plans-glass\n\n4. 显示芯片制造商Chipone申请上海7.5亿美元IPO，计划扩展OLED驱动业务\n   OLED-Info · 2027-01-01\n   中国显示芯片设计公司Chipone Technology已申请在上海证券交易所上市，希望募集约7.5亿美元，其中约1.44亿美元计划投资于面向智能手机、折叠设备和可穿戴设备的新型OLED显示驱动IC。Chipone在2025年销售7100万颗OLED驱动IC（2023年为3200万颗），相关收入6200万美元，同比增长31%，约占公司营收的8%，客户包括BOE和Visionox。\n   https://www.oled-info.com/display-chip-maker-chipone-files-750-million-ipo-shanghai-plans-expand-its-oled\n\n5. OLED-Info新推出OLED市场回顾月度视频\n   OLED-Info · 2027-01-01\n   OLED-Info推出名为OLED Market Recap的月度视频，覆盖当月热门OLED新闻及过去12个月塑造市场的故事，首期覆盖12月并总结2026年全年。免费版时长两分半钟，无需注册即可观看；OLED-Info Pro订阅者可观看六至七分钟的无广告完整版。\n   https://www.oled-info.com/new-oled-info-oled-market-recap-monthly-video-top-oled-stories\n"
+}
